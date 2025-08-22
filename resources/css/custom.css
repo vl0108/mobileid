@@ -1,0 +1,574 @@
+/* 공지사항, 홍보/보도 상세 */
+.contWrap .newsContent div,
+.contWrap .newsContent span,
+.contWrap .newsContent applet,
+.contWrap .newsContent object,
+.contWrap .newsContent iframe,
+.contWrap .newsContent h1,
+.contWrap .newsContent h2,
+.contWrap .newsContent h3,
+.contWrap .newsContent h4,
+.contWrap .newsContent h5,
+.contWrap .newsContent h6,
+.contWrap .newsContent p,
+.contWrap .newsContent blockquote,
+.contWrap .newsContent pre,
+.contWrap .newsContent a,
+.contWrap .newsContent abbr,
+.contWrap .newsContent acronym,
+.contWrap .newsContent address,
+.contWrap .newsContent big,
+.contWrap .newsContent cite,
+.contWrap .newsContent code,
+.contWrap .newsContent del,
+.contWrap .newsContent dfn,
+.contWrap .newsContent em,
+.contWrap .newsContent img,
+.contWrap .newsContent ins,
+.contWrap .newsContent kbd,
+.contWrap .newsContent q,
+.contWrap .newsContent s,
+.contWrap .newsContent samp,
+.contWrap .newsContent small,
+.contWrap .newsContent strike,
+.contWrap .newsContent strong,
+.contWrap .newsContent sub,
+.contWrap .newsContent sup,
+.contWrap .newsContent tt,
+.contWrap .newsContent var,
+.contWrap .newsContent b,
+.contWrap .newsContent u,
+.contWrap .newsContent i,
+.contWrap .newsContent center,
+.contWrap .newsContent dl,
+.contWrap .newsContent dt,
+.contWrap .newsContent dd,
+.contWrap .newsContent ol,
+.contWrap .newsContent ul,
+.contWrap .newsContent li,
+.contWrap .newsContent fieldset,
+.contWrap .newsContent form,
+.contWrap .newsContent label,
+.contWrap .newsContent legend,
+.contWrap .newsContent table,
+.contWrap .newsContent caption,
+.contWrap .newsContent tbody,
+.contWrap .newsContent tfoot,
+.contWrap .newsContent thead,
+.contWrap .newsContent tr,
+.contWrap .newsContent th,
+.contWrap .newsContent td,
+.contWrap .newsContent article,
+.contWrap .newsContent aside,
+.contWrap .newsContent canvas,
+.contWrap .newsContent details,
+.contWrap .newsContent embed,
+.contWrap .newsContent figure,
+.contWrap .newsContent figcaption,
+.contWrap .newsContent footer,
+.contWrap .newsContent header,
+.contWrap .newsContent hgroup,
+.contWrap .newsContent menu,
+.contWrap .newsContent nav,
+.contWrap .newsContent output,
+.contWrap .newsContent ruby,
+.contWrap .newsContent section,
+.contWrap .newsContent summary,
+.contWrap .newsContent time,
+.contWrap .newsContent mark,
+.contWrap .newsContent audio,
+.contWrap .newsContent video,
+/* FAQ 상세(답변) */
+.contWrap .answerBox div,
+.contWrap .answerBox span,
+.contWrap .answerBox applet,
+.contWrap .answerBox object,
+.contWrap .answerBox iframe,
+.contWrap .answerBox h1,
+.contWrap .answerBox h2,
+.contWrap .answerBox h3,
+.contWrap .answerBox h4,
+.contWrap .answerBox h5,
+.contWrap .answerBox h6,
+.contWrap .answerBox p,
+.contWrap .answerBox blockquote,
+.contWrap .answerBox pre,
+.contWrap .answerBox a,
+.contWrap .answerBox abbr,
+.contWrap .answerBox acronym,
+.contWrap .answerBox address,
+.contWrap .answerBox big,
+.contWrap .answerBox cite,
+.contWrap .answerBox code,
+.contWrap .answerBox del,
+.contWrap .answerBox dfn,
+.contWrap .answerBox em,
+.contWrap .answerBox img,
+.contWrap .answerBox ins,
+.contWrap .answerBox kbd,
+.contWrap .answerBox q,
+.contWrap .answerBox s,
+.contWrap .answerBox samp,
+.contWrap .answerBox small,
+.contWrap .answerBox strike,
+.contWrap .answerBox strong,
+.contWrap .answerBox sub,
+.contWrap .answerBox sup,
+.contWrap .answerBox tt,
+.contWrap .answerBox var,
+.contWrap .answerBox b,
+.contWrap .answerBox u,
+.contWrap .answerBox i,
+.contWrap .answerBox center,
+.contWrap .answerBox dl,
+.contWrap .answerBox dt,
+.contWrap .answerBox dd,
+.contWrap .answerBox ol,
+.contWrap .answerBox ul,
+.contWrap .answerBox li,
+.contWrap .answerBox fieldset,
+.contWrap .answerBox form,
+.contWrap .answerBox label,
+.contWrap .answerBox legend,
+.contWrap .answerBox table,
+.contWrap .answerBox caption,
+.contWrap .answerBox tbody,
+.contWrap .answerBox tfoot,
+.contWrap .answerBox thead,
+.contWrap .answerBox tr,
+.contWrap .answerBox th,
+.contWrap .answerBox td,
+.contWrap .answerBox article,
+.contWrap .answerBox aside,
+.contWrap .answerBox canvas,
+.contWrap .answerBox details,
+.contWrap .answerBox embed,
+.contWrap .answerBox figure,
+.contWrap .answerBox figcaption,
+.contWrap .answerBox footer,
+.contWrap .answerBox header,
+.contWrap .answerBox hgroup,
+.contWrap .answerBox menu,
+.contWrap .answerBox nav,
+.contWrap .answerBox output,
+.contWrap .answerBox ruby,
+.contWrap .answerBox section,
+.contWrap .answerBox summary,
+.contWrap .answerBox time,
+.contWrap .answerBox mark,
+.contWrap .answerBox audio,
+.contWrap .answerBox video,
+/* 이용약관 */
+.ecWrap .ecBody div,
+.ecWrap .ecBody span,
+.ecWrap .ecBody applet,
+.ecWrap .ecBody object,
+.ecWrap .ecBody iframe,
+.ecWrap .ecBody h1,
+.ecWrap .ecBody h2,
+.ecWrap .ecBody h3,
+.ecWrap .ecBody h4,
+.ecWrap .ecBody h5,
+.ecWrap .ecBody h6,
+.ecWrap .ecBody p,
+.ecWrap .ecBody blockquote,
+.ecWrap .ecBody pre,
+.ecWrap .ecBody a,
+.ecWrap .ecBody abbr,
+.ecWrap .ecBody acronym,
+.ecWrap .ecBody address,
+.ecWrap .ecBody big,
+.ecWrap .ecBody cite,
+.ecWrap .ecBody code,
+.ecWrap .ecBody del,
+.ecWrap .ecBody dfn,
+.ecWrap .ecBody em,
+.ecWrap .ecBody img,
+.ecWrap .ecBody ins,
+.ecWrap .ecBody kbd,
+.ecWrap .ecBody q,
+.ecWrap .ecBody s,
+.ecWrap .ecBody samp,
+.ecWrap .ecBody small,
+.ecWrap .ecBody strike,
+.ecWrap .ecBody strong,
+.ecWrap .ecBody sub,
+.ecWrap .ecBody sup,
+.ecWrap .ecBody tt,
+.ecWrap .ecBody var,
+.ecWrap .ecBody b,
+.ecWrap .ecBody u,
+.ecWrap .ecBody i,
+.ecWrap .ecBody center,
+.ecWrap .ecBody dl,
+.ecWrap .ecBody dt,
+.ecWrap .ecBody dd,
+.ecWrap .ecBody ol,
+.ecWrap .ecBody ul,
+.ecWrap .ecBody li,
+.ecWrap .ecBody fieldset,
+.ecWrap .ecBody form,
+.ecWrap .ecBody label,
+.ecWrap .ecBody legend,
+.ecWrap .ecBody table,
+.ecWrap .ecBody caption,
+.ecWrap .ecBody tbody,
+.ecWrap .ecBody tfoot,
+.ecWrap .ecBody thead,
+.ecWrap .ecBody tr,
+.ecWrap .ecBody th,
+.ecWrap .ecBody td,
+.ecWrap .ecBody article,
+.ecWrap .ecBody aside,
+.ecWrap .ecBody canvas,
+.ecWrap .ecBody details,
+.ecWrap .ecBody embed,
+.ecWrap .ecBody figure,
+.ecWrap .ecBody figcaption,
+.ecWrap .ecBody footer,
+.ecWrap .ecBody header,
+.ecWrap .ecBody hgroup,
+.ecWrap .ecBody menu,
+.ecWrap .ecBody nav,
+.ecWrap .ecBody output,
+.ecWrap .ecBody ruby,
+.ecWrap .ecBody section,
+.ecWrap .ecBody summary,
+.ecWrap .ecBody time,
+.ecWrap .ecBody mark,
+.ecWrap .ecBody audio,
+.ecWrap .ecBody video,
+/* 이용약관 팝업 */
+.popWrap .ecBody div,
+.popWrap .ecBody span,
+.popWrap .ecBody applet,
+.popWrap .ecBody object,
+.popWrap .ecBody iframe,
+.popWrap .ecBody h1,
+.popWrap .ecBody h2,
+.popWrap .ecBody h3,
+.popWrap .ecBody h4,
+.popWrap .ecBody h5,
+.popWrap .ecBody h6,
+.popWrap .ecBody p,
+.popWrap .ecBody blockquote,
+.popWrap .ecBody pre,
+.popWrap .ecBody a,
+.popWrap .ecBody abbr,
+.popWrap .ecBody acronym,
+.popWrap .ecBody address,
+.popWrap .ecBody big,
+.popWrap .ecBody cite,
+.popWrap .ecBody code,
+.popWrap .ecBody del,
+.popWrap .ecBody dfn,
+.popWrap .ecBody em,
+.popWrap .ecBody img,
+.popWrap .ecBody ins,
+.popWrap .ecBody kbd,
+.popWrap .ecBody q,
+.popWrap .ecBody s,
+.popWrap .ecBody samp,
+.popWrap .ecBody small,
+.popWrap .ecBody strike,
+.popWrap .ecBody strong,
+.popWrap .ecBody sub,
+.popWrap .ecBody sup,
+.popWrap .ecBody tt,
+.popWrap .ecBody var,
+.popWrap .ecBody b,
+.popWrap .ecBody u,
+.popWrap .ecBody i,
+.popWrap .ecBody center,
+.popWrap .ecBody dl,
+.popWrap .ecBody dt,
+.popWrap .ecBody dd,
+.popWrap .ecBody ol,
+.popWrap .ecBody ul,
+.popWrap .ecBody li,
+.popWrap .ecBody fieldset,
+.popWrap .ecBody form,
+.popWrap .ecBody label,
+.popWrap .ecBody legend,
+.popWrap .ecBody table,
+.popWrap .ecBody caption,
+.popWrap .ecBody tbody,
+.popWrap .ecBody tfoot,
+.popWrap .ecBody thead,
+.popWrap .ecBody tr,
+.popWrap .ecBody th,
+.popWrap .ecBody td,
+.popWrap .ecBody article,
+.popWrap .ecBody aside,
+.popWrap .ecBody canvas,
+.popWrap .ecBody details,
+.popWrap .ecBody embed,
+.popWrap .ecBody figure,
+.popWrap .ecBody figcaption,
+.popWrap .ecBody footer,
+.popWrap .ecBody header,
+.popWrap .ecBody hgroup,
+.popWrap .ecBody menu,
+.popWrap .ecBody nav,
+.popWrap .ecBody output,
+.popWrap .ecBody ruby,
+.popWrap .ecBody section,
+.popWrap .ecBody summary,
+.popWrap .ecBody time,
+.popWrap .ecBody mark,
+.popWrap .ecBody audio,
+.popWrap .ecBody video
+ {
+  vertical-align: revert !important;
+  text-decoration: revert !important;
+  list-style: revert !important;
+  font-style: revert !important;
+  padding : revert;
+  font: revert;
+  color: revert;
+}
+
+
+
+.layer-popupX {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.6);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 9999;
+}
+   
+/* 240821 수정 */    
+.popup-contentX {
+	background: white;
+	padding: 0;
+	border-radius: 10px;
+	background: #F4F9FD;
+	max-width: 628px;
+	max-height: calc(100% - 4rem); 
+	display: flex;
+    flex-direction: column;   
+	overflow: hidden;
+	position: relative;
+}
+/* -- 240821 수정 */
+
+.popup-contentX img {
+	width: 100%;
+	height: auto;
+	display:block;
+}
+
+.close-btnX {
+	position: absolute;
+	/* 240821 수정 */
+	top: 15px;
+    right: 15px;
+	width: 36px;
+	height: 36px;
+	background: url(/resources/images/ico_popup_close.svg) no-repeat center / 100% auto;
+	font-size: 0;
+	text-indent: -9999em;
+	/* background: none; */
+	/* -- 240821 수정 */
+	border:none;
+	cursor: pointer;
+}
+
+/* 250821 수정 */
+.popup-inner{
+	flex: 1;
+    overflow: auto;
+}
+
+.popup-btns{
+	flex: 0 0 auto;
+    display: flex;
+    justify-content: center;
+    margin: 0 24px;
+    padding-top: 16px;
+    padding-bottom: 24px;
+}
+
+.popup-btns button, 
+.popup-btns a{
+	position: relative;
+	min-width: 80px;
+    padding: 8px 16px;
+	border: 1px solid #ccc;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 400;
+	text-align: center;
+	line-height: 1.5;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.popup-btns > * + *{
+	margin-left: 8px;
+}
+
+.popup-cn{
+  width: 100%;
+  padding: 32px 24px 0;
+}
+
+.popup-cn *{
+  text-decoration: revert;
+  font-weight: revert;
+  font: revert;
+  font-size: revert;
+  letter-spacing: -.03em;
+  font-weight: 400;
+  line-height: 1.556;
+  color: #000;
+}
+
+.popup-cn *+*{
+  margin-top: 10px;
+}
+
+.popup-cn h1{
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.popup-cn h2{
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.popup-cn h3{
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.popup-cn h4{
+  font-size: 38px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.popup-cn h5{
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.popup-cn h6{
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.popup-cn p{
+  font-weight: 400;
+}
+
+.popup-cn strong{
+  font-weight: 600;
+}
+
+.popup-cn ul,
+.popup-cn ol{
+  list-style: none;
+}
+
+.popup-cn ul li,
+.popup-cn ol li{
+  position: relative;
+  padding-left: 1em;
+}
+
+.popup-cn ul li + li,
+.popup-cn ol li + li{
+  margin-top: 4px;
+}
+
+.popup-cn ul li:before{
+  content: "•";
+  position: absolute;
+  top: 0;
+  left: 0;
+  line-height: 1.4;
+}
+
+.popup-cn ol{
+  counter-reset: item;
+}
+
+.popup-cn ol li:before{
+  counter-increment: item;
+  content: counter(item) ".";
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.popup-cn a{
+  text-decoration: underline;
+  color: #246BEB;
+}
+/* -- 250821 수정 */
+
+
+@media (max-width: 768px) {
+	.popup-contentX {
+		width: 100%;
+		height: 100%;
+		border-radius: 0;
+		/* 240821 수정 */    
+		max-height: 100%;
+		/* padding: 0;
+		overflow: hidden; */
+		/* -- 240821 수정 */
+	}
+	
+	.popup-contentX img {
+		width: 100%;
+		height: 100%;
+		object-fit: contain;
+		display: block;
+	}
+	
+	/* 240821 수정 */    
+	.popup-cn{
+		padding: 24px 20px 20px;
+	}
+
+	.popup-btns{
+		margin: 0 20px;
+		padding-top: 12px;
+    	padding-bottom: 20px;
+	}
+	.popup-btns button, .popup-btns a{
+		flex: 1;
+		font-size: 14px;
+	}
+	/* .close-btnX {
+		position: absolute;
+		top: 15px;
+		right: 15px;
+		z-index: 10;
+		font-size: 20px;
+		color: white;
+		background: rgba(0, 0, 0, 0.4);
+		border-radius: 20%;
+		width: 66px;
+		height: 36px;
+		text-align: center;
+		line-height:16px;
+	} */
+	/* -- 240821 수정 */
+	
+}

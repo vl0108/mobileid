@@ -1,0 +1,656 @@
+<!-- 콜센터 전화번호 : 변경 필요-->
+
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=2.0" />
+        <!-- 고객센터 URL 카카오톡 공유시 미리보기 이미지 -->
+
+        <meta name="author" content="모바일 운전면허증 서비스" />
+        <meta name="keywords" content="모바일 운전면허, 모바일 운전면허증, 운전면허 서비스, 운전면허증" />
+        <meta name="description" content="" />
+        <meta name="copyright" content="38709 강원도 원주시 혁신로 2 (반곡동)" />
+        <link rel="shortcut icon" type="image/x-icon" href="resources/images/main/mdl_ico_homepage.ico" />
+        <link rel="icon" type="image/x-icon" href="resources/images/main/mdl_ico_homepage.ico" />
+        <title>모바일 신분증 - 도난/분실 신고 화면</title>
+
+        <!-- 전업무 공통 -->
+
+        <!-- CSS thirdparty -->
+        <link type="text/css" rel="stylesheet" href="resources/css/thirdparty/jqueryui.css" />
+
+        <link type="text/css" rel="stylesheet" href="resources/css/thirdparty/dynatree/ui.dynatree.css" />
+
+        <!-- CSS Calendar -->
+        <link type="text/css" rel="stylesheet" href="resources/css/calendar/calendar.css" />
+        <link type="text/css" rel="stylesheet" href="resources/css/calendar/jquery.monthpicker.css" />
+
+        <!-- CSS MIP -->
+        <link type="text/css" rel="stylesheet" href="resources/css/font.css" />
+        <link type="text/css" rel="stylesheet" href="resources/css/style.css?v=20250728163655" />
+        <link type="text/css" rel="stylesheet" href="resources/css/custom.css?v=20250728163655" />
+
+        <!-- JS thirdparty -->
+        <script src="resources/js/thirdparty/jquery-3.6.0.js"></script>
+        <script src="resources/js/thirdparty/jquery-ui.min.js"></script>
+        <script src="resources/js/thirdparty/jquery.fullPage.min.js"></script>
+
+        <script src="resources/js/thirdparty/jquery.form.js"></script>
+        <script src="resources/js/thirdparty/moment.js"></script>
+        <script src="resources/js/thirdparty/jquery.daterangepicker.js"></script>
+        <script src="resources/js/thirdparty/jquery.monthpicker.js"></script>
+        <script src="resources/js/thirdparty/jquery.mask.js"></script>
+        <script src="resources/js/thirdparty/jquery.blockUI.js"></script>
+        <script src="resources/js/thirdparty/handlebars.runtime-v4.7.7.js"></script>
+        <script src="resources/js/thirdparty/handlebars-v4.7.7.js"></script>
+        <script src="resources/js/thirdparty/jquery.dynatree.min.js"></script>
+
+        <!-- RSA -->
+        <script src="resources/js/thirdparty/rsa/rsa.js"></script>
+        <script src="resources/js/thirdparty/rsa/jsbn.js"></script>
+        <script src="resources/js/thirdparty/rsa/prng4.js"></script>
+        <script src="resources/js/thirdparty/rsa/rng.js"></script>
+
+        <!-- JS mip-com -->
+        <script>
+            var contextPath = "";
+            var environment = "prod";
+            var servername = "mois-midhps-ex-was2";
+            var sysTypecd = "HPS";
+        </script>
+        <script src="resources/js/common_jquery.js?v=20250728163655"></script>
+        <script src="resources/js/common_util.js?v=20250728163655"></script>
+        <script src="resources/js/common.js?v=20250728163655"></script>
+
+        <!-- 각 업무별 공통 -->
+
+        <script src="resources/js/hps_common.js?v=20250728163655"></script>
+        <script src="resources/js/script.js?v=20250728163655"></script>
+
+        <link rel="stylesheet" href="resources/slick/slick.css?v=20250728163655" />
+        <link rel="stylesheet" href="resources/slick/slick-theme.css?v=20250728163655" />
+        <script src="resources/slick/slick.min.js?v=20250728163655"></script>
+    </head>
+
+    <body>
+        <div class="wrap">
+            <!-- 콜센터 전화번호 : 변경 필요-->
+
+            <script>
+                $(document).ready(function () {
+                    $(".btn_top").click(function () {
+                        window.scrollTo(0, 0);
+                    });
+                });
+
+                // 도난/분실신고 페이지 이동
+                function goRoblosStmtCrtfcForm() {
+                    document.topForm.action = "/mip/hps/roblos/selectRoblosStmtCrtfcForm.do";
+                    document.topForm.submit();
+                }
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-main-content").addEventListener("keydown", function (e) {
+                        if (e.key === "Enter") {
+                            e.preventDefault();
+                            const focusableElements = document.querySelectorAll('a[href],button,input,textarea,select, [tabindex]:not([tabindex="-1"])');
+                            //focusableElements[18].focus();
+                            const content = document.getElementById("content");
+
+                            if (content) {
+                                if (!content.hasAttribute("tabindex")) {
+                                    content.setAttribute("tabindex", "-1");
+                                }
+                            }
+
+                            const index = Array.from(focusableElements).indexOf(content);
+                            if (index !== -1) {
+                                focusableElements[index].focus();
+                            } else {
+                                content.focus();
+                            }
+                        }
+                    });
+                });
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-main-content").addEventListener("click", function (e) {
+                        e.preventDefault();
+                        const focusableElements = document.querySelectorAll('a[href],button,input,textarea,select, [tabindex]:not([tabindex="-1"])');
+                        //focusableElements[18].focus();
+                        const content = document.getElementById("content");
+
+                        if (content) {
+                            if (!content.hasAttribute("tabindex")) {
+                                content.setAttribute("tabindex", "-1");
+                            }
+                        }
+
+                        const index = Array.from(focusableElements).indexOf(content);
+                        if (index !== -1) {
+                            focusableElements[index].focus();
+                        } else {
+                            content.focus();
+                        }
+                    });
+                });
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-top-content").addEventListener("keydown", function (e) {
+                        if (e.key === "Enter") {
+                            document.querySelector(".menu-item-top").focus();
+                        }
+                    });
+                });
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-top-content").addEventListener("click", function (e) {
+                        document.querySelector(".menu-item-top").focus();
+                    });
+                });
+            </script>
+
+            <ul class="skip">
+                <li><a href="#content" id="skip-to-main-content">본문 바로가기</a></li>
+                <li><a href="#gnb" id="skip-to-top-content">주메뉴 바로가기</a></li>
+            </ul>
+
+            <header>
+                <div class="navWrap">
+                    <nav>
+                        <div class="logo">
+                            <a href="/"> <img src="resources/images/main/img_logo.svg" alt="모바일 신분증 로고" /></a>
+                        </div>
+
+                        <div id="gnb" class="gnb">
+                            <ul>
+                                <li><a class="menu-item-top" data-menu-id="HPS01" data-first-left-menu-id="HPS01" data-first-left-menu-nm="모바일 신분증이란" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnMobileIdn.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 신분증이란</a></li>
+                                <li>
+                                    <a class="disable menu-item-top" data-menu-id="HPS06" data-first-left-menu-id="HPS0601" data-first-left-menu-nm="사용자" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnUser.do" onclick="cf_topMenuClick(this); return false;" href="javascript:void(0);">이용안내</a>
+                                    <div class="gnb_depthWrap">
+                                        <ul>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0601" data-first-left-menu-id="HPS0601" data-first-left-menu-nm="사용자" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnUser.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">사용자</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0602" data-first-left-menu-id="HPS0602" data-first-left-menu-nm="신원확인자" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnIdnty.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">신원확인자</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a class="disable menu-item-top" data-menu-id="HPS02" data-first-left-menu-id="HPS0207" data-first-left-menu-nm="모바일 주민등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMrc.do" onclick="cf_topMenuClick(this); return false;" href="javascript:void(0);">발급안내</a>
+                                    <div class="gnb_depthWrap">
+                                        <ul>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0207" data-first-left-menu-id="HPS0207" data-first-left-menu-nm="모바일 주민등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMrc.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 주민등록증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0201" data-first-left-menu-id="HPS0201" data-first-left-menu-nm="모바일 운전면허증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMdl.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 운전면허증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0202" data-first-left-menu-id="HPS0202" data-first-left-menu-nm="모바일 국가보훈등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMnh.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 국가보훈등록증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0205" data-first-left-menu-id="HPS0205" data-first-left-menu-nm="모바일 재외국민 신원확인증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMep.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 재외국민 신원확인증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0208" data-first-left-menu-id="HPS0208" data-first-left-menu-nm="모바일 외국인등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMfc.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 외국인등록증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0206" data-first-left-menu-id="HPS0206" data-first-left-menu-nm="모바일 국가기술자격증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMnt.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 국가기술자격증</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a class="disable menu-item-top" data-menu-id="HPS03" data-first-left-menu-id="HPS0301" data-first-left-menu-nm="공지사항" data-first-left-menu-url="/mip/hps/bbsManage/indexNoticeList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:void(0);">새소식</a>
+                                    <div class="gnb_depthWrap">
+                                        <ul>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0301" data-first-left-menu-id="HPS0301" data-first-left-menu-nm="공지사항" data-first-left-menu-url="/mip/hps/bbsManage/indexNoticeList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">공지사항</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0302" data-first-left-menu-id="HPS0302" data-first-left-menu-nm="소식/홍보" data-first-left-menu-url="/mip/hps/bbsManage/indexBbsList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">소식/홍보</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0303" data-first-left-menu-id="HPS0303" data-first-left-menu-nm="자료실" data-first-left-menu-url="/mip/hps/bbsManage/indexReferList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">자료실</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li><a class="menu-item-top" data-menu-id="HPS04" data-first-left-menu-id="HPS04" data-first-left-menu-nm="문의하기" data-first-left-menu-url="/mip/hps/svcCnter/indexSvcCnterList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">문의하기</a></li>
+                            </ul>
+                            <a href="https://dev.mobileid.go.kr" target="_blank" class="btn_dev" title="개발지원센터이동(새 창 열림)">개발지원센터</a><a href="javascript:goRoblosStmtCrtfcForm();" class="btn_lost" title="도난/분실신고이동">도난/분실신고</a>
+
+                            <div class="btn_gnb"></div>
+                        </div>
+                    </nav>
+                </div>
+
+                <form id="topForm" name="topForm" method="post" onsubmit="return false;"></form>
+            </header>
+
+            <div class="breadCrumb">
+                <ul>
+                    <li><a href="/">홈</a></li>
+                    <li><a href="javascript:void(0);" style="cursor: default">도난/분실신고</a></li>
+                    <li class="on" title="현재 위치"><a href="javascript:void(0);" style="cursor: default">도난/분실신고</a></li>
+                </ul>
+            </div>
+
+            <!-- 콜센터 전화번호 : 변경 필요-->
+
+            <script src="/transkey/transkey.js"></script>
+            <link rel="stylesheet" type="text/css" href="/transkey/transkey.css" />
+
+            <style>
+                #encIhidnumTx2:focus {
+                    border: solid 3px;
+                }
+
+                #ihidnumTx1:focus {
+                    border: solid 2px;
+                }
+
+                #mobileno:focus {
+                    border: solid 2px;
+                    border-color: #cf3c44;
+                }
+
+                #keyPadButton:focus {
+                    border: solid 2px;
+                    border-color: #cf3c44;
+                }
+            </style>
+
+            <script>
+                let frn = "N";
+                $(document).ready(function () {
+                    var keypadPopUp = false;
+
+                    initTranskey();
+
+                    $(document.myForm).cf_toggleMask(true); //마스크 처리
+
+                    $("#nm").on("keyup", function () {
+                        if (frn == "N") {
+                            $(this).val(
+                                $(this)
+                                    .val()
+                                    .replace(/[^ㄱ-ㅎ|ㅏ-ㅣ|가-힣|a-z|A-Z|ㆍᆞᆢ]/gi, "")
+                            );
+                            $(this).attr("maxlength", 20);
+                        } else {
+                            $(this).attr("maxlength", 100);
+                        }
+                        fn_nm_chk($(this));
+                    });
+
+                    $("#ihidnumTx1").on("keyup", function () {
+                        fn_ihidnum_chk();
+                    });
+
+                    $("#encIhidnumTx2").on("keyup", function (e) {
+                        fn_ihidnum_chk();
+
+                        if ($(this).val().length == 0 && e.keyCode == 8) {
+                            $("#ihidnumTx1").focus();
+                        }
+                    });
+
+                    $("#encIhidnumTx2").on("keyup", function (e) {
+                        fn_ihidnum_chk();
+
+                        if ($(this).val().length == 0 && e.keyCode == 8) {
+                            $("#ihidnumTx1").focus();
+                        }
+                    });
+
+                    $("#mobileno").on("keyup", function () {
+                        fn_mobileno_chk($(this));
+                    });
+
+                    $("#mobileno").on("focus", function () {
+                        fn_ihidnum_chk();
+                        fn_mobileno_chk($(this));
+                    });
+
+                    $("#ovseaMobileno").on("focus", function () {
+                        fn_ihidnum_chk();
+                        //fn_mobileno_chk($(this));
+                    });
+
+                    // 재외동포청 관련 함수
+                    // 발급기관 도난 분실 관련기능 구현 후 테스트 필요
+                    fn_chk_mbtl_num();
+
+                    //2024-07-08 키패드 이벤트 추가
+                    document.getElementById("keyPad").addEventListener("click", function () {
+                        if (keypadPopUp) {
+                            keypadPopUp = false;
+                        } else {
+                            keypadPopUp = true;
+                        }
+
+                        if (keypadPopUp) {
+                            var inputElement = document.getElementById("encIhidnumTx2");
+                            fnClickTransKey(inputElement);
+                        } else {
+                            $("#mobileno").focus();
+                        }
+                    });
+
+                    // 2024-09-10 내국인/외국인 선택 추가
+                    $(".btn-local, .btn-foreign").on("click", function () {
+                        console.log($(this).text());
+                        if ($(this).text() == "내국인") {
+                            frn = "N";
+                        }
+                        if ($(this).text() == "외국인") {
+                            frn = "Y";
+                        }
+
+                        $(".user-type-bx > button").removeClass("on");
+                        $(this).addClass("on");
+
+                        var label = $(this).attr("aria-label");
+                        $(".lbl_ihid").text(label);
+                        $("#ihidnumTx1").attr("title", label + " 앞자리");
+                        $("#encIhidnumTx2").attr("title", label + " 뒷자리");
+
+                        $("#chkYn").prop("checked", false).trigger("change");
+                        if ($(this).hasClass("btn-local")) {
+                            $(".frgNtn").show();
+                        } else {
+                            $(".frgNtn").hide();
+                        }
+                    });
+                });
+
+                function fnClickTransKey(obj) {
+                    tk.onKeyboard(obj);
+                    fn_ihidnum_chk();
+                }
+
+                function fn_nm_chk(obj) {
+                    var bChk = false;
+                    if (obj.val().length < 2) {
+                        bChk = true;
+                    }
+                    if (bChk) {
+                        if ($("#nm_group").hasClass("error") != true) {
+                            $("#nm_group").addClass("error");
+                            $("#nm_error_msg").html("이름을 다시 확인해주세요.");
+                        }
+                    } else {
+                        $("#nm_group").removeClass("error");
+                        $("#nm_error_msg").html("");
+                        $("#nm_error_msg").removeAttr("tabindex");
+                    }
+                    return bChk;
+                }
+
+                function fn_ihidnum_chk() {
+                    var ihdNum = $("#ihidnumTx1").val() + $("#encIhidnumTx2").val();
+
+                    var bChk = false;
+
+                    if (ihdNum.length < 13) {
+                        bChk = true;
+                    }
+
+                    if (bChk) {
+                        if ($("#ihidnum_group").hasClass("error") != true) {
+                            $("#ihidnum_group").addClass("error");
+                            $("#encIhidnumTx2").css("border-color", "#FF392B");
+                            $("#ihidnumTx1").css("border-color", "#FF392B");
+                            $("#ihidnum_error_msg").html("주민등록번호를 다시 확인해주세요.");
+                        }
+                    } else {
+                        $("#ihidnum_group").removeClass("error");
+
+                        $("#ihidnumTx1").css("border-color", "#b9c8cf");
+                        $("#encIhidnumTx2").css("border-color", "#b9c8cf");
+
+                        $("#ihidnum_error_msg").html("");
+                        $("#ihidnum_error_msg").removeAttr("tabindex");
+                    }
+                    return bChk;
+                }
+
+                function fn_mobileno_chk(obj) {
+                    var str = obj.val();
+
+                    var bChk = false;
+                    if (str.indexOf("02") == 0 && str.length >= 11 && str.length <= 12) {
+                        //02인경우 11~12
+                        bChk = false;
+                    } else if (str.length >= 12 && str.length <= 13) {
+                        //나머지는 12~13
+                        bChk = false;
+                    } else {
+                        bChk = true;
+                    }
+
+                    if (bChk) {
+                        if ($("#mobileno_group").hasClass("error") != true) {
+                            $("#mobileno_group").addClass("error");
+                            $("#mobileno_error_msg").html("휴대폰번호를 다시 확인해주세요.");
+                        }
+                    } else {
+                        $("#mobileno_group").removeClass("error");
+                        $("#mobileno_error_msg").html("");
+                        $("#mobileno_error_msg").removeAttr("tabindex");
+                    }
+                    return bChk;
+                }
+
+                // 재외동포청 관련 추가
+                function fn_chk_mbtl_num() {
+                    $("#ovseaMbtlnum").hide();
+                    $("#mbtlNum").show();
+
+                    // 재외국민 체크 여부
+                    $("#chkYn").change(function () {
+                        if ($('input:checkbox[id="chkYn"]').is(":checked")) {
+                            $("#ovseaMbtlnum").show();
+                            $("#mbtlNum").hide();
+                            $("#mobileno").val("");
+                        } else {
+                            $("#ovseaMbtlnum").hide();
+                            $("#mbtlNum").show();
+                            $("#ovseaMobileno").val("");
+
+                            $("#mobileno").on("keyup", function () {
+                                fn_mobileno_chk($(this));
+                            });
+                        }
+                    });
+                }
+
+                // 1차인증 진행
+                function fnSelectRoblosStmtCrtfc() {
+                    var bChk = false;
+
+                    //추후 미니멈 자릿수 정해야함.
+                    if (!$('input:checkbox[id="chkYn"]').is(":checked")) {
+                        if (fn_mobileno_chk($("#mobileno"))) {
+                            $("#mobileno").focus();
+                            if (!bChk) bChk = true;
+                        }
+                    }
+
+                    if (fn_ihidnum_chk()) {
+                        $("#ihidnumTx1").focus();
+                        if (!bChk) bChk = true;
+                    }
+                    if (fn_nm_chk($("#nm"))) {
+                        $("#nm").focus();
+                        if (!bChk) bChk = true;
+                    }
+                    if (!cf_validate($("#myForm"))) {
+                        // 필수값, 최대bytes 체크
+                        return;
+                    }
+                    if (bChk) {
+                        return;
+                    }
+
+                    if ($("#reportYN").val() == "Y") {
+                        alert("처리 중입니다. 잠시만 기다려 주세요.");
+                        return false;
+                    }
+
+                    // transkey 암호화
+                    tk.fillEncData();
+
+                    $("#myForm").ajaxSubmit({
+                        url: "/mip/hps/roblos/selectTkRoblosStmtCrtfc.do",
+                        success: function (data) {
+                            // 다음화면으로 이동
+                            $("input[name='reportYN']").val("Y");
+
+                            if (!data.nextUrl == "/mip/hps/roblos/selectRoblosStmtCrtfcSecForm.do") {
+                                alert("인증되었습니다.");
+                            }
+
+                            if (data.nextUrl == "mip/hps/roblos/selectRoblosIdnList.do") {
+                                document.myForm.action = "/mip/hps/roblos/selectRoblosIdnList.do";
+                                //                 document.myForm.action = "https://www.mobileid.go.kr/mip/hps/roblos/selectRoblosIdnList.do";
+                            } else {
+                                document.myForm.action = data.nextUrl.startsWith("/") ? data.nextUrl : "/" + data.nextUrl;
+                            }
+
+                            document.myForm.submit();
+                        },
+                    });
+                }
+            </script>
+
+            <form id="myForm" name="myForm" method="post" onsubmit="return false;">
+                <input type="submit" style="display: none" /><!-- submit 버튼 히든 처리 -->
+                <input type="hidden" name="ihidnum" />
+                <input type="hidden" id="reportYN" name="reportYN" value="N" />
+
+                <div id="content" tabindex="-1" class="contWrap lost lost_2">
+                    <h3 class="contTitle">도난/분실신고 및 내역 조회</h3>
+                    <div class="guideWrap-2">
+                        <div class="contGroup lost lost_2">
+                            <div class="contHeader">
+                                <h4>아래 정보를 입력해주세요.</h4>
+                            </div>
+                            <div class="user-type-bx">
+                                <button class="btn-local on" aria-label="주민등록번호">내국인</button>
+                                <button class="btn-foreign" aria-label="외국인등록번호/거소신고번호">외국인</button>
+                            </div>
+
+                            <div class="contBody">
+                                <!-- 이름 -->
+                                <div class="inputGroup" id="nm_group">
+                                    <label class="lbl_input" for="nm">이름 입력</label><sup>(필수*)</sup>
+                                    <input type="text" name="nm" id="nm" placeholder="이름 입력" maxlength="20" aria-describedby="nm_error_msg" />
+                                    <label class="frgNtn" for="chkYn"> <input type="checkbox" id="chkYn" name="chkYn" /><span></span><span>재외국민 신원확인증 보유 시 체크해 주세요.</span> </label>
+                                    <p class="txtInfo" id="nm_error_msg"></p>
+                                    <!-- <button class="btn_clear"></button> -->
+                                </div>
+                                <!-- 주민등록번호 -->
+                                <div class="inputGroup" id="ihidnum_group">
+                                    <label class="lbl_input lbl_ihid" for="ihidnumTx1">주민등록번호</label><sup>(필수*)</sup>
+                                    <div class="w-100 row">
+                                        <label class="ihidnumFont" style="font-size: xx-small"
+                                            >앞 6자리:
+                                            <input type="text" name="ihidnumTx1" id="ihidnumTx1" title="주민등록번호 앞자리" data-fmt="000000" placeholder="앞 6자리 입력" maxlength="6" class="w-48" aria-describedby="ihidnum_error_msg" />
+                                        </label>
+                                        <span>-</span>
+                                        <label class="ihidnumFont" style="font-size: xx-small"
+                                            >뒤 7자리:
+                                            <input type="password" name="encIhidnumTx2" id="encIhidnumTx2" data-tk-kbdType="number" onclick="fnClickTransKey(this)" class="w-48" title="주민등록번호 뒷자리" placeholder="뒤 7자리 입력" maxlength="7" readonly />
+                                        </label>
+                                        <button class="keyPadButton" id="keyPad" aria-label="가상키보드 영역입니다."></button>
+                                    </div>
+                                    <p class="txtInfo" id="ihidnum_error_msg"></p>
+                                </div>
+                                <!-- 휴대폰번호 -->
+                                <div class="inputGroup" id="mobileno_group">
+                                    <div id="mbtlNum">
+                                        <label class="lbl_input" for="mobileno">휴대폰 번호</label><sup>(필수*)</sup>
+                                        <input type="text" name="mobileno" id="mobileno" data-fmt="telNo" placeholder="휴대폰번호 11자리 입력 (-없이)" aria-describedby="mobileno_error_msg" autocomplete="off" />
+                                        <p class="txtInfo" id="mobileno_error_msg"></p>
+                                    </div>
+                                    <div id="ovseaMbtlnum" style="display: none">
+                                        <label class="lbl_input" for="ovseaMobileno">해외 번호</label><sup>(필수*)</sup>
+                                        <input type="text" name="ovseaMobileno" id="ovseaMobileno" placeholder="해외번호를 -없이 숫자만 입력해주세요." data-fmt="00000000000000000000" autocomplete="off" />
+                                    </div>
+                                </div>
+                                <!-- 주의사항 -->
+                                <div class="guideBox warning mb-10">
+                                    <h5 class="boxTit">주의사항</h5>
+                                    <p>본인이 아닌 도난/분실 허위 신고는 <span class="txt-blue">주민등록법 제37조 8항에 의거하여 3년이하의 징역 또는 3천만원 이하의 벌금이 부가</span>될 수 있음을 고지하며, <span class="txt-blue">신고자의 IP가 수집</span>되고 있음을 알려드립니다.</p>
+                                </div>
+                            </div>
+
+                            <div class="contBtn">
+                                <div class="btnGroup row center">
+                                    <button class="btn btn_primary" onclick="fnSelectRoblosStmtCrtfc();">도난/분실 신고 및 내역 조회하기</button>
+                                </div>
+                            </div>
+                        </div>
+                        <section class="subCont faq_01">
+                            <h3 class="mb-35">도난/분실<br />전화 신고 접수</h3>
+                            <div class="subImg"></div>
+                            <div class="btnArea">
+                                <a class="btn btn_primary lost" href="tel:1688-0990">1688-0990</a>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </form>
+
+            <!-- 콜센터 전화번호 : 변경 필요-->
+
+            <!-- 푸터 -->
+            <footer>
+                <div class="footArea">
+                    <div class="footLayout">
+                        <div class="footLeft">
+                            <ul class="link">
+                                <li>
+                                    <a href="/mip/hps/accter/selectAccterDetail.do">이용약관</a>
+                                </li>
+                                <li>
+                                    <a href="/mip/hps/indvdlinfo/selectAccterDetail.do" class="bold" style="color: #4b95e0">개인정보처리방침</a>
+                                </li>
+                                <li>
+                                    <a href="/mip/hps/svcCnter/indexSvcCnterList.do">고객센터</a>
+                                </li>
+                            </ul>
+                            <!-- <ul class="sns">
+                    <li>
+                        <a href="#" class="instagram">인스타그램</a>
+                    </li>
+                    <li>
+                        <a href="#" class="facebook">페이스북</a>
+                    </li>
+                    <li>
+                        <a href="#" class="blog">블로그</a>
+                    </li>
+                    <li>
+                        <a href="#" class="youtube">유투브</a>
+                    </li>
+                </ul> -->
+                        </div>
+                        <div class="footRight">
+                            <div>
+                                <div class="footCi">
+                                    <img src="resources/images/main/img_footer_logo.png" alt="행정안전부 로고" />
+                                </div>
+                                <address>
+                                    <span>(30112) 세종특별자치시 도움6로 42(어진동)<br /></span>
+                                    <span>ⓒ Ministry of the Interior and Safety. All Rights Reserved.</span>
+                                </address>
+
+                                <!-- 셀렉트 옵션창 열기 : familyLinks에 on 클래스 추가 -->
+                            </div>
+                        </div>
+                        <div class="footEnd">
+                            <a href="resources/images/main/wa_certification_2024.pdf" target="_blank" title="새창열림">
+                                <img src="resources/images/main/wa_mark_2024.png" alt="과학기술정보통신부 WA(WEB접근성) 품질인증 마크,웹와치(WebWatch) 2023.5.20 ~ 2024.5.19" title="WA 품질인증 마크, 웹와치(WebWatch) 2023.5.20 ~ 2024.5.19" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+            <button class="btn_top" aria-label="위 버튼" title="위"></button>
+        </div>
+
+        <!-- 파일,다이얼로그등 임시 처리용 Form -->
+        <form id="tempForm" name="tempForm" method="post" onsubmit="return false;"></form>
+        <!-- 모달 dialog용 -->
+        <div id="modalPopup" class="modalPopup" style="display: none"></div>
+        <!-- RSA 암호화용 -->
+        <input type="hidden" id="RSA_MODULUS" value="bebaf6e9c6a0ddd6612ca60fe35a271bf7dc174ee424946cf954313aa1e58c8a023ed2fe4a82bb272c7046db1e804a7fb9e33297f3cb012e96a8f703f3ef04d2ba9e2ca975aef72e842f926d1f573b0d043ba62219507f85dce8c6948b81c8f3e64554ce671b966ad4e5405c09e28848d4cfbe3231ad3f8b0938e85b59eb2c5e272c0f9575a4e26217541356ea960af71f5f8e47a3682da1a65398638e478a13389147d3951658278d37e00ae5b423d9bd0a4434020443c6b9bf8ddf7c3c98e4756d9e43996d6ff8d355f3bedfebca5f0dfbf519a440285e1582a11c180390d3dbb830a18f912a98471d1366630538b4f459353ff0848047f2597c887cbd151d" />
+        <input type="hidden" id="RSA_EXPONENT" value="10001" />
+    </body>
+</html>

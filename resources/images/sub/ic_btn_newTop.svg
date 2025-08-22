@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54">
+    <defs>
+        <style>
+            .cls-3{fill:#1f57f5}.cls-4{fill:#0573f1}
+        </style>
+    </defs>
+    <g id="ic_btn_new" transform="translate(7713.963 3754.963)">
+        <g id="그룹_204314" data-name="그룹 204314" transform="translate(-7710.804 -3746.277)">
+            <rect id="사각형_280568" data-name="사각형 280568" width="42.394" height="32.143" rx="4" transform="translate(0 4.485)" style="fill:#d6e3ff"/>
+            <g id="그룹_204313" data-name="그룹 204313" transform="translate(5.308 13.107)" style="isolation:isolate">
+                <circle id="타원_1061" data-name="타원 1061" class="cls-3" cx="3.285" cy="3.285" r="3.285" transform="translate(2.64)"/>
+                <path id="패스_227592" data-name="패스 227592" class="cls-3" d="M138.894 470.4h-8.859a1.5 1.5 0 0 1-1.5-1.494v-1.5a3.986 3.986 0 0 1 3.986-3.986h3.879a3.986 3.986 0 0 1 3.986 3.986v1.5a1.494 1.494 0 0 1-1.492 1.494z" transform="translate(-128.54 -455.496)"/>
+            </g>
+            <path id="패스_227593" data-name="패스 227593" class="cls-4" d="M158.085 461.893H144.67a1.473 1.473 0 1 1 0-2.947h13.415a1.473 1.473 0 1 1 0 2.947z" transform="translate(-123.492 -442.31)"/>
+            <path id="패스_227594" data-name="패스 227594" class="cls-4" d="M152.336 467.831h-7.666a1.473 1.473 0 1 1 0-2.947h7.666a1.473 1.473 0 1 1 0 2.947z" transform="translate(-123.492 -442.415)"/>
+            <circle id="타원_1062" data-name="타원 1062" cx="7.058" cy="7.058" r="7.058" transform="translate(33.609)" style="fill:#17d39c"/>
+            <path id="패스_227595" data-name="패스 227595" d="M166.573 453a.983.983 0 0 1-.747-.343l-2.676-3.125v2.486a.982.982 0 1 1-1.965 0v-5.144a.983.983 0 0 1 1.729-.64l2.676 3.126v-2.486a.982.982 0 0 1 1.965 0v5.144a.982.982 0 0 1-.982.982z" transform="translate(-123.811 -442.389)" style="fill:#f6f8f9"/>
+        </g>
+        <path id="사각형_280599" data-name="사각형 280599" transform="translate(-7713.963 -3754.963)" style="fill:none" d="M0 0h54v54H0z"/>
+    </g>
+</svg>

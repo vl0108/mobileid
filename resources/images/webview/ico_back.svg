@@ -1,0 +1,12 @@
+<svg id="btn_ic_back" data-name="btn/ic/back" xmlns="http://www.w3.org/2000/svg" width="28" height="28">
+    <defs>
+        <style>
+            .cls-2{fill:none;stroke:#4a4a4a;stroke-width:1.5px}
+        </style>
+    </defs>
+    <path id="사각형_280032" data-name="사각형 280032" style="fill:none" d="M0 0h28v28H0z"/>
+    <g id="그룹_2852" data-name="그룹 2852" transform="translate(-18 -22.802)">
+        <path id="패스_309" data-name="패스 309" class="cls-2" d="m-5152.862-5227-3 2.952-6.072 5.982 9.069 8.616" transform="translate(5181.931 5254.802)"/>
+        <path id="패스_3791" data-name="패스 3791" class="cls-2" d="M-8601-18693.422h24.689" transform="translate(8621 18730)"/>
+    </g>
+</svg>

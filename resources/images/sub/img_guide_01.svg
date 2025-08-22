@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165.493" height="165.493" viewBox="0 0 165.493 165.493">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="패스_268452" data-name="패스 268452" d="M82.747,0A82.747,82.747,0,1,1,0,82.747,82.747,82.747,0,0,1,82.747,0Z" transform="translate(0)" fill="#9ea8c6"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <circle id="타원_1587" data-name="타원 1587" cx="82.5" cy="82.5" r="82.5" transform="translate(0.133 0.173)" fill="#536ca7"/>
+    </clipPath>
+    <filter id="패스_268453" x="59.025" y="41.845" width="73" height="98" filterUnits="userSpaceOnUse">
+      <feOffset dx="-1" dy="2" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feFlood flood-opacity="0.102"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <clipPath id="clip-path-3">
+      <rect id="사각형_285940" data-name="사각형 285940" width="48.773" height="48.78" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="그룹_245415" data-name="그룹 245415" transform="translate(-360 -951.655)">
+    <rect id="사각형_285899" data-name="사각형 285899" width="64" height="89" transform="translate(424 996)" fill="none"/>
+    <g id="그룹_245276" data-name="그룹 245276">
+      <g id="마스크_그룹_235095" data-name="마스크 그룹 235095" transform="translate(360 951.655)" clip-path="url(#clip-path)">
+        <g id="그룹_245187" data-name="그룹 245187" transform="translate(-504.755 -249.068)">
+          <rect id="사각형_285891" data-name="사각형 285891" width="1589" height="622" transform="translate(-0.112 0.413)" fill="none"/>
+        </g>
+        <path id="패스_268448" data-name="패스 268448" d="M82.747,0A82.747,82.747,0,1,1,0,82.747,82.747,82.747,0,0,1,82.747,0Z" transform="translate(0)" fill="#9ea8c6"/>
+        <rect id="사각형_285892" data-name="사각형 285892" width="176" height="73" transform="translate(-4.867 113.345)" fill="#5b678b" opacity="0.8"/>
+        <g id="그룹_245188" data-name="그룹 245188" transform="translate(9.569 37.074)" opacity="0.8">
+          <path id="사각형_285893" data-name="사각형 285893" d="M5,0H58.97a5,5,0,0,1,5,5V76.373a0,0,0,0,1,0,0H0a0,0,0,0,1,0,0V5A5,5,0,0,1,5,0Z" transform="translate(0 0)" fill="#6b7bac"/>
+          <rect id="사각형_285894" data-name="사각형 285894" width="7.913" height="7.913" rx="1" transform="translate(8.181 9.247)" fill="#fff"/>
+          <rect id="사각형_285895" data-name="사각형 285895" width="7.913" height="7.913" rx="1" transform="translate(8.181 22.882)" fill="#fff"/>
+          <path id="사각형_285896" data-name="사각형 285896" d="M4,0H40.827a4,4,0,0,1,4,4V54.667a0,0,0,0,1,0,0H0a0,0,0,0,1,0,0V4A4,4,0,0,1,4,0Z" transform="translate(28.764 21.786)" fill="#b8c5ed"/>
+          <rect id="사각형_285897" data-name="사각형 285897" width="7.913" height="7.913" rx="1" transform="translate(33.633 28.74)" fill="#fff"/>
+          <path id="사각형_285898" data-name="사각형 285898" d="M2,0h8.519a2,2,0,0,1,2,2V14.817a0,0,0,0,1,0,0H0a0,0,0,0,1,0,0V2A2,2,0,0,1,2,0Z" transform="translate(44.477 61.636)" fill="#6b7bac" opacity="0.399"/>
+        </g>
+      </g>
+      <g id="그룹_245272" data-name="그룹 245272" transform="translate(5.525)">
+        <g id="그룹_245189" data-name="그룹 245189" transform="translate(-5)">
+          <g transform="matrix(1, 0, 0, 1, 359.47, 951.65)" filter="url(#패스_268453)">
+            <path id="패스_268453-2" data-name="패스 268453" d="M58.869,0H15.9a5.128,5.128,0,0,0-3.338,1.235L1.791,10.464A5.132,5.132,0,0,0,0,14.36V83.869A5.13,5.13,0,0,0,5.13,89H58.869A5.131,5.131,0,0,0,64,83.869V5.131A5.131,5.131,0,0,0,58.869,0" transform="translate(64.53 44.35)" fill="#edf2f8"/>
+          </g>
+          <path id="패스_268454" data-name="패스 268454" d="M1,14l12.361-.091A1.553,1.553,0,0,0,15,12.358V1H14V13H1Z" transform="translate(424 996)" fill="#d5e1ef"/>
+          <path id="패스_268455" data-name="패스 268455" d="M51.828,37H31.172A3.172,3.172,0,0,1,28,33.828V12.172A3.172,3.172,0,0,1,31.172,9H51.828A3.172,3.172,0,0,1,55,12.172V33.828A3.172,3.172,0,0,1,51.828,37" transform="translate(424 996)" fill="#c5d5f0"/>
+          <path id="패스_268456" data-name="패스 268456" d="M56.5,48H7.5a1.5,1.5,0,0,1,0-3h49a1.5,1.5,0,0,1,0,3" transform="translate(424 996)" fill="#d5e1ef"/>
+          <path id="패스_268457" data-name="패스 268457" d="M16.5,58h-9a1.5,1.5,0,0,1,0-3h9a1.5,1.5,0,0,1,0,3" transform="translate(424 996)" fill="#d5e1ef"/>
+          <path id="패스_268458" data-name="패스 268458" d="M56.5,58h-30a1.5,1.5,0,0,1,0-3h30a1.5,1.5,0,0,1,0,3" transform="translate(424 996)" fill="#d5e1ef"/>
+          <path id="패스_268459" data-name="패스 268459" d="M56.5,68H7.5a1.5,1.5,0,0,1,0-3h49a1.5,1.5,0,0,1,0,3" transform="translate(424 996)" fill="#d5e1ef"/>
+          <path id="패스_268460" data-name="패스 268460" d="M35.5,78H7.5a1.5,1.5,0,0,1,0-3h28a1.5,1.5,0,0,1,0,3" transform="translate(424 996)" fill="#d5e1ef"/>
+          <path id="패스_268461" data-name="패스 268461" d="M56.5,78h-12a1.5,1.5,0,0,1,0-3h12a1.5,1.5,0,0,1,0,3" transform="translate(424 996)" fill="#d5e1ef"/>
+        </g>
+        <g id="그룹_245271" data-name="그룹 245271" transform="matrix(0.998, 0.07, -0.07, 0.998, 393.877, 1021.969)">
+          <g id="그룹_245270" data-name="그룹 245270" transform="translate(0 0)" clip-path="url(#clip-path-3)">
+            <path id="패스_268516" data-name="패스 268516" d="M25.64,19.319a.676.676,0,0,1,1.072.154L30.836,27l3.527,6.451a.675.675,0,0,1-.918.916l-6.439-3.536-7.531-4.126a.676.676,0,0,1-.154-1.072Z" transform="translate(14.253 14.251)" fill="#fff"/>
+            <path id="패스_268517" data-name="패스 268517" d="M.243,7.843l32.5,32.5c1.021,1.019,3.2-.28,5.3-2.378s3.319-4.2,2.3-5.221L7.842.244Z" transform="translate(0.181 0.182)" fill="#ff7e78"/>
+            <path id="패스_268518" data-name="패스 268518" d="M8.022.42c1.019,1.021-.873,2.527-2.971,4.624S1.44,9.04.423,8.019s.36-2.773,2.46-4.871S7-.6,8.022.42" transform="translate(0.003 0.005)" fill="#fff"/>
+            <path id="패스_268519" data-name="패스 268519" d="M27.7,24.2l3.2,5.852a.629.629,0,0,1-.855.853L24.2,27.7a.629.629,0,0,1-.143-1L26.7,24.057a.631.631,0,0,1,1,.143" transform="translate(17.794 17.793)" fill="#ff7e78"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

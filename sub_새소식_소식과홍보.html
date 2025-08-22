@@ -1,0 +1,580 @@
+<!-- 콜센터 전화번호 : 변경 필요-->
+
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=2.0" />
+        <meta name="author" content="행정안전부" />
+        <meta name="keywords" content="모바일 주민등록, 모바일 운전면허 , 모바일 주민등록증, 주민등록증, 모바일 운전면허증, 운전면허증, 신분증, 모바일 신분증, 신분증 서비스, 행정안전부, 신원확인" />
+        <meta name="description" content="모바일 신분증 소개, 이용안내, 모바일 주민등록증 발급안내, 모바일 운전면허증 발급안내, 모바일 국가보훈등록증 발급안내, 모바일 재외국민 신원확인증 발급안내, 모바일 외국인등록증 발급안내, 모바일 국가기술자격증 발급안내, 문의하기 ,도난/분실 신고 등 제공" />
+        <meta name="robots" content="index,follow" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="모바일 신분증" />
+        <meta property="og:url" content="https://www.mobileid.go.kr/" />
+        <meta property="og:image" content="https://www.mobileid.go.kr/resources/images/main/mdl_ico_kakao.jpg" />
+        <meta property="og:description" content="모바일 신분증 소개, 이용안내, 모바일 주민등록증 발급안내, 모바일 운전면허증 발급안내, 모바일 국가보훈등록증 발급안내, 모바일 재외국민 신원확인증 발급안내, 모바일 외국인등록증 발급안내, 모바일 국가기술자격증 발급안내, 문의하기, 도난/분실 신고 등 제공" />
+        <link rel="shortcut icon" type="image/x-icon" href="resources/images/main/mdl_ico_homepage.ico" />
+        <link rel="icon" type="image/x-icon" href="resources/images/main/mdl_ico_homepage.ico" />
+        <meta property="twitter:card" content="photo" />
+        <meta property="twitter:title" content="모바일 신분증" />
+        <meta property="twitter:url" content="https://www.mobileid.go.kr/" />
+        <meta property="twitter:image" content="https://www.mobileid.go.kr/resources/images/main/mdl_ico_kakao.jpg" />
+        <meta property="twitter:description" content="모바일 신분증 소개, 이용안내, 발급안내, 도난/분실 신고 등 제공" />
+        <meta property="twitter:domain" content="모바일 신분증" />
+
+        <title>모바일 신분증 - 소식/홍보</title>
+
+        <!-- 전업무 공통 -->
+
+        <!-- CSS thirdparty -->
+        <link type="text/css" rel="stylesheet" href="resources/css/thirdparty/jqueryui.css" />
+
+        <link type="text/css" rel="stylesheet" href="resources/css/thirdparty/dynatree/ui.dynatree.css" />
+
+        <!-- CSS Calendar -->
+        <link type="text/css" rel="stylesheet" href="resources/css/calendar/calendar.css" />
+        <link type="text/css" rel="stylesheet" href="resources/css/calendar/jquery.monthpicker.css" />
+
+        <!-- CSS MIP -->
+        <link type="text/css" rel="stylesheet" href="resources/css/font.css" />
+        <link type="text/css" rel="stylesheet" href="resources/css/style.css?v=20250728153353" />
+        <link type="text/css" rel="stylesheet" href="resources/css/custom.css?v=20250728153353" />
+
+        <!-- JS thirdparty -->
+        <script src="resources/js/thirdparty/jquery-3.6.0.js"></script>
+        <script src="resources/js/thirdparty/jquery-ui.min.js"></script>
+        <script src="resources/js/thirdparty/jquery.fullPage.min.js"></script>
+
+        <script src="resources/js/thirdparty/jquery.form.js"></script>
+        <script src="resources/js/thirdparty/moment.js"></script>
+        <script src="resources/js/thirdparty/jquery.daterangepicker.js"></script>
+        <script src="resources/js/thirdparty/jquery.monthpicker.js"></script>
+        <script src="resources/js/thirdparty/jquery.mask.js"></script>
+        <script src="resources/js/thirdparty/jquery.blockUI.js"></script>
+        <script src="resources/js/thirdparty/handlebars.runtime-v4.7.7.js"></script>
+        <script src="resources/js/thirdparty/handlebars-v4.7.7.js"></script>
+        <script src="resources/js/thirdparty/jquery.dynatree.min.js"></script>
+
+        <!-- RSA -->
+        <script src="resources/js/thirdparty/rsa/rsa.js"></script>
+        <script src="resources/js/thirdparty/rsa/jsbn.js"></script>
+        <script src="resources/js/thirdparty/rsa/prng4.js"></script>
+        <script src="resources/js/thirdparty/rsa/rng.js"></script>
+
+        <!-- JS mip-com -->
+        <script>
+            var contextPath = "";
+            var environment = "prod";
+            var servername = "mois-midhps-ex-was2";
+            var sysTypecd = "HPS";
+        </script>
+        <script src="resources/js/common_jquery.js?v=20250728153353"></script>
+        <script src="resources/js/common_util.js?v=20250728153353"></script>
+        <script src="resources/js/common.js?v=20250728153353"></script>
+
+        <!-- 각 업무별 공통 -->
+
+        <script src="resources/js/hps_common.js?v=20250728153353"></script>
+        <script src="resources/js/script.js?v=20250728153353"></script>
+
+        <link rel="stylesheet" href="resources/slick/slick.css?v=20250728153353" />
+        <link rel="stylesheet" href="resources/slick/slick-theme.css?v=20250728153353" />
+        <script src="resources/slick/slick.min.js?v=20250728153353"></script>
+    </head>
+
+    <body>
+        <div class="mainWrap">
+            <!-- 콜센터 전화번호 : 변경 필요-->
+
+            <script>
+                $(document).ready(function () {
+                    $(".btn_top").click(function () {
+                        window.scrollTo(0, 0);
+                    });
+                });
+
+                // 도난/분실신고 페이지 이동
+                function goRoblosStmtCrtfcForm() {
+                    document.topForm.action = "/mip/hps/roblos/selectRoblosStmtCrtfcForm.do";
+                    document.topForm.submit();
+                }
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-main-content").addEventListener("keydown", function (e) {
+                        if (e.key === "Enter") {
+                            e.preventDefault();
+                            const focusableElements = document.querySelectorAll('a[href],button,input,textarea,select, [tabindex]:not([tabindex="-1"])');
+                            //focusableElements[18].focus();
+                            const content = document.getElementById("content");
+
+                            if (content) {
+                                if (!content.hasAttribute("tabindex")) {
+                                    content.setAttribute("tabindex", "-1");
+                                }
+                            }
+
+                            const index = Array.from(focusableElements).indexOf(content);
+                            if (index !== -1) {
+                                focusableElements[index].focus();
+                            } else {
+                                content.focus();
+                            }
+                        }
+                    });
+                });
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-main-content").addEventListener("click", function (e) {
+                        e.preventDefault();
+                        const focusableElements = document.querySelectorAll('a[href],button,input,textarea,select, [tabindex]:not([tabindex="-1"])');
+                        //focusableElements[18].focus();
+                        const content = document.getElementById("content");
+
+                        if (content) {
+                            if (!content.hasAttribute("tabindex")) {
+                                content.setAttribute("tabindex", "-1");
+                            }
+                        }
+
+                        const index = Array.from(focusableElements).indexOf(content);
+                        if (index !== -1) {
+                            focusableElements[index].focus();
+                        } else {
+                            content.focus();
+                        }
+                    });
+                });
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-top-content").addEventListener("keydown", function (e) {
+                        if (e.key === "Enter") {
+                            document.querySelector(".menu-item-top").focus();
+                        }
+                    });
+                });
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-top-content").addEventListener("click", function (e) {
+                        document.querySelector(".menu-item-top").focus();
+                    });
+                });
+            </script>
+
+            <ul class="skip">
+                <li><a href="#content" id="skip-to-main-content">본문 바로가기</a></li>
+                <li><a href="#gnb" id="skip-to-top-content">주메뉴 바로가기</a></li>
+            </ul>
+
+            <header>
+                <div class="navWrap">
+                    <nav>
+                        <div class="logo">
+                            <a href="/"> <img src="resources/images/main/img_logo.svg" alt="모바일 신분증 로고" /></a>
+                        </div>
+
+                        <div id="gnb" class="gnb">
+                            <ul>
+                                <li><a class="menu-item-top" data-menu-id="HPS01" data-first-left-menu-id="HPS01" data-first-left-menu-nm="모바일 신분증이란" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnMobileIdn.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 신분증이란</a></li>
+                                <li>
+                                    <a class="disable menu-item-top" data-menu-id="HPS06" data-first-left-menu-id="HPS0601" data-first-left-menu-nm="사용자" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnUser.do" onclick="cf_topMenuClick(this); return false;" href="javascript:void(0);">이용안내</a>
+                                    <div class="gnb_depthWrap">
+                                        <ul>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0601" data-first-left-menu-id="HPS0601" data-first-left-menu-nm="사용자" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnUser.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">사용자</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0602" data-first-left-menu-id="HPS0602" data-first-left-menu-nm="신원확인자" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnIdnty.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">신원확인자</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a class="disable menu-item-top" data-menu-id="HPS02" data-first-left-menu-id="HPS0207" data-first-left-menu-nm="모바일 주민등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMrc.do" onclick="cf_topMenuClick(this); return false;" href="javascript:void(0);">발급안내</a>
+                                    <div class="gnb_depthWrap">
+                                        <ul>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0207" data-first-left-menu-id="HPS0207" data-first-left-menu-nm="모바일 주민등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMrc.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 주민등록증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0201" data-first-left-menu-id="HPS0201" data-first-left-menu-nm="모바일 운전면허증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMdl.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 운전면허증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0202" data-first-left-menu-id="HPS0202" data-first-left-menu-nm="모바일 국가보훈등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMnh.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 국가보훈등록증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0205" data-first-left-menu-id="HPS0205" data-first-left-menu-nm="모바일 재외국민 신원확인증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMep.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 재외국민 신원확인증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0208" data-first-left-menu-id="HPS0208" data-first-left-menu-nm="모바일 외국인등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMfc.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 외국인등록증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0206" data-first-left-menu-id="HPS0206" data-first-left-menu-nm="모바일 국가기술자격증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMnt.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 국가기술자격증</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="on">
+                                    <a class="disable menu-item-top" data-menu-id="HPS03" data-first-left-menu-id="HPS0301" data-first-left-menu-nm="공지사항" data-first-left-menu-url="/mip/hps/bbsManage/indexNoticeList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:void(0);">새소식</a>
+                                    <div class="gnb_depthWrap">
+                                        <ul>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0301" data-first-left-menu-id="HPS0301" data-first-left-menu-nm="공지사항" data-first-left-menu-url="/mip/hps/bbsManage/indexNoticeList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">공지사항</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0302" data-first-left-menu-id="HPS0302" data-first-left-menu-nm="소식/홍보" data-first-left-menu-url="/mip/hps/bbsManage/indexBbsList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">소식/홍보</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0303" data-first-left-menu-id="HPS0303" data-first-left-menu-nm="자료실" data-first-left-menu-url="/mip/hps/bbsManage/indexReferList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">자료실</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li><a class="menu-item-top" data-menu-id="HPS04" data-first-left-menu-id="HPS04" data-first-left-menu-nm="문의하기" data-first-left-menu-url="/mip/hps/svcCnter/indexSvcCnterList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">문의하기</a></li>
+                            </ul>
+                            <a href="https://dev.mobileid.go.kr" target="_blank" class="btn_dev" title="개발지원센터이동(새 창 열림)">개발지원센터</a><a href="javascript:goRoblosStmtCrtfcForm();" class="btn_lost" title="도난/분실신고이동">도난/분실신고</a>
+
+                            <div class="btn_gnb"></div>
+                        </div>
+                    </nav>
+                </div>
+
+                <form id="topForm" name="topForm" method="post" onsubmit="return false;"></form>
+            </header>
+
+            <div class="breadCrumb">
+                <ul>
+                    <li><a href="/">홈</a></li>
+                    <li><a href="javascript:void(0);" style="cursor: default">새소식</a></li>
+                    <li class="on" title="현재 위치"><a href="javascript:void(0);" style="cursor: default">소식/홍보</a></li>
+                </ul>
+            </div>
+
+            <!-- 콜센터 전화번호 : 변경 필요-->
+
+            <script type="text/javaScript">
+                $(document).ready(function() {
+                	fnBbsSearch("");
+
+                	$(".newsTab li").on("click", function() {
+                		$(".newsTab li").removeClass("on").removeAttr("title");
+                		//$(".newsTab li").removeAttr("title");
+                		//$(this).addClass("on");
+                		//$(this).attr("title", $(this).find("a").attr("title"));
+                		$(".newsTab li a").each(function() {
+                			const label = $(this).text().trim();
+                			$(this).attr("title", label);
+                		});
+
+                		const selectedLabel = $(this).find("a").text().trim();
+                		$(this).addClass("on").attr("title", selectedLabel + " (선택됨)");
+                		$(this).find("a").attr("title", selectedLabel + " (선택됨)");
+
+                		fnBbsSearch($(this).find("a").attr("value"));
+                	});
+                });
+
+                // 엔터 이벤트
+                function fnSearch(event) {
+                	if (event.keyCode == 13) {
+                		fnSelect();
+                	}
+                }
+
+                // 조회 처리
+                function fnSelect(pageNo) {
+                	document.myForm.pageIndex.value = pageNo || 1;
+
+                	$(document.myForm).ajaxSubmit({
+                		url : "/mip/hps/bbsManage/selectBbsList.do",
+                		beforeSubmit : function() {},
+                		success : function(data) {
+                			var list = data.list;
+                			var paginationInfo = data.paginationInfo;
+
+                			/* 총건수 및 페이지네비게이션을 위해서 실행시킨다. */
+                			hpsPaging(paginationInfo, "fnSelect");
+
+                			var listHtml = "";
+                			var cnt = 0;
+
+                			if (list.length > 0) {
+                				$.each(list, function(index, item) {
+                					listHtml += '<li>';
+                					listHtml += '    <a href="javascript:void(0);" onclick="fnDetail(' + item.bbscttSn + ');">';
+                					listHtml += '        <div class="newsTxt">';
+                					listHtml += '            <div class="titleBbsType" style="display: flex;"><b>' + item.bbsTypenm + '</b><span class="ml-5">' + item.regDt + '</span></div>';
+                					listHtml += '            <div style="margin: 0px;" title="' + item.bbscttSj + '">' + item.bbscttSj + '</div>';
+                					listHtml += '        </div>';
+                					listHtml += '        <div class="newsImage">';
+
+                					if (item.thumbnailAtchmnflId != 0) {
+                						listHtml += '            <img src="/mip/hps/attachfile/attachDownload.do?fileId=' + item.thumbnailAtchmnflId + '&fileSn=' + item.thumbnailAtchmnflSn + '&streFileNm=' + item.thumbnailAtchmnflStreNm + '" alt="' + item.thumbnailDescr + '">';
+                					} else {
+                						listHtml += '            <img src="resources/images/noimage.png" alt="">';
+                					}
+
+                					listHtml += '        </div>';
+                					listHtml += '    </a>';
+                					listHtml += '</li>';
+
+                					cnt++;
+                				});
+                			} else {
+                				listHtml += '<div class="newNodata">검색결과가 존재하지 않습니다.</div>';
+                			}
+
+                			$('.newsBox').html(listHtml);
+                		}
+                	});
+                }
+
+                // 페이징 처리
+                function linkPage(pageNo) {
+                	fnSelect(pageNo);
+                }
+
+                // 상세조회 화면이동
+                function fnDetail(bbscttSn) {
+                	document.myForm.bbscttSn.value = bbscttSn;
+                	document.myForm.action = "/mip/hps/bbsManage/selectBbs.do";
+                	document.myForm.submit();
+                }
+
+                function fnBbsSearch(bbsTypecd) {
+                	$("input[name='bbsTypecd']").val(bbsTypecd);
+
+                	fnSelect("");
+                }
+
+                function hpsPaging(paginationInfoObject, linkPageFunction) {
+                	$("#pagination").empty();
+
+                	var paging = $("<p class=\"hpsPagi pagination\"></p>");
+                	var pagingMob = $("<p class=\"hpsPagiMob pagination\"></p>");
+
+                	paging.html(cf_makePaginationHpsHTML(paginationInfoObject, linkPageFunction));
+                	pagingMob.html(cf_makePaginationHpsHTMLMob(paginationInfoObject, linkPageFunction));
+
+                	$("#pagination").append(paging);
+                	$("#pagination").append(pagingMob);
+                }
+            </script>
+
+            <div id="content" tabindex="-1" class="contWrap">
+                <form id="myForm" name="myForm" method="post" onsubmit="return false;">
+                    <input name="pageIndex" type="hidden" value="1" />
+                    <input name="recordCountPerPage" type="hidden" value="12" />
+                    <input type="hidden" name="workMode" />
+                    <input type="hidden" name="bbscttSn" />
+                    <input type="hidden" name="checkedForDelete" />
+                    <input type="hidden" name="bbsTypecd" id="bbsTypecd" value="" />
+
+                    <div class="subVisual_tit news">
+                        <h2>소식과 홍보</h2>
+                    </div>
+
+                    <div class="newsMore">
+                        <div class="newsTab">
+                            <ul>
+                                <li class="on" title="전체"><a href="javascript:void(0);" title="전체" onclick="return false" value="">전체</a></li>
+                                <li><a href="javascript:void(0);" title="홍보자료" onclick="return false" value="00505">홍보자료</a></li>
+                                <li><a href="javascript:void(0);" title="보도자료" onclick="return false" value="00504">보도자료</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="newsArea">
+                        <ul class="newsBox more">
+                            <li>
+                                <a href="javascript:void(0);" onclick="fnDetail(9997);">
+                                    <div class="newsTxt">
+                                        <div class="titleBbsType" style="display: flex"><b>홍보자료</b><span class="ml-5">2025-07-18</span></div>
+                                        <div style="margin: 0px" title="IC국가신분증 태깅 방법 가이드">IC국가신분증 태깅 방법 가이드</div>
+                                    </div>
+                                    <div class="newsImage"><img src="resources/images/_temp/thumb01.png" alt="IC국가신분증 태깅 방법 가이드" /></div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0);" onclick="fnDetail(9723);">
+                                    <div class="newsTxt">
+                                        <div class="titleBbsType" style="display: flex"><b>홍보자료</b><span class="ml-5">2025-06-26</span></div>
+                                        <div style="margin: 0px" title="모바일 신분증 재발급 안내">모바일 신분증 재발급 안내</div>
+                                    </div>
+                                    <div class="newsImage"><img src="resources/images/_temp/thumb02.png" alt="" /></div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0);" onclick="fnDetail(9275);">
+                                    <div class="newsTxt">
+                                        <div class="titleBbsType" style="display: flex"><b>홍보자료</b><span class="ml-5">2025-05-23</span></div>
+                                        <div style="margin: 0px" title="모바일 신분증으로 제21대 대통령 선거에 참여하세요 !!">모바일 신분증으로 제21대 대통령 선거에 참여하세요 !!</div>
+                                    </div>
+                                    <div class="newsImage"><img src="resources/images/_temp/thumb03.png" alt="모바일 신분증으로 제21대 대통령 선거에 참여하세요 !!" /></div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0);" onclick="fnDetail(9188);">
+                                    <div class="newsTxt">
+                                        <div class="titleBbsType" style="display: flex"><b>홍보자료</b><span class="ml-5">2025-05-16</span></div>
+                                        <div style="margin: 0px" title="은행에서 빠르게 착!">은행에서 빠르게 착!</div>
+                                    </div>
+                                    <div class="newsImage"><img src="resources/images/_temp/thumb04.png" alt="은행에서 빠르게 착!" /></div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0);" onclick="fnDetail(9187);">
+                                    <div class="newsTxt">
+                                        <div class="titleBbsType" style="display: flex"><b>홍보자료</b><span class="ml-5">2025-05-16</span></div>
+                                        <div style="margin: 0px" title="주민센터에서 흔들고 착!">주민센터에서 흔들고 착!</div>
+                                    </div>
+                                    <div class="newsImage"><img src="resources/images/_temp/thumb05.png" alt="주민센터에서 흔들고 착!" /></div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0);" onclick="fnDetail(8802);">
+                                    <div class="newsTxt">
+                                        <div class="titleBbsType" style="display: flex"><b>홍보자료</b><span class="ml-5">2025-04-16</span></div>
+                                        <div style="margin: 0px" title="[지자체 홍보용] 모바일 신분증 검증앱 사용방법">[지자체 홍보용] 모바일 신분증 검증앱 사용방법</div>
+                                    </div>
+                                    <div class="newsImage"><img src="resources/images/_temp/thumb06.png" alt="[지자체 홍보용] 모바일 신분증 사용방법 인포그래픽" /></div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0);" onclick="fnDetail(8801);">
+                                    <div class="newsTxt">
+                                        <div class="titleBbsType" style="display: flex"><b>홍보자료</b><span class="ml-5">2025-04-16</span></div>
+                                        <div style="margin: 0px" title="[지자체 홍보용] 모바일 신분증 카드뉴스">[지자체 홍보용] 모바일 신분증 카드뉴스</div>
+                                    </div>
+                                    <div class="newsImage"><img src="resources/images/_temp/thumb07.png" alt="[지자체 홍보용] 모바일 신분증 카드뉴스" /></div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0);" onclick="fnDetail(8798);">
+                                    <div class="newsTxt">
+                                        <div class="titleBbsType" style="display: flex"><b>홍보자료</b><span class="ml-5">2025-04-16</span></div>
+                                        <div style="margin: 0px" title="[지자체 홍보용] 모바일 신분증 홍보포스터 2종">[지자체 홍보용] 모바일 신분증 홍보포스터 2종</div>
+                                    </div>
+                                    <div class="newsImage"><img src="resources/images/_temp/thumb08.png" alt="[지자체 홍보용] 전 국민 신분증이 스마트폰으로 쏙!" /></div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0);" onclick="fnDetail(8796);">
+                                    <div class="newsTxt">
+                                        <div class="titleBbsType" style="display: flex"><b>홍보자료</b><span class="ml-5">2025-04-16</span></div>
+                                        <div style="margin: 0px" title="모바일 신분증 안면인증 TIP">모바일 신분증 안면인증 TIP</div>
+                                    </div>
+                                    <div class="newsImage"><img src="resources/images/_temp/thumb09.png" alt="모바일 신분증 안면인증 TIP" /></div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0);" onclick="fnDetail(8533);">
+                                    <div class="newsTxt">
+                                        <div class="titleBbsType" style="display: flex"><b>홍보자료</b><span class="ml-5">2025-03-28</span></div>
+                                        <div style="margin: 0px" title="전 국민 신분증이 스마트폰으로 쏙! 디지털 신분증 시대로 도약">전 국민 신분증이 스마트폰으로 쏙! 디지털 신분증 시대로 도약</div>
+                                    </div>
+                                    <div class="newsImage"><img src="resources/images/_temp/thumb10.png" alt="전 국민 신분증이 스마트폰으로 쏙! 디지털 신분증 시대로 도약" /></div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0);" onclick="fnDetail(8504);">
+                                    <div class="newsTxt">
+                                        <div class="titleBbsType" style="display: flex"><b>홍보자료</b><span class="ml-5">2025-03-26</span></div>
+                                        <div style="margin: 0px" title="조선시대의 000, 없어지면 최대 사형이었다?!">조선시대의 000, 없어지면 최대 사형이었다?!</div>
+                                    </div>
+                                    <div class="newsImage"><img src="resources/images/_temp/thumb11.png" alt="조선시대의 000, 없어지면 최대 사형이었다?!" /></div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0);" onclick="fnDetail(8351);">
+                                    <div class="newsTxt">
+                                        <div class="titleBbsType" style="display: flex"><b>홍보자료</b><span class="ml-5">2025-03-17</span></div>
+                                        <div style="margin: 0px" title="모바일 주민등록증, 발급부터 사용까지~ 이 영상 하나면 끝!">모바일 주민등록증, 발급부터 사용까지~ 이 영상 하나면 끝!</div>
+                                    </div>
+                                    <div class="newsImage"><img src="resources/images/_temp/thumb12.png" alt="모바일 주민등록증, 발급부터 사용까지~ 이 영상 하나면 끝!" /></div>
+                                </a>
+                            </li>
+                        </ul>
+
+                        <div id="pagination">
+                            <div class="hpsPagi pagination">
+                                <div class="btn_number on" title="현재 페이지"><a href="javascript:void(0);">1</a></div>
+                                &nbsp;
+                                <div class="btn_number" title="2페이지 이동"><a href="javascript:void(0);" onclick="fnSelect(2); return false;">2</a></div>
+                                &nbsp;
+                                <div class="btn_number" title="3페이지 이동"><a href="javascript:void(0);" onclick="fnSelect(3); return false;">3</a></div>
+                                &nbsp;
+                                <div class="btn_number" title="4페이지 이동"><a href="javascript:void(0);" onclick="fnSelect(4); return false;">4</a></div>
+                                &nbsp;
+                                <div class="btn_number" title="5페이지 이동"><a href="javascript:void(0);" onclick="fnSelect(5); return false;">5</a></div>
+                                &nbsp;
+                                <div class="btn_number" title="6페이지 이동"><a href="javascript:void(0);" onclick="fnSelect(6); return false;">6</a></div>
+                                &nbsp;
+                                <div class="btn_number" title="7페이지 이동"><a href="javascript:void(0);" onclick="fnSelect(7); return false;">7</a></div>
+                                &nbsp;
+                                <div class="btn_last" title="마지막으로 이동"><a href="javascript:void(0);" onclick="fnSelect(7); return false;">마지막</a></div>
+                                &nbsp;
+                            </div>
+                            <div class="hpsPagiMob pagination">
+                                <div class="btn_first"><a></a></div>
+                                &nbsp;
+                                <div class="btn_number on" title="현재 페이지"><a href="javascript:void(0);">1</a></div>
+                                &nbsp;
+                                <div class="btn_number" title="2페이지 이동"><a href="javascript:void(0);" onclick="fnSelect(2); return false;">2</a></div>
+                                &nbsp;
+                                <div class="page_btwn">...</div>
+                                &nbsp;
+                                <div class="btn_last" title="마지막으로 이동"><a href="javascript:void(0);" onclick="fnSelect(7); return false;">마지막</a></div>
+                                &nbsp;
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- 콜센터 전화번호 : 변경 필요-->
+
+            <!-- 푸터 -->
+            <footer>
+                <div class="footArea">
+                    <div class="footLayout">
+                        <div class="footLeft">
+                            <ul class="link">
+                                <li>
+                                    <a href="/mip/hps/accter/selectAccterDetail.do">이용약관</a>
+                                </li>
+                                <li>
+                                    <a href="/mip/hps/indvdlinfo/selectAccterDetail.do" class="bold" style="color: #4b95e0">개인정보처리방침</a>
+                                </li>
+                                <li>
+                                    <a href="/mip/hps/svcCnter/indexSvcCnterList.do">고객센터</a>
+                                </li>
+                            </ul>
+                            <!-- <ul class="sns">
+                    <li>
+                        <a href="#" class="instagram">인스타그램</a>
+                    </li>
+                    <li>
+                        <a href="#" class="facebook">페이스북</a>
+                    </li>
+                    <li>
+                        <a href="#" class="blog">블로그</a>
+                    </li>
+                    <li>
+                        <a href="#" class="youtube">유투브</a>
+                    </li>
+                </ul> -->
+                        </div>
+                        <div class="footRight">
+                            <div>
+                                <div class="footCi">
+                                    <img src="resources/images/main/img_footer_logo.png" alt="행정안전부 로고" />
+                                </div>
+                                <address>
+                                    <span>(30112) 세종특별자치시 도움6로 42(어진동)<br /></span>
+                                    <span>ⓒ Ministry of the Interior and Safety. All Rights Reserved.</span>
+                                </address>
+
+                                <!-- 셀렉트 옵션창 열기 : familyLinks에 on 클래스 추가 -->
+                            </div>
+                        </div>
+                        <div class="footEnd">
+                            <a href="resources/images/main/wa_certification_2024.pdf" target="_blank" title="새창열림">
+                                <img src="resources/images/main/wa_mark_2024.png" alt="과학기술정보통신부 WA(WEB접근성) 품질인증 마크,웹와치(WebWatch) 2023.5.20 ~ 2024.5.19" title="WA 품질인증 마크, 웹와치(WebWatch) 2023.5.20 ~ 2024.5.19" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+            <button class="btn_top" aria-label="위 버튼" title="위"></button>
+        </div>
+
+        <!-- 파일,다이얼로그등 임시 처리용 Form -->
+        <form id="tempForm" name="tempForm" method="post" onsubmit="return false;"></form>
+        <!-- 모달 dialog용 -->
+        <div id="modalPopup" class="modalPopup" style="display: none"></div>
+        <!-- RSA 암호화용 -->
+        <input type="hidden" id="RSA_MODULUS" value="" />
+        <input type="hidden" id="RSA_EXPONENT" value="" />
+    </body>
+</html>

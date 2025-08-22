@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108.749" height="110.75">
+    <defs>
+        <linearGradient id="linear-gradient" x1="-.023" y1="-.052" x2="1" y2="1.026" gradientUnits="objectBoundingBox">
+            <stop offset="0" stop-color="#67ace3"/>
+            <stop offset="1" stop-color="#67bee3"/>
+        </linearGradient>
+        <linearGradient id="linear-gradient-2" x1=".014" y1=".01" x2=".991" y2=".96" gradientUnits="objectBoundingBox">
+            <stop offset="0" stop-color="#fff" stop-opacity=".4"/>
+            <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <style>
+            .cls-3{stroke:rgba(255,255,255,.15);fill:url(#linear-gradient-2)}.cls-4{fill:#fefffe}.cls-8{fill:none}.cls-7{stroke:none}
+        </style>
+    </defs>
+    <g id="그룹_203725" data-name="그룹 203725" transform="translate(-215 -86.25)">
+        <path id="사각형_280455" data-name="사각형 280455" d="M14 0h62a14 14 0 0 1 14 14v81H0V14A14 14 0 0 1 14 0z" transform="translate(215 102)" style="fill:#fff"/>
+        <path id="사각형_280456" data-name="사각형 280456" d="M9 0h62a9 9 0 0 1 9 9v81H0V9a9 9 0 0 1 9-9z" transform="translate(220 107)" style="fill:url(#linear-gradient)"/>
+        <g id="그룹_203717" data-name="그룹 203717" transform="translate(-871.935 647.117)">
+            <g id="타원_711" data-name="타원 711" class="cls-3" transform="translate(1153.934 -560.867)">
+                <circle class="cls-7" cx="20.875" cy="20.875" r="20.875"/>
+                <circle class="cls-8" cx="20.875" cy="20.875" r="20.375"/>
+            </g>
+            <g id="그룹_203607" data-name="그룹 203607" transform="translate(1164.541 -552.307)">
+                <path id="패스_227442" data-name="패스 227442" class="cls-4" d="m1175.22-552.112-10.437 6.342v7.086c0 7.294 8.013 12 10.437 12 2.18 0 10.077-4.441 10.077-12.269 0-3.339.022-6.608.022-6.608z" transform="translate(-1164.783 552.112)"/>
+                <rect id="사각형_280400" data-name="사각형 280400" width="7.697" height="4.89" rx=".612" transform="translate(6.462 11.239)" style="fill:#67b5e3"/>
+                <path id="패스_227443" data-name="패스 227443" d="M1173.22-540.412v-1.118a2.155 2.155 0 0 1 2.062-2.239 2.155 2.155 0 0 1 2.061 2.239v1.118" transform="translate(-1164.971 551.926)" style="stroke:#67b3e3;fill:none"/>
+            </g>
+        </g>
+        <g id="그룹_203726" data-name="그룹 203726">
+            <g id="사각형_280441" data-name="사각형 280441" class="cls-3" transform="translate(239 128)">
+                <rect class="cls-7" width="43" height="55" rx="4"/>
+                <rect class="cls-8" x=".5" y=".5" width="42" height="54" rx="3.5"/>
+            </g>
+            <path id="사각형_280442" data-name="사각형 280442" class="cls-4" transform="translate(250 160)" d="M0 0h21v2H0z"/>
+            <path id="사각형_280443" data-name="사각형 280443" class="cls-4" transform="translate(252 166)" d="M0 0h17v2H0z"/>
+            <path id="패스_224023" data-name="패스 224023" class="cls-4" d="M1083.324 613.436a3.473 3.473 0 0 0 .022-1.724 12.284 12.284 0 0 0-.523-1.514 2.48 2.48 0 0 0-2.011-1.663 4.4 4.4 0 0 1-2.19-.743 2.235 2.235 0 0 1-.287-2.441c.071-.227.109-.462.17-.692.047-.175.083-.181.235-.276a.8.8 0 0 0-.023-1.259c-.036-.032-.022-.139-.022-.21a3.371 3.371 0 0 0-.091-1.463 2.313 2.313 0 0 0-2.63-1.029 2.125 2.125 0 0 0-1.2.8c-.36.49-.211 1.016-.265 1.575-.013.127.019.323-.047.372-.463.338-.287.759-.076 1.086.15.224.306.255.395.542.079.256.108.542.2.787a1.616 1.616 0 0 1-.5 2.11 5.827 5.827 0 0 1-1.782.768 4.14 4.14 0 0 0-1.536.526 3.948 3.948 0 0 0-1.148 2.031 5.341 5.341 0 0 0-.207 2.594 1.7 1.7 0 0 0 1.716 1.027h10.061a1.66 1.66 0 0 0 1.739-1.204z" transform="translate(-816.007 -461.656)"/>
+        </g>
+    </g>
+</svg>

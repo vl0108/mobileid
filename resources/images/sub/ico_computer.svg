@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+    <defs>
+        <style>
+            .cls-6{fill:none}
+        </style>
+    </defs>
+    <g id="그룹_228340" data-name="그룹 228340" transform="translate(-939 -747)">
+        <g id="그룹_12553" data-name="그룹 12553" transform="translate(-361 -8521.699)">
+            <g id="사각형_2247" data-name="사각형 2247" transform="translate(1306 9276)" style="stroke:#d5d5d5;fill:#fff;stroke-width:2px">
+                <rect width="28" height="19" rx="2" style="stroke:none"/>
+                <rect class="cls-6" x="1" y="1" width="26" height="17" rx="1"/>
+            </g>
+            <path id="패스_15672" data-name="패스 15672" d="M-7607.841-5012v4.208" transform="translate(8927.841 14307)" style="stroke-width:3px;fill:none;stroke:#d5d5d5"/>
+            <path id="사각형_2248" data-name="사각형 2248" transform="translate(1314 9299)" style="fill:#d5d5d5" d="M0 0h12v2H0z"/>
+            <g id="그룹_12463" data-name="그룹 12463" transform="translate(-688.128 9718.086)">
+                <circle id="타원_882" data-name="타원 882" cx="4.261" cy="4.261" r="4.261" transform="translate(2003.867 -436.847)" style="fill:#59d887"/>
+                <path id="패스_15637" data-name="패스 15637" d="m2011.341-426.139 1.355 1.416 2.771-2.709" transform="translate(-5.276 -6.646)" style="stroke:#fff;stroke-miterlimit:10;fill:none"/>
+            </g>
+        </g>
+        <path id="사각형_281142" data-name="사각형 281142" class="cls-6" transform="translate(939 747)" d="M0 0h40v40H0z"/>
+    </g>
+</svg>

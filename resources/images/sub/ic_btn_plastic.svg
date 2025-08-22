@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+    <defs>
+        <style>
+            .cls-2{fill:#08a879}
+        </style>
+    </defs>
+    <g id="ic_btn_plastic" transform="translate(7714 3634)">
+        <g id="그룹_204328" data-name="그룹 204328" transform="translate(-8125.665 -4274.046)">
+            <path id="패스_227618" data-name="패스 227618" d="M3 0h29.479a3 3 0 0 1 3 3v16.293a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" transform="translate(413.925 648.9)" style="fill:#6ce2b3"/>
+            <path id="패스_227616" data-name="패스 227616" class="cls-2" d="M440.478 671.193h-23.8a2.757 2.757 0 0 1-2.757-2.757v-16.779a2.757 2.757 0 0 1 2.757-2.757z"/>
+            <path id="패스_227617" data-name="패스 227617" class="cls-2" d="M456.672 657.411h-6.218c-.378 0-.683-.462-.683-1.034s.305-1.034.683-1.034h6.218c.377 0 .683.462.683 1.034s-.305 1.034-.683 1.034z" transform="translate(-11.137 -2.002)"/>
+        </g>
+        <path id="사각형_280603" data-name="사각형 280603" transform="translate(-7714 -3634)" style="fill:none" d="M0 0h40v40H0z"/>
+    </g>
+</svg>

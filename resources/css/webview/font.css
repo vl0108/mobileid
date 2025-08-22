@@ -1,0 +1,93 @@
+/*Noto Sans*/
+
+@font-face {
+ font-family: "Noto Sans KR";
+ font-style: normal;
+ font-weight: 400;
+ src: url('/resources/font/webview/NotoSans-Regular.eot');
+ src: url('/resources/font/webview/NotoSans-Regular.eot?#iefix') format('embedded-opentype'),
+      url('/resources/font/webview/NotoSans-Regular.woff') format('woff'),
+      url('/resources/font/webview/NotoSans-Regular.ttf') format('truetype');
+}
+@font-face {
+ font-family: "Noto Sans KR";
+ font-style: normal;
+ font-weight: 500;
+ src: url('/resources/font/webview/NotoSans-Medium.eot');
+ src: url('/resources/font/webview/NotoSans-Medium.eot?#iefix') format('embedded-opentype'),
+      url('/resources/font/webview/NotoSans-Medium.woff') format('woff'),
+      url('/resources/font/webview/NotoSans-Medium.ttf') format('truetype');
+}
+@font-face {
+ font-family: "Noto Sans KR";
+ font-style: normal;
+ font-weight: 700;
+ src: url('/resources/font/webview/NotoSans-Bold.eot');
+ src: url('/resources/font/webview/NotoSans-Bold.eot?#iefix') format('embedded-opentype'),
+      url('/resources/font/webview/NotoSans-Bold.woff') format('woff'),
+      url('/resources/font/webview/NotoSans-Bold.ttf') format('truetype');
+}
+
+
+/* Roboto */
+@font-face {
+ font-family: "Roboto", sans-serif;
+ font-style: normal;
+ font-weight: 300;
+ src: url('/resources/font/webview/Roboto-Light.eot');
+ src: url('/resources/font/webview/Roboto-Light.eot') format('embedded-opentype'),
+      url('/resources/font/webview/Roboto-Light.woff') format('woff'),
+      url('/resources/font/webview/Roboto-Light.ttf') format('truetype');
+}
+
+@font-face {
+ font-family: "Roboto", sans-serif;
+ font-style: normal;
+ font-weight: 500;
+ src: url('/resources/font/webview/Roboto-Medium.eot');
+ src: url('/resources/font/webview/Roboto-Medium.eot') format('embedded-opentype'),
+      url('/resources/font/webview/Roboto-Medium.woff') format('woff'),
+      url('/resources/font/webview/Roboto-Medium.ttf') format('truetype');
+}
+
+@font-face {
+ font-family: "Roboto", sans-serif;
+ font-style: normal;
+ font-weight: 700;
+ src: url('/resources/font/webview/Roboto-Bold.eot');
+ src: url('/resources/font/webview/Roboto-Bold.eot') format('embedded-opentype'),
+      url('/resources/font/webview/Roboto-Bold.woff') format('woff'),
+      url('/resources/font/webview/Roboto-Bold.ttf') format('truetype');
+}
+
+/* Apple SD Gothic Neo */
+
+@font-face {
+ font-family: "Apple SD Gothic Neo", sans-serif;
+ font-style: normal;
+ font-weight: 400;
+ src: url('/resources/font/webview/AppleSDGothicNeoR.eot');
+ src: url('/resources/font/webview/AppleSDGothicNeoR.eot') format('embedded-opentype'),
+      url('/resources/font/webview/AppleSDGothicNeoR.woff') format('woff'),
+      url('/resources/font/webview/AppleSDGothicNeoR.ttf') format('truetype');
+}
+
+@font-face {
+ font-family: "Apple SD Gothic Neo", sans-serif;
+ font-style: normal;
+ font-weight: 500;
+ src: url('/resources/font/webview/AppleSDGothicNeoM.eot');
+ src: url('/resources/font/webview/AppleSDGothicNeoM.eot') format('embedded-opentype'),
+      url('/resources/font/webview/AppleSDGothicNeoM.woff') format('woff'),
+      url('/resources/font/webview/AppleSDGothicNeoM.ttf') format('truetype');
+}
+
+@font-face {
+ font-family: "Apple SD Gothic Neo", sans-serif;
+ font-style: normal;
+ font-weight: 700;
+ src: url('/resources/font/webview/AppleSDGothicNeoB.eot');
+ src: url('/resources/font/webview/AppleSDGothicNeoB.eot') format('embedded-opentype'),
+      url('/resources/font/webview/AppleSDGothicNeoB.woff') format('woff'),
+      url('/resources/font/webview/AppleSDGothicNeoB.ttf') format('truetype');
+}

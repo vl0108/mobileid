@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+    <defs>
+        <style>
+            .cls-1{fill:#9ad2ff}.cls-2{fill:#fff}
+        </style>
+    </defs>
+    <g id="그룹_228341" data-name="그룹 228341" transform="translate(-795 -748)">
+        <g id="그룹_12546" data-name="그룹 12546" transform="translate(-140.991 -76.938)">
+            <path id="사각형_2078" data-name="사각형 2078" class="cls-1" transform="translate(946.628 831.24)" d="M0 0h18.726v24.887H0z"/>
+            <path id="사각형_2079" data-name="사각형 2079" class="cls-1" transform="translate(943.4 856.127)" d="M0 0h25.182v1.812H0z"/>
+            <g id="그룹_12523" data-name="그룹 12523" transform="translate(951.281 836.314)">
+                <path id="사각형_2080" data-name="사각형 2080" class="cls-2" d="M0 0h3.081v3.081H0z"/>
+                <path id="사각형_2081" data-name="사각형 2081" class="cls-2" transform="translate(6.339)" d="M0 0h3.081v3.081H0z"/>
+                <path id="사각형_2082" data-name="사각형 2082" class="cls-2" transform="translate(0 5.472)" d="M0 0h3.081v3.081H0z"/>
+                <path id="사각형_2083" data-name="사각형 2083" class="cls-2" transform="translate(6.339 5.472)" d="M0 0h3.081v3.081H0z"/>
+                <path id="사각형_2084" data-name="사각형 2084" class="cls-2" transform="translate(0 10.944)" d="M0 0h3.081v3.081H0z"/>
+            </g>
+            <path id="사각형_2085" data-name="사각형 2085" transform="translate(959.161 847.257)" style="fill:#4873c4;opacity:.5" d="M0 0h6.193v8.87H0z"/>
+        </g>
+        <path id="사각형_281141" data-name="사각형 281141" transform="translate(795 748)" style="fill:none" d="M0 0h40v40H0z"/>
+    </g>
+</svg>

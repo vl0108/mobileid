@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+    <defs>
+        <style>
+            .cls-2{fill:#ff9c5f;isolation:isolate}
+        </style>
+    </defs>
+    <g id="ic_btn_iccard" transform="translate(7657 3634)">
+        <g id="그룹_204325" data-name="그룹 204325" transform="translate(-65.74 -68.147)">
+            <rect id="사각형_280592" data-name="사각형 280592" width="35.48" height="22.293" rx="3" transform="translate(-7589 -3556)" style="fill:#ffdc81"/>
+            <g id="그룹_204323" data-name="그룹 204323" transform="translate(-7563.544 -3550.484)">
+                <path id="패스_227610" data-name="패스 227610" class="cls-2" d="M680.552 620.294v1.047h-1.9v-.241a.8.8 0 0 1 .8-.8z" transform="translate(-678.647 -620.294)"/>
+                <path id="사각형_280593" data-name="사각형 280593" class="cls-2" transform="translate(0 1.597)" d="M0 0h1.905v.633H0z"/>
+                <path id="사각형_280594" data-name="사각형 280594" class="cls-2" transform="translate(0 2.781)" d="M0 0h1.905v.633H0z"/>
+                <path id="패스_227611" data-name="패스 227611" class="cls-2" d="M678.647 625.991h1.9v1.046h-1.1a.806.806 0 0 1-.8-.809z" transform="translate(-678.647 -622.026)"/>
+                <path id="패스_227612" data-name="패스 227612" class="cls-2" d="M686.184 621.1v.243h-2.346v3.964h-1.664v-5.011h3.205a.8.8 0 0 1 .805.804z" transform="translate(-679.719 -620.294)"/>
+                <path id="패스_227613" data-name="패스 227613" class="cls-2" d="M685.356 625.991h1.795v.237a.806.806 0 0 1-.8.809h-.991z" transform="translate(-680.686 -622.026)"/>
+                <path id="사각형_280595" data-name="사각형 280595" class="cls-2" transform="translate(4.67 1.597)" d="M0 0h1.795v.633H0z"/>
+                <path id="사각형_280596" data-name="사각형 280596" class="cls-2" transform="translate(4.67 2.781)" d="M0 0h1.795v.633H0z"/>
+            </g>
+            <path id="패스_227614" data-name="패스 227614" d="M668.047 634.563h-23.719a2.752 2.752 0 0 1-2.748-2.757v-16.779a2.752 2.752 0 0 1 2.748-2.757z" transform="translate(-8230.58 -4168.27)" style="fill:#ff9c5f"/>
+        </g>
+        <path id="사각형_280604" data-name="사각형 280604" transform="translate(-7657 -3634)" style="fill:none" d="M0 0h40v40H0z"/>
+    </g>
+</svg>

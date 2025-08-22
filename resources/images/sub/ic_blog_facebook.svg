@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+    <g transform="translate(.355)">
+        <circle data-name="타원 198" cx="15" cy="15" r="15" transform="translate(-.355)" style="fill:#e8edef"/>
+        <g data-name="그룹 7158">
+            <path data-name="사각형 1414" style="fill:none" d="M0 0h17v18H0z" transform="translate(6.145 6)"/>
+            <path data-name="패스 8685" d="M1607.5 1093.484v1.1h2.294v2.485h-2.294v6.613h-2.485v-6.613h-2.377v-2.485h2.377v-1.1a4.384 4.384 0 0 1 4.379-4.379h1.4v2.485h-1.4a1.9 1.9 0 0 0-1.894 1.894z" transform="translate(-1592.287 -1081.169)" style="fill:#4c5a61"/>
+        </g>
+    </g>
+</svg>

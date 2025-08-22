@@ -1,0 +1,1263 @@
+<!-- 콜센터 전화번호 : 변경 필요-->
+
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=2.0" />
+        <!-- 고객센터 URL 카카오톡 공유시 미리보기 이미지 -->
+
+        <meta name="author" content="모바일 운전면허증 서비스" />
+        <meta name="keywords" content="모바일 운전면허, 모바일 운전면허증, 운전면허 서비스, 운전면허증" />
+        <meta name="description" content="" />
+        <meta name="copyright" content="38709 강원도 원주시 혁신로 2 (반곡동)" />
+        <link rel="shortcut icon" type="image/x-icon" href="resources/images/main/mdl_ico_homepage.ico" />
+        <link rel="icon" type="image/x-icon" href="resources/images/main/mdl_ico_homepage.ico" />
+        <title>모바일 신분증 - 홈페이지 개인정보처리방침</title>
+
+        <!-- 전업무 공통 -->
+
+        <!-- CSS thirdparty -->
+        <link type="text/css" rel="stylesheet" href="resources/css/thirdparty/jqueryui.css" />
+
+        <link type="text/css" rel="stylesheet" href="resources/css/thirdparty/dynatree/ui.dynatree.css" />
+
+        <!-- CSS Calendar -->
+        <link type="text/css" rel="stylesheet" href="resources/css/calendar/calendar.css" />
+        <link type="text/css" rel="stylesheet" href="resources/css/calendar/jquery.monthpicker.css" />
+
+        <!-- CSS MIP -->
+        <link type="text/css" rel="stylesheet" href="resources/css/font.css" />
+        <link type="text/css" rel="stylesheet" href="resources/css/style.css?v=20250728175920" />
+        <link type="text/css" rel="stylesheet" href="resources/css/custom.css?v=20250728175920" />
+
+        <!-- JS thirdparty -->
+        <script src="resources/js/thirdparty/jquery-3.6.0.js"></script>
+        <script src="resources/js/thirdparty/jquery-ui.min.js"></script>
+        <script src="resources/js/thirdparty/jquery.fullPage.min.js"></script>
+
+        <script src="resources/js/thirdparty/jquery.form.js"></script>
+        <script src="resources/js/thirdparty/moment.js"></script>
+        <script src="resources/js/thirdparty/jquery.daterangepicker.js"></script>
+        <script src="resources/js/thirdparty/jquery.monthpicker.js"></script>
+        <script src="resources/js/thirdparty/jquery.mask.js"></script>
+        <script src="resources/js/thirdparty/jquery.blockUI.js"></script>
+        <script src="resources/js/thirdparty/handlebars.runtime-v4.7.7.js"></script>
+        <script src="resources/js/thirdparty/handlebars-v4.7.7.js"></script>
+        <script src="resources/js/thirdparty/jquery.dynatree.min.js"></script>
+
+        <!-- RSA -->
+        <script src="resources/js/thirdparty/rsa/rsa.js"></script>
+        <script src="resources/js/thirdparty/rsa/jsbn.js"></script>
+        <script src="resources/js/thirdparty/rsa/prng4.js"></script>
+        <script src="resources/js/thirdparty/rsa/rng.js"></script>
+
+        <!-- JS mip-com -->
+        <script>
+            var contextPath = "";
+            var environment = "prod";
+            var servername = "mois-midhps-ex-was2";
+            var sysTypecd = "HPS";
+        </script>
+        <script src="resources/js/common_jquery.js?v=20250728175920"></script>
+        <script src="resources/js/common_util.js?v=20250728175920"></script>
+        <script src="resources/js/common.js?v=20250728175920"></script>
+
+        <!-- 각 업무별 공통 -->
+
+        <script src="resources/js/hps_common.js?v=20250728175920"></script>
+        <script src="resources/js/script.js?v=20250728175920"></script>
+
+        <link rel="stylesheet" href="resources/slick/slick.css?v=20250728175920" />
+        <link rel="stylesheet" href="resources/slick/slick-theme.css?v=20250728175920" />
+        <script src="resources/slick/slick.min.js?v=20250728175920"></script>
+    </head>
+
+    <body>
+        <div class="wrap">
+            <!-- 콜센터 전화번호 : 변경 필요-->
+
+            <script>
+                $(document).ready(function () {
+                    $(".btn_top").click(function () {
+                        window.scrollTo(0, 0);
+                    });
+                });
+
+                // 도난/분실신고 페이지 이동
+                function goRoblosStmtCrtfcForm() {
+                    document.topForm.action = "/mip/hps/roblos/selectRoblosStmtCrtfcForm.do";
+                    document.topForm.submit();
+                }
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-main-content").addEventListener("keydown", function (e) {
+                        if (e.key === "Enter") {
+                            e.preventDefault();
+                            const focusableElements = document.querySelectorAll('a[href],button,input,textarea,select, [tabindex]:not([tabindex="-1"])');
+                            //focusableElements[18].focus();
+                            const content = document.getElementById("content");
+
+                            if (content) {
+                                if (!content.hasAttribute("tabindex")) {
+                                    content.setAttribute("tabindex", "-1");
+                                }
+                            }
+
+                            const index = Array.from(focusableElements).indexOf(content);
+                            if (index !== -1) {
+                                focusableElements[index].focus();
+                            } else {
+                                content.focus();
+                            }
+                        }
+                    });
+                });
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-main-content").addEventListener("click", function (e) {
+                        e.preventDefault();
+                        const focusableElements = document.querySelectorAll('a[href],button,input,textarea,select, [tabindex]:not([tabindex="-1"])');
+                        //focusableElements[18].focus();
+                        const content = document.getElementById("content");
+
+                        if (content) {
+                            if (!content.hasAttribute("tabindex")) {
+                                content.setAttribute("tabindex", "-1");
+                            }
+                        }
+
+                        const index = Array.from(focusableElements).indexOf(content);
+                        if (index !== -1) {
+                            focusableElements[index].focus();
+                        } else {
+                            content.focus();
+                        }
+                    });
+                });
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-top-content").addEventListener("keydown", function (e) {
+                        if (e.key === "Enter") {
+                            document.querySelector(".menu-item-top").focus();
+                        }
+                    });
+                });
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-top-content").addEventListener("click", function (e) {
+                        document.querySelector(".menu-item-top").focus();
+                    });
+                });
+            </script>
+
+            <ul class="skip">
+                <li><a href="#content" id="skip-to-main-content">본문 바로가기</a></li>
+                <li><a href="#gnb" id="skip-to-top-content">주메뉴 바로가기</a></li>
+            </ul>
+
+            <header>
+                <div class="navWrap">
+                    <nav>
+                        <div class="logo">
+                            <a href="/"> <img src="resources/images/main/img_logo.svg" alt="모바일 신분증 로고" /></a>
+                        </div>
+
+                        <div id="gnb" class="gnb">
+                            <ul>
+                                <li><a class="menu-item-top" data-menu-id="HPS01" data-first-left-menu-id="HPS01" data-first-left-menu-nm="모바일 신분증이란" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnMobileIdn.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 신분증이란</a></li>
+                                <li>
+                                    <a class="disable menu-item-top" data-menu-id="HPS06" data-first-left-menu-id="HPS0601" data-first-left-menu-nm="사용자" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnUser.do" onclick="cf_topMenuClick(this); return false;" href="javascript:void(0);">이용안내</a>
+                                    <div class="gnb_depthWrap">
+                                        <ul>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0601" data-first-left-menu-id="HPS0601" data-first-left-menu-nm="사용자" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnUser.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">사용자</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0602" data-first-left-menu-id="HPS0602" data-first-left-menu-nm="신원확인자" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnIdnty.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">신원확인자</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a class="disable menu-item-top" data-menu-id="HPS02" data-first-left-menu-id="HPS0207" data-first-left-menu-nm="모바일 주민등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMrc.do" onclick="cf_topMenuClick(this); return false;" href="javascript:void(0);">발급안내</a>
+                                    <div class="gnb_depthWrap">
+                                        <ul>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0207" data-first-left-menu-id="HPS0207" data-first-left-menu-nm="모바일 주민등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMrc.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 주민등록증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0201" data-first-left-menu-id="HPS0201" data-first-left-menu-nm="모바일 운전면허증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMdl.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 운전면허증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0202" data-first-left-menu-id="HPS0202" data-first-left-menu-nm="모바일 국가보훈등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMnh.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 국가보훈등록증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0205" data-first-left-menu-id="HPS0205" data-first-left-menu-nm="모바일 재외국민 신원확인증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMep.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 재외국민 신원확인증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0208" data-first-left-menu-id="HPS0208" data-first-left-menu-nm="모바일 외국인등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMfc.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 외국인등록증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0206" data-first-left-menu-id="HPS0206" data-first-left-menu-nm="모바일 국가기술자격증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMnt.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 국가기술자격증</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a class="disable menu-item-top" data-menu-id="HPS03" data-first-left-menu-id="HPS0301" data-first-left-menu-nm="공지사항" data-first-left-menu-url="/mip/hps/bbsManage/indexNoticeList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:void(0);">새소식</a>
+                                    <div class="gnb_depthWrap">
+                                        <ul>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0301" data-first-left-menu-id="HPS0301" data-first-left-menu-nm="공지사항" data-first-left-menu-url="/mip/hps/bbsManage/indexNoticeList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">공지사항</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0302" data-first-left-menu-id="HPS0302" data-first-left-menu-nm="소식/홍보" data-first-left-menu-url="/mip/hps/bbsManage/indexBbsList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">소식/홍보</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0303" data-first-left-menu-id="HPS0303" data-first-left-menu-nm="자료실" data-first-left-menu-url="/mip/hps/bbsManage/indexReferList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">자료실</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li><a class="menu-item-top" data-menu-id="HPS04" data-first-left-menu-id="HPS04" data-first-left-menu-nm="문의하기" data-first-left-menu-url="/mip/hps/svcCnter/indexSvcCnterList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">문의하기</a></li>
+                            </ul>
+                            <a href="https://dev.mobileid.go.kr" target="_blank" class="btn_dev" title="개발지원센터이동(새 창 열림)">개발지원센터</a><a href="javascript:goRoblosStmtCrtfcForm();" class="btn_lost" title="도난/분실신고이동">도난/분실신고</a>
+
+                            <div class="btn_gnb"></div>
+                        </div>
+                    </nav>
+                </div>
+
+                <form id="topForm" name="topForm" method="post" onsubmit="return false;"></form>
+            </header>
+
+            <div class="breadCrumb">
+                <ul>
+                    <li><a href="/">홈</a></li>
+                    <li class="on" title="현재 위치"><a href="javascript:void(0);" style="cursor: default">개인정보처리방침</a></li>
+                </ul>
+            </div>
+
+            <!-- 콜센터 전화번호 : 변경 필요-->
+
+            <!-- [D] 250811 페이지 로드 오류로 임시로 코드 변환 및 주석처리 -->
+            <!-- <script type="text/javaScript">
+
+                $(document).ready(function() {
+                	fnSelect();
+                });
+
+                //상세조회 화면이동
+                function fnDetail(accterId,gb) {
+                	var url = "/mip/hps/accter/selectStplatReformHist.do";
+                	var param = {accterId : accterId, accterSjCd : $("input[name='accterSjCd']").val(), gb : gb};
+                	var option = {width : "700", height : "500"};
+
+                	cf_popupModal_hps(url, param, option);
+                }
+
+                //조회 처리
+                function fnSelect(pageNo) {
+                	var form = document.myForm;
+
+                	document.myForm.pageIndex.value = pageNo || 1;
+
+                	$(document.myForm).ajaxSubmit({
+                		url : "/mip/hps/accter/selectStplatReformHistList.do",
+                		success : function(data) {
+                			var list = data.list;
+                			var paginationInfo = data.paginationInfo;
+                			var html = "";
+
+                			$.each(list, function(index, item) {
+                				html += "<li>" + item.applcBeginDe + " ~ " + item.applcEndDe + " 적용지침<a href=\"javascript:fnDetail('" + item.accterId + "','1');\" id=" + item.accterId + ">(클릭)</a>";
+                				if(item.accterSjCd == "IDN002" && index == 0){
+                					html += "<a href=\"javascript:fnDetail('" + item.accterId + "','2');\" id=" + item.accterId + ">(전후비교표)</a>";
+                				}
+                				html += "</li>"
+
+                			});
+
+                			$(".list_past").html(html);
+                		}
+                	});
+                }
+
+                //페이징 처리
+                function linkPage(pageNo) {
+                	fnSelect(pageNo);
+                }
+            </script> -->
+            <!-- // [D] 250811 페이지 로드 오류로 임시로 코드 변환 및 주석처리 -->
+
+            <form id="myForm" name="myForm" method="post" onsubmit="return false;">
+                <input name="pageIndex" type="hidden" value="1" />
+                <input name="ctgryCd" type="hidden" value="IDN" />
+                <input name="accterId" type="hidden" value="76" />
+                <input name="accterSjCd" type="hidden" value="IDN002" />
+
+                <div id="content" class="contWrap sub ec">
+                    <div class="ecWrap">
+                        <div class="ecHeader">
+                            <h1>개인정보처리방침</h1>
+                        </div>
+
+                        <div class="ecBody">
+                            <p>
+                                <span style="font-family: Arial, Helvetica, sans-serif"><span style="font-size: 22px">개인정보처리방침</span></span
+                                ><br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">&nbsp; </span><br />
+                                <br />
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 정보주체의 자유와 권리 보호를 위해 [개인정보 보호법] 및 관계 법령이 정한 바를 준수하며, 적법하게 개인정보를 처리하고 안전하게 관리하고 있습니다. 이에 [개인정보 보호법] 제30조에 따라 정보주체에게 개인정보의 처리와 보호에 관한 절차 및 기준을 안내하고 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 하기 위하여 다음과 같이 개인정보처리방침을 수립&middot; 공개합니다.</span></span>
+                            </p>
+
+                            <table border="1" cellpadding="1" cellspacing="1" dir="ltr" style="margin: auto">
+                                <thead>
+                                    <tr>
+                                        <th colspan="3" scope="col" style="text-align: center">[ 주요 개인정보 처리 표시(라벨링) ]</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="text-align: center">
+                                            <img alt="" src="https://mobileid.go.kr/resources/images/pia/term-icon01.png" style="display: block; height: 60px; margin: 10px auto; width: 60px" />
+                                            <p style="text-align: center">개인정보</p>
+                                        </td>
+                                        <td>
+                                            <img alt="" src="https://mobileid.go.kr/resources/images/pia/icon1.png" style="display: block; height: 69px; margin: 10px auto; width: 60px" />
+                                            <p style="text-align: center">처리목적</p>
+                                        </td>
+                                        <td>
+                                            <img alt="" src="https://mobileid.go.kr/resources/images/pia/icon2.png" style="display: block; height: 69px; margin: 10px auto; width: 60px" />
+                                            <p style="text-align: center">보유기간</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <img alt="" src="https://mobileid.go.kr/resources/images/pia/icon3.png" style="display: block; height: 69px; margin: 10px auto; width: 60px" />
+                                            <p style="text-align: center">제3자 제공</p>
+                                        </td>
+                                        <td>
+                                            <img alt="" src="https://mobileid.go.kr/resources/images/pia/icon4.png" style="display: block; height: 69px; margin: 10px auto; width: 60px" />
+                                            <p style="text-align: center">처리위탁</p>
+                                        </td>
+                                        <td>
+                                            <img alt="" src="https://mobileid.go.kr/resources/images/pia/term-icon31.png" style="display: block; height: 60px; margin: 10px auto; width: 60px" />
+                                            <p style="text-align: center">처리부서</p>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <p>&nbsp;</p>
+
+                            <table border="1" cellpadding="1" cellspacing="1" style="margin: auto; text-decoration: none">
+                                <tbody>
+                                    <tr>
+                                        <td colspan="2" style="text-align: center">&lt; 목 차 &gt;</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <p>
+                                                1.
+                                                <a href="#1조" style="text-decoration: none !important"
+                                                    ><span style="color: #000000"><span style="background-color: null">개인정보 처리 목적</span></span></a
+                                                >
+                                            </p>
+
+                                            <p>
+                                                2. <a href="#2조" style="text-decoration: none !important"><span style="color: #000000">개인정보의 처리 및 보유기간</span></a>
+                                            </p>
+
+                                            <p>
+                                                3. <a href="#3조" style="text-decoration: none !important"><span style="color: #000000">개인정보의 제3자 제공</span></a>
+                                            </p>
+
+                                            <p>
+                                                4.&nbsp;<a href="#4조" style="text-decoration: none !important"><span style="color: #000000">개인정보 처리 위탁</span></a>
+                                            </p>
+
+                                            <p>
+                                                5.&nbsp;<a href="#5조" style="text-decoration: none !important"><span style="color: #000000">정보주체와 법정대리인의 권리&middot;의무&nbsp;행사방법</span></a>
+                                            </p>
+
+                                            <p>
+                                                6.&nbsp;<a href="#6조" style="text-decoration: none !important"><span style="color: #000000">처리하는 개인정보 항목</span></a>
+                                            </p>
+
+                                            <p>
+                                                7.&nbsp;<a href="#7조" style="text-decoration: none !important"><span style="color: #000000">개인정보 파기절차 및 방법</span></a>
+                                            </p>
+                                        </td>
+                                        <td>
+                                            <p>
+                                                8.&nbsp;<a href="#8조" style="text-decoration: none !important"><span style="color: #000000">개인정보의 안전성 확보 조치</span></a>
+                                            </p>
+
+                                            <p>
+                                                9.&nbsp;<a href="#9조" style="text-decoration: none !important"><span style="color: #000000">개인정보 자동 수집 장치의 설치∙운영 및 거부에 관한 사항</span></a>
+                                            </p>
+
+                                            <p>
+                                                10.&nbsp;<a href="#10조" style="text-decoration: none !important"><span style="color: #000000">개인정보 보호책임자</span></a>
+                                            </p>
+
+                                            <p>
+                                                11.&nbsp;<a href="#11조" style="text-decoration: none !important"><span style="color: #000000">개인정보 열람청구</span></a>
+                                            </p>
+
+                                            <p>
+                                                12.&nbsp;<a href="#12조" style="text-decoration: none !important"><span style="color: #000000">권익침해 구제방법</span></a>
+                                            </p>
+
+                                            <p>
+                                                13.&nbsp;<a href="#13조" style="text-decoration: none !important"><span style="color: #000000">개인정보 처리방침 변경</span></a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <p>&nbsp;</p>
+
+                            <p>
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon1.png" style="float: left; height: 35px; width: 30px" />&nbsp;<a id="1조" name="1조">제1조(개인정보 처리 목적)</a></span>
+                            </p>
+
+                            <p>
+                                <span style="font-family: Arial, Helvetica, sans-serif"><span style="font-size: 14px">① 행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 개인정보를 다음의 목적을 위해 처리합니다. 처리한 개인정보는 다음의 목적이외의 용도로는 사용되지 않으며 이용 목적이 변경되는 경우에는 개인정보 보호법 제18조에 따라 별도의 동의를 받는 등 필요한 조치를 이행할 예정입니다.</span></span
+                                ><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">가. 모바일 신분증 지갑의 생성</span><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">&nbsp; - 사용자의 개인 신원정보와 자격정보 관리를 위한 지갑의 생성</span><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">&nbsp; - 부정이용 방지, 비인가 사용방지, 중복 생성 방지</span><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">나. 모바일 신분증 발급 및 재발급</span><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">&nbsp; - 사용자 개인 신원정보 및 자격정보의 발급 및 재발급</span><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">다. 부가서비스</span><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">&nbsp; &nbsp;- 모바일 신분증에서 제공하는 부가서비스 이용 등</span><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">라. 고객센터 접수 및 오류 관리, 분쟁 조정을 위한 기록 보존</span><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">&nbsp; - 이용자 본인에 관한 정보 보관, 분쟁사항에 관한 기록 등</span>
+                            </p>
+
+                            <p>&nbsp;</p>
+
+                            <p>
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon2.png" style="float: left; height: 35px; width: 30px" />&nbsp;<a name="2조">제2조(개인정보의 처리 및 보유기간)</a> </span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">① 행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 법령에 따른 개인정보 보유&middot;이용기간 또는 정보주체로부터 개인정보를 수집 시에 동의받은 개인정보 보유&middot;이용기간 내에서 개인정보를 처리&middot;보유합니다.</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">② 정보주체의 동의를 받지 않고 처리하는 개인정보 항목</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 본인확인(필수)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 법적근거 : 전자정부법 제10조, 전자정부법 시행령 제12조, 제90조</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 주민등록번호, 외국인등록번호</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유기간(목표달성 시)：서비스 제공(이용) 시까지 보관</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 모바일 신분증 지갑 생성 및 (재)발급</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 법적근거 : 전자정부법 제10조, 전자정부법 시행령 제12조, 제90조</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 주민등록번호, 외국인등록번호</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유기간(목표달성 시)：서비스 제공(이용) 시까지 보관</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 수집목적 : 도난 &middot; 분실 신고(필수)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 법적근거 : 전자정부법 제10조, 전자정부법 시행령 제12조, 제90조</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 주민등록번호, 외국인등록번호</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유기간(목표달성 시)：서비스 제공(이용) 시까지 보관</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 개인정보 열람 등 요구 처리 사용자 정보</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 법적근거 : 전자정부법 제10조, 전자정부법 시행령 제12조, 제90조</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 주민등록번호, 외국인등록번호</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유기간(목표달성 시)：３년</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">③ 정보주체의 동의를 받아 처리하는 개인정보 항목</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 본인 확인(필수)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 이름, 내/외국인여부, 휴대전화번호, 연계정보(CI)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유기간(목표달성 시)：서비스 제공(이용) 시까지 보관</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 모바일 신분증 지갑의 생성(필수) 및 (재)발갑</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 이름, 휴대전화번호</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유기간(목표달성 시)：서비스 제공(이용) 시까지 보관</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 수집목적 : 고객센터 접수 및 오류관리, 분쟁조정을 위한 기록 보존(필수)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용 항목 : 이름, 생년월일, 이메일주소, 휴대전화번호</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유기간(목표달성 시)：서비스 제공(이용) 시까지 보관</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 수집목적 : 도난 &middot; 분실 신고(필수)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용 항목 : 이름, 휴대전화번호, 이메일주소, 신고자 IP주소</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유기간(목표달성 시)：서비스 제공(이용) 시까지 보관</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 수집목적 : 홈페이지 1:1문의(필수)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 이메일 주소</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유기간(목표달성 시)：３년</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 개인정보 열람 등 요구 처리 사용자 정보</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 이름, 휴대전화번호</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유기간(목표달성 시)：３년</span></span>
+                            </p>
+
+                            <p>&nbsp;</p>
+
+                            <p>
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon3.png" style="float: left; height: 35px; width: 30px" />&nbsp;<a name="3조">제3조(개인정보의 제3자 제공)</a></span
+                                ><br />
+                                <br />
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">① 행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 정보주체의 개인정보를 개인정보의 처리 목적에서 명시한 범위 내에서만 처리하며, 정보주체의 동의, 법률의 특별한 규정 등 [개인정보 보호법] 제17조 및 제18조에 해당하는 경우에만 개인정보를 제3자에게 제공하고 그 이외에는 정보주체의 개인정보를 제3자에게 제공하지 않습니다.</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">② 행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 원활한 서비스 제공을 위해 다음의 경우 개인정보 보호법 제17조 제1항 제1호에 따라 정보주체의 동의를 얻어 필요 최소한의 범위로만 제공합니다.</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 모바일 운전면허증 (재)발급</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공하는 자 : 행정안전부</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공받는 자 : 한국도로교통공단</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공목적 : 모바일 운전면허증 발급</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공항목 : 이름, 주민등록번호, 휴대전화번호, 안면정보</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유 및 이용기간 : 이용기관의 정책에 따름</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 모바일 국가보훈등록증 (재)발급</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공하는 자 : 행정안전부</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공받는 자 : 국가보훈부</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공목적 : 모바일 국가보훈등록증 (재)발급</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공항목 : 이름, 주민등록번호, 휴대전화번호, 안면정보</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유 및 이용기간 : 이용기관의 정책에 따름</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 모바일 재외국민 신원확인증 (재)발급</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공하는 자 : 행정안전부</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공받는 자 : 재외동포청</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공목적 : 모바일 재외국민 신원확인증 (재)발급</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공항목 : 이름, 주민등록번호, 휴대전화번호, 안면정보</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유 및 이용기간 : 이용기관의 정책에 따름</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 모바일 외국인등록증 발급</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공하는 자 : 행정안전부</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공받는 자 :&nbsp;법무부</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공목적 : 모바일 외국인등록증 (재)발급</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공항목 : 이름, 외국인등록번호, 휴대전화번호, 안면정보</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유 및 이용기간 : 이용기관의 정책에 따름</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 단말기 도난 &middot; 분실 신고 연계</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공하는 자 : 행정안전부</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공받는 자 : 한국정보통신진흥협회</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공목적 : 단말기 도난 &middot; 분실신고(통신사) 연계 서비스 기능 제공</span></span>
+                            </p>
+        
+                            <!-- [D] 250811 APP => 앱 으로 텍스트 일괄 변경 -->
+                            <!-- [D] 250812 기존대로 앱 => APP 원복 -->
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 제공항목 : 이름, 휴대전화번호, APP ID</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 보유 및 이용기간 : 이용기관의 정책에 따름</span></span>
+                            </p>
+
+                            <p>&nbsp;</p>
+
+                            <p>
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon4.png" style="float: left; height: 35px; width: 30px" />&nbsp;<a name="4조">제4조(개인정보 처리 위탁)</a></span
+                                ><br />
+                                <br />
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 원활한 개인정보 업무처리를 위하여 다음과 같이 개인정보 처리업무를 위탁하고 있습니다.</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">가. 위탁처리기관(수탁자)</span></span>
+                            </p>
+
+                            <table border="1" cellpadding="1" cellspacing="1" dir="ltr" style="margin: auto">
+                                <thead>
+                                    <tr>
+                                        <td style="text-align: center">수탁업체명</td>
+                                        <td style="text-align: center">주소</td>
+                                        <td>
+                                            <p style="text-align: center">전화</p>
+
+                                            <p style="text-align: center">&nbsp;</p>
+                                        </td>
+                                        <td style="text-align: center">위탁업무</td>
+                                        <td style="text-align: center">근무시간</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <p style="text-align: center">한국조폐공사</p>
+                                        </td>
+                                        <td style="text-align: center">대전광역시 유성구 과학로 80-67</td>
+                                        <td>
+                                            <p style="text-align: center">042-870-1455</p>
+                                        </td>
+                                        <td>
+                                            <p style="text-align: center">모바일 신분증 시스템 운영</p>
+
+                                            <p style="text-align: center">및 유지관리</p>
+                                        </td>
+                                        <td>
+                                            <p style="text-align: center">09:00 ~ 18:00</p>
+                                        </td>
+                                    </tr>
+                                </thead>
+                            </table>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">나. 위탁처리 수행업체(재수탁자)</span></span
+                                ><br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">&nbsp;</span>
+                            </p>
+
+                            <table border="1" cellpadding="1" cellspacing="1" dir="ltr" style="margin: auto">
+                                <thead>
+                                    <tr>
+                                        <td style="text-align: center">수탁업체명</td>
+                                        <td style="text-align: center">주소</td>
+                                        <td>
+                                            <p style="text-align: center">전화</p>
+                                        </td>
+                                        <td style="text-align: center">위탁업무</td>
+                                        <td style="text-align: center">근무시간</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <p style="text-align: center">금융결제원</p>
+                                        </td>
+                                        <td style="text-align: center">서울특별시 강남구 논현로 432</td>
+                                        <td>
+                                            <p style="text-align: center">02-531-3151</p>
+                                        </td>
+                                        <td colspan="1" rowspan="5" style="text-align: center">리드노드 수탁운영</td>
+                                        <td colspan="1" rowspan="9" style="text-align: center">09:00 ~ 18:00</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="text-align: center">한국정보인증</td>
+                                        <td>
+                                            <p style="text-align: center">경기도 성남시 수정구 금토로 69, 6층</p>
+
+                                            <p style="text-align: center">(금토동, 다우디지털스퀘어)&nbsp;</p>
+                                        </td>
+                                        <td style="text-align: center">02-360-3259</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="text-align: center">한국정보통신진흥협회</td>
+                                        <td style="text-align: center">서울특별시 강남구 역삼로 111</td>
+                                        <td style="text-align: center">02-580-0511</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="text-align: center">우리은행</td>
+                                        <td style="text-align: center">서울특별시 중구 소공로 51</td>
+                                        <td style="text-align: center">02-6991-1917</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="text-align: center">(주)라온시큐어</td>
+                                        <td style="text-align: center">서울특별시 영등포구 여의대로 108, 파크원타워2, 47-48</td>
+                                        <td style="text-align: center">070-8240-6888</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="text-align: center">(주)엔디에스</td>
+                                        <td style="text-align: center">서울특별시 동작구 여의대방로 112</td>
+                                        <td style="text-align: center">02-827-2114</td>
+                                        <td colspan="1" rowspan="3" style="text-align: center">
+                                            <p>모바일 신분증 시스템 운영</p>
+
+                                            <p>및 유지관리</p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="text-align: center">굿모닝아이텍(주)</td>
+                                        <td style="text-align: center">경기도 고양시 덕양구 향동로 217, 비동 7층</td>
+                                        <td style="text-align: center">02-3775-2347</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="text-align: center">(주)크루메이트</td>
+                                        <td style="text-align: center">서울특별시 서초구 강남대로 273, 3층 311호</td>
+                                        <td style="text-align: center">02-573-3844</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="text-align: center">(주)엠피씨플러스</td>
+                                        <td style="text-align: center">서울특별시 중구 소월로2길 30, 남산트라팰리스타워 업무동</td>
+                                        <td style="text-align: center">02-3401-4114</td>
+                                        <td style="text-align: center">모바일 신분증 콜센터 운영</td>
+                                    </tr>
+                                </thead>
+                            </table>
+
+                            <p>
+                                <br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon5.png" style="float: left; height: 30px; width: 30px" />&nbsp;<a name="5조">제5조(정보주체와 법정대리인의 권리&middot;의무 및 행사방법에 관한 사항)</a> </span><br />
+                                <br />
+                                <span style="font-size: 14px"
+                                    ><span style="font-family: Arial, Helvetica, sans-serif"
+                                        >이용자는 개인정보주체로서 다음과 같은 권리를 행사할 수 있습니다.<br />
+                                        <br />
+                                        ① 정보주체는 행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)에 대해 언제든지 다음 각호에 해당하는 개인정보에 관련한 권리를 행사할 수 있습니다.<br />
+                                        <br />
+                                        가. 개인정보 열람요구<br />
+                                        <br />
+                                        나. 개인정보의 오류에 대한 정정 및 삭제의 요구<br />
+                                        <br />
+                                        다. 처리정지 요구<br />
+                                        <br />
+                                        ② 제1항에 따른 권리 행사는 개인정보보호법 시행령 제41조제1항에 따라 서면, 전자우편, 모사전송(FAX) 등을 통하여 할 수 있으며, 이에 대해 지체 없이 조치하겠습니다.<br />
+                                        <br />
+                                        ③ 제1항에 따른 권리 행사는 정보주체의 법정대리인이나 위임을 받은 자 등 대리인을 통하여 하실 수 있습니다.<br />
+                                        <br />
+                                        ④ 개인정보 열람 및 처리정지 요구는 개인정보보호법 제35조 제4항, 제37조 제2항에 의하여 정보주체의 권리가 제한될 수 있습니다.<br />
+                                        <br />
+                                        ⑤ 개인정보의 정정 및 삭제 요구는 다른 법령에서 그 개인정보가 수집 대상으로 명시되어 있는 경우에는 그 삭제를 요구할 수 없습니다.<br />
+                                        <br />
+                                        ⑥ 정보주체 권리에 따른 열람의 요구, 정정&middot;삭제의 요구, 처리정지의 요구 시 열람 등 요구를 한 자가 본인이거나 정당한 대리인인지를 확인합니다.</span
+                                    ></span
+                                ><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">&nbsp;&nbsp;</span><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon6.png" style="float: left; height: 35px; width: 30px" />&nbsp;<a name="6조">제6조(처리하는 개인정보 항목)</a> </span><br />
+                                <br />
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은&nbsp;모바일 신분증 발급 및 신원확인 서비스 제공을 위해 아래와 같은 이용자의 개인정보를 수집.이용하고 있습니다.</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">① 정보주체의 동의를 받지 않고 처리하는 개인정보 항목</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 다음의 개인정보 항목을 정보주체의 동의없이 처리하고 있습니다. </span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 본인 확인(필수) </span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 모바일 신분증 지갑 생성 및 (재)발급</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 법적근거 : 전자정부법 제10조, 전자정부법 시행령 제12조, 제90조</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 주민등록번호, 외국인등록번호</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 수집목적 : 모바일 신분증의 (재)발급 (필수)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 수집목적 : 도난 &middot; 분실 신고(필수) </span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">② 정보주체의 동의를 받아 처리하는 개인정보 항목</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은&nbsp;다음의 개인정보 항목을 [개인정보보호법] 제15조 제1항 제1호 및 제22조 제1항 제7호에 따라 정보주체의 동의를 받아 처리하고 있습니다.</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 본인 확인(필수)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 이름, 내/외국인여부, 휴대전화번호, 연계정보(CI)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 모바일 신분증 지갑의 생성(필수)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 이름, 휴대전화번호, 연계정보(CI)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 수집목적 : 모바일 신분증의 (재)발급 (필수) </span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 이름, 주민등록번호, 휴대전화번호, 연계정보(CI), DID</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 수집목적 : 고객센터 접수 및 오류관리, 분쟁조정을 위한 기록 보존(필수)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 이름, 생년월일, 이메일주소, 휴대전화번호</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 수집목적 : 도난&middot;분실 신고(필수)</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 이름, 주민등록번호, 휴대전화번호, 이메일주소, 신고자 IP주소</span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">▶ 수집목적 : 홈페이지 1:1문의(필수) </span></span>
+                            </p>
+
+                            <p>
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">&nbsp;- 수집&nbsp;&middot; 이용항목 : 이메일 주소</span></span>
+                            </p>
+
+                            <p>&nbsp;</p>
+
+                            <p>
+                                &nbsp;※
+                                <span style="font-family: Arial, Helvetica, sans-serif"
+                                    ><ins
+                                        ><a href="https://www.privacy.go.kr/front/wcp/dcl/per/personalInfoFileSrhList.do?searchInsttCode=1740000&amp;searchInsttNm=행정안전부&amp;searchPrsnInfoFileNm=모바일%20신분증" style="text-decoration: none !important"><span style="color: #000000">개인정보파일 목록(클릭)</span></a></ins
+                                    ></span
+                                >
+                            </p>
+
+                            <p>&nbsp;</p>
+
+                            <p>
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon7.png" style="float: left; height: 35px; width: 30px" />&nbsp;<a name="7조">제7조(개인정보 파기절차 및 방법)</a></span
+                                ><br />
+                                <br />
+                                <span style="font-size: 14px"
+                                    ><span style="font-family: Arial, Helvetica, sans-serif"
+                                        >① 행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 원칙적으로 개인정보 처리목적이 달성된 경우에는 지체없이 해당 개인정보를 파기합니다. 다만, 다른 법률에 따라 보존하여야하는 경우에는 그러하지 않습니다. 파기의 절차, 기한 및 방법은 다음과 같습니다.<br />
+                                        <br />
+                                        가. 파기절차<br />
+                                        <br />
+                                        불필요한 개인정보 및 개인정보파일은 개인정보책임자의 책임 하에 내부방침 절차에 따라 다음과 같이 처리하고 있습니다.<br />
+                                        <br />
+                                        &nbsp; -&nbsp;개인정보의 파기<br />
+                                        <br />
+                                        보유기간이 경과한 개인정보는 종료일로부터 지체 없이 파기합니다.<br />
+                                        <br />
+                                        &nbsp; - 개인정보파일의 파기<br />
+                                        <br />
+                                        개인정보 파일의 처리 목적 달성, 해당 서비스의 폐지, 사업의 종료 등 그 개인정보 파일이 불필요하게 되었을 때에는 개인정보의 처리가 불필요한 것으로 인정되는 날로부터 지체 없이 그 개인정보 파일을 파기합니다.<br />
+                                        <br />
+                                        나. 파기방법<br />
+                                        <br />
+                                        1) 전자적 형태의 정보는 기록을 재생할 수 없는 기술적 방법을 사용합니다.<br />
+                                        <br />
+                                        2) 종이에 출력된 개인정보는 분쇄기로 분쇄하거나 소각을 통하여 파기합니다.</span
+                                    ></span
+                                >
+                            </p>
+
+                            <p>&nbsp;</p>
+
+                            <p>
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon8.png" style="float: left; height: 30px; width: 30px" />&nbsp;<a name="8조">제8조 (개인정보의 안전성 확보 조치)</a></span
+                                ><br />
+                                <br />
+                                <span style="font-size: 14px"
+                                    ><span style="font-family: Arial, Helvetica, sans-serif"
+                                        >행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 개인정보보호법 제29조에 따라 다음과 같이 안전성 확보에 필요한 기술적, 관리적, 물리적 조치를 하고 있습니다.<br />
+                                        <br />
+                                        ① 내부관리계획의 수립 및 시행<br />
+                                        <br />
+                                        모바일 신분증의 내부관리계획 수립 및 시행은 모바일 신분증의 내부관리 지침을 준수하여 시행합니다.<br />
+                                        <br />
+                                        ② 개인정보 취급 담당자의 최소화 및 교육<br />
+                                        <br />
+                                        개인정보를 취급하는 담당자를 지정하고 최소화하여 개인정보를 관리하는 대책을 시행하고 있습니다.<br />
+                                        <br />
+                                        ③ 개인정보에 대한 접근 제한<br />
+                                        <br />
+                                        개인정보를 처리하는 데이터베이스시스템에 대한 접근권한의 부여, 변경, 말소를 통하여 개인정보에 대한 접근통제를 위하여 필요한 조치를 하고 있으며 정보보호시스템을 이용하여 외부로부터의 무단 접근을 통제하고 있습니다.<br />
+                                        <br />
+                                        ④ 접속기록의 보관 및 위변조 방지<br />
+                                        <br />
+                                        개인정보에 접속한 기록(웹 로그, 요약정보 등)을 최소 1년 이상 보관, 관리하고 있으며, 접속 기록이 위변조 및 도난, 분실되지 않도록 보안기능을 사용하고 있습니다.<br />
+                                        <br />
+                                        ⑤ 개인정보의 암호화<br />
+                                        <br />
+                                        이용자의 개인정보는 암호화 되어 저장 및 관리되고 있습니다. 또한 중요한 데이터는 저장 및 전송 시 암호화하여 사용하는 등의 별도 보안기능을 사용하고 있습니다.<br />
+                                        <br />
+                                        ⑥ 해킹 등에 대비한 기술적 대책<br />
+                                        <br />
+                                        모바일 신분증은 해킹이나 컴퓨터 바이러스 등에 의한 개인정보 유출 및 훼손을 막기 위하여 휴대폰 단말기에 보안프로그램을 설치하고 서버, DB 등 물리적 시스템은 외부로부터 접근이 통제된 구역에 설치하고 기술적/물리적으로 감시 및 차단하고 있습니다. 또한 네트워크 트래픽의 통제(Monitoring)는 물론 불법적으로 정보를 변경하는 등의 시도를 탐지하고 있습니다.<br />
+                                        <br />
+                                        ⑦ 비인가자에 대한 출입 통제<br />
+                                        <br />
+                                        개인정보를 보관하고 있는 데이터베이스 시스템의 물리적 보관 장소를 별도로 두고 이에 대해 출입통제 절차를 수립, 운영하고 있습니다.</span
+                                    ></span
+                                >
+                            </p>
+
+                            <p>&nbsp;</p>
+
+                            <p>
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon9.png" style="float: left; height: 35px; width: 30px" />&nbsp;<a name="9조">제9조(개인정보 자동 수집 장치의 설치∙운영 및 거부에 관한 사항)</a> </span><br />
+                                <br />
+                                <span style="font-size: 14px"
+                                    ><span style="font-family: Arial, Helvetica, sans-serif"
+                                        >① 행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 정보주체의 이용정보를 저장하고 수시로 불러오는 &#39;쿠키(cookie)&#39;를 사용하지 않습니다.<br />
+                                        <br />
+                                        ② 행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 개인정보를 자동으로 수집하는 기능을 사용하지 않습니다.</span
+                                    ></span
+                                ><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">&nbsp; </span><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon10.png" style="float: left; height: 30px; width: 30px" />&nbsp;<a name="10조">제10조(개인정보 보호책임자)</a> </span><br />
+                                <br />
+                                <span style="font-size: 14px"
+                                    ><span style="font-family: Arial, Helvetica, sans-serif"
+                                        >행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 개인정보를 보호하고 개인정보와 관련한 불만을 처리하기 위하여 아래와 같이 개인정보 보호책임자 및 실무담당자를 지정하고 있습니다. (개인정보보호법 제31조 제1항에 따른 개인정보 보호책임자)<br />
+                                        <br />
+                                        &nbsp;<br />
+                                        <br />
+                                        ① 위탁기관<br />
+                                        <br />
+                                        &nbsp; - 개인정보책임자 : 정책기획관&nbsp; 임철언&nbsp;(044-205-1400)<br />
+                                        <br />
+                                        &nbsp; - 개인정보보호 분야별 책임자 : 디지털보안정책과 조원갑 (044-205-2741)<br />
+                                        <br />
+                                        &nbsp; - 개인정보보호 담당자： 디지털보안정책과 김형범&nbsp;(044-205-2753)<br />
+                                        <br />
+                                        &nbsp;<br />
+                                        <br />
+                                        ② 수탁기관<br />
+                                        <br />
+                                        &nbsp; - 개인정보보호책임자(CPO) : 정보보안센터장 한몽남&nbsp;(042-870-1161)<br />
+                                        <br />
+                                        &nbsp; - 개인정보보호 분야별 책임자 : 디지털신분증처 왕상식 (042-870-1440)<br />
+                                        <br />
+                                        &nbsp; - 개인정보보호 담당자：디지털신분증처 최나윤&nbsp;(042-870-1455)</span
+                                    ></span
+                                ><br />
+                                <br />
+                                &nbsp;<br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon11.png" style="float: left; height: 30px; width: 30px" />&nbsp;<a name="11조">제11조(개인정보 열람청구)&nbsp; &nbsp;&nbsp;</a></span
+                                ><br />
+                                <br />
+                                <span style="font-size: 14px"
+                                    ><span style="font-family: Arial, Helvetica, sans-serif"
+                                        >① 정보주체는 개인정보보호법 제35조에 따른 개인정보의 열람 청구를 아래의 부서에 할 수 있습니다.<br />
+                                        <br />
+                                        행정안전부&nbsp;모바일 신분증 시스템(https://mobileid.go.kr)은 정보주체의 개인정보 열람청구가 신속하게 처리되도록 노력하겠습니다.<br />
+                                        <br />
+                                        - 개인정보 열람청구 접수&middot;처리 부서명 : 디지털정부혁신실&nbsp;디지털보안정책과<br />
+                                        <br />
+                                        - 담당자 : 김형범<br />
+                                        <br />
+                                        - 연락처 : 044-205-2753, hbkim01@korea.kr<br />
+                                        <br />
+                                        ② 정보주체께서는 제1항의 열람청구 접수&middot;처리부서 이외에 &lsquo;개인정보보호 포털&rsquo; 웹사이트(www.privacy.go.kr)를 통하여서도 개인정보 열람 청구를 할 수 있습니다.<br />
+                                        <br />
+                                        ☞ 개인정보보호 포털 &rarr; 개인정보 민원 &rarr; 개인정보 열람 등 요구</span
+                                    ></span
+                                ><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">&nbsp; </span><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon12.png" style="float: left; height: 30px; width: 30px" />&nbsp;<a name="12조">제12조(권익침해 구제방법)</a> </span><br />
+                                <br />
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">정보주체는 아래의 기관에 대해 개인정보 침해에 대한 피해구제, 상담 등을 문의하실 수 있습니다. &lt;아래의 기관은 모바일 신분증과는 별개의 기관으로서, 모바일 신분증의 자체적인 개인정보 불만처리, 피해구제 결과에 만족하지 못하시거나 보다 자세한 도움이 필요하시면 문의하여 주시기 바랍니다&gt;</span></span
+                                ><br />
+                                <br />
+                                &nbsp;<br />
+                                <br />
+                                <span style="font-size: 14px"
+                                    ><span style="font-family: Arial, Helvetica, sans-serif"
+                                        >▶ 개인정보 침해신고센터 (한국인터넷진흥원 운영)<br />
+                                        <br />
+                                        &nbsp; - 소관업무 : 개인정보 침해사실 신고, 상담 신청<br />
+                                        <br />
+                                        &nbsp; - 홈페이지 : privacy.kisa.or.kr<br />
+                                        <br />
+                                        &nbsp; - 전화 : (국번없이) 118<br />
+                                        <br />
+                                        &nbsp; - 주소 : 전라남도 나주시 진흥길 9 한국인터넷진흥원<br />
+                                        <br />
+                                        ▶ 개인정보 분쟁조정위원회<br />
+                                        <br />
+                                        &nbsp; - 소관업무 : 개인정보 분쟁조정신청, 집단분쟁조정 (민사적 해결)<br />
+                                        <br />
+                                        &nbsp; - 홈페이지 : www.kopico.go.kr<br />
+                                        <br />
+                                        &nbsp; - 전화 : 1833-6972<br />
+                                        <br />
+                                        &nbsp; - 주소 : 서울특별시 종로구 세종대로 209 정부서울청사 12층<br />
+                                        <br />
+                                        ▶ 대검찰청 사이버수사과:<br />
+                                        <br />
+                                        &nbsp; - (국번없이) 1301, privacy@spo.go.kr (www.spo.go.kr)<br />
+                                        <br />
+                                        ▶ 경찰청 사이버수사국<br />
+                                        <br />
+                                        &nbsp; - (국번없이) 182 (ecrm.cyber.go.kr)<br />
+                                        <br />
+                                        또한, 개인정보의 열람, 정정&middot;삭제, 처리정지 등에 대한 정보주체자의 요구에 대하여 공공기관의 장이 행한 처분 또는 부작위로 인하여 권리 또는 이익을 침해 받은 자는 행정심판법이 정하는 바에 따라 행정심판을 청구할 수 있습니다.<br />
+                                        <br />
+                                        ☞ 온라인행정심판(www.simpan.go.kr)의 전화번호 안내 참조</span
+                                    ></span
+                                ><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif">&nbsp; </span><br />
+                                <br />
+                                <span style="font-family: Arial, Helvetica, sans-serif"><img alt="" src="https://mobileid.go.kr/resources/images/pia/icon13.png" style="float: left; height: 30px; width: 30px" />&nbsp;<a name="13조">제13조(개인정보 처리방침 변경)</a> </span><br />
+                                <br />
+                                <span style="font-size: 14px"><span style="font-family: Arial, Helvetica, sans-serif">① 본 방침은 2025년 4월 1일부터 시행됩니다.</span></span>
+                            </p>
+
+                            <p>&nbsp;</p>
+
+                            <p>
+                                <br />
+                                &nbsp;
+                            </p>
+
+                            <p>&nbsp;</p>
+
+                            <p>&nbsp;</p>
+
+                            <p>&nbsp;</p>
+                        </div>
+
+                        <ul class="list_past"><li>2025-04-01 ~  적용지침<a href="sub_푸터_개인정보처리방침_팝업.html" id="76">(클릭)</a><a href="sub_푸터_개인정보처리방침_전후비교표.html" id="76">(전후비교표)</a></li><li>2024-12-27 ~ 2025-03-31 적용지침<a href="sub_푸터_개인정보처리방침_팝업.html" id="65">(클릭)</a></li><li>2024-12-14 ~ 2024-12-26 적용지침<a href="sub_푸터_개인정보처리방침_팝업.html" id="63">(클릭)</a></li><li>2024-08-02 ~ 2024-12-13 적용지침<a href="sub_푸터_개인정보처리방침_팝업.html" id="42">(클릭)</a></li><li>2024-07-16 ~ 2024-08-01 적용지침<a href="sub_푸터_개인정보처리방침_팝업.html" id="39">(클릭)</a></li><li>2024-03-29 ~ 2024-07-15 적용지침<a href="sub_푸터_개인정보처리방침_팝업.html" id="37">(클릭)</a></li><li>2024-03-12 ~ 2024-03-28 적용지침<a href="sub_푸터_개인정보처리방침_팝업.html" id="30">(클릭)</a></li><li>2021-12-21 ~ 2024-03-12 적용지침<a href="sub_푸터_개인정보처리방침_팝업.html" id="2">(클릭)</a></li></ul>
+                    </div>
+                </div>
+            </form>
+
+            <!-- 콜센터 전화번호 : 변경 필요-->
+
+            <!-- 푸터 -->
+            <footer>
+                <div class="footArea">
+                    <div class="footLayout">
+                        <div class="footLeft">
+                            <ul class="link">
+                                <li>
+                                    <a href="/mip/hps/accter/selectAccterDetail.do">이용약관</a>
+                                </li>
+                                <li>
+                                    <a href="/mip/hps/indvdlinfo/selectAccterDetail.do" class="bold" style="color: #4b95e0">개인정보처리방침</a>
+                                </li>
+                                <li>
+                                    <a href="/mip/hps/svcCnter/indexSvcCnterList.do">고객센터</a>
+                                </li>
+                            </ul>
+                            <!-- <ul class="sns">
+                    <li>
+                        <a href="#" class="instagram">인스타그램</a>
+                    </li>
+                    <li>
+                        <a href="#" class="facebook">페이스북</a>
+                    </li>
+                    <li>
+                        <a href="#" class="blog">블로그</a>
+                    </li>
+                    <li>
+                        <a href="#" class="youtube">유투브</a>
+                    </li>
+                </ul> -->
+                        </div>
+                        <div class="footRight">
+                            <div>
+                                <div class="footCi">
+                                    <img src="resources/images/main/img_footer_logo.png" alt="행정안전부 로고" />
+                                </div>
+                                <address>
+                                    <span>(30112) 세종특별자치시 도움6로 42(어진동)<br /></span>
+                                    <span>ⓒ Ministry of the Interior and Safety. All Rights Reserved.</span>
+                                </address>
+
+                                <!-- 셀렉트 옵션창 열기 : familyLinks에 on 클래스 추가 -->
+                            </div>
+                        </div>
+                        <div class="footEnd">
+                            <a href="resources/images/main/wa_certification_2024.pdf" target="_blank" title="새창열림">
+                                <img src="resources/images/main/wa_mark_2024.png" alt="과학기술정보통신부 WA(WEB접근성) 품질인증 마크,웹와치(WebWatch) 2023.5.20 ~ 2024.5.19" title="WA 품질인증 마크, 웹와치(WebWatch) 2023.5.20 ~ 2024.5.19" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+            <button class="btn_top" aria-label="위 버튼" title="위"></button>
+        </div>
+
+        <!-- 파일,다이얼로그등 임시 처리용 Form -->
+        <form id="tempForm" name="tempForm" method="post" onsubmit="return false;"></form>
+        <!-- 모달 dialog용 -->
+        <div id="modalPopup" class="modalPopup" style="display: none"></div>
+        <!-- RSA 암호화용 -->
+        <input type="hidden" id="RSA_MODULUS" value="" />
+        <input type="hidden" id="RSA_EXPONENT" value="" />
+    </body>
+</html>

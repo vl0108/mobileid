@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="38">
+    <defs>
+        <style>
+            .cls-2{fill:#cfd5e2}
+        </style>
+    </defs>
+    <g id="그룹_203709" data-name="그룹 203709" transform="translate(-50 -81)">
+        <g id="그룹_203637" data-name="그룹 203637" transform="translate(11.416 -661.91)">
+            <path id="사각형_280354" data-name="사각형 280354" transform="translate(38.584 742.91)" style="fill:none" d="M0 0h38v38H0z"/>
+            <g id="그룹_203965" data-name="그룹 203965" transform="translate(-722.278 268.686)">
+                <circle id="타원_757" data-name="타원 757" class="cls-2" cx="4" cy="4" r="4" transform="translate(785.862 488.225)"/>
+                <path id="빼기_17" data-name="빼기 17" d="M-7979.738 18243.559h-.262c-.254 0-.886-.662-1.761-1.578l-.008-.008c-2.193-2.289-5.863-6.121-9.854-6.627v-7.912c3.991-.506 7.661-4.338 9.854-6.627l.008-.008c.875-.916 1.507-1.578 1.761-1.578h.266a1.626 1.626 0 0 1 1.621 1.625v21.088a1.624 1.624 0 0 1-1.625 1.625zm-13.328-8.27h-6.872a2.2 2.2 0 0 1-2.2-2.2v-3.4a2.2 2.2 0 0 1 2.2-2.2h6.872v7.8z" transform="translate(8768.522 -17738.979)" style="fill:#abb1b7"/>
+                <path id="패스_227503" data-name="패스 227503" class="cls-2" d="M775.079 499.845c.3 1.725-.14 3.525.909 5.175l1.774 2.793a1.4 1.4 0 0 1-1.078 1.923h-2.663a2.019 2.019 0 0 1-1.852-1.465l-2-8.426z" transform="translate(-.683 -3.533)"/>
+            </g>
+        </g>
+    </g>
+</svg>

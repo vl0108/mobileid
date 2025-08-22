@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162" height="162" viewBox="0 0 162 162">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="사각형_285820" data-name="사각형 285820" width="95" height="95.349" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <rect id="사각형_285819" data-name="사각형 285819" width="95.001" height="95.348" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <rect id="사각형_285818" data-name="사각형 285818" width="92.354" height="92.354" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="그룹_245112" data-name="그룹 245112" transform="translate(-1220 -775)">
+    <path id="패스_231368" data-name="패스 231368" d="M81,0A81,81,0,1,1,0,81,81,81,0,0,1,81,0Z" transform="translate(1220 775)" fill="#9ea8c6"/>
+    <g id="그룹_245024" data-name="그룹 245024" transform="translate(1254 808)">
+      <g id="그룹_245023" data-name="그룹 245023" clip-path="url(#clip-path)">
+        <g id="그룹_245022" data-name="그룹 245022" transform="translate(0 0)">
+          <g id="그룹_245021" data-name="그룹 245021" clip-path="url(#clip-path-2)">
+            <path id="패스_268261" data-name="패스 268261" d="M90.2,93.916H2.776A2.548,2.548,0,0,1,.228,91.369V3.947A2.547,2.547,0,0,1,2.776,1.4H90.2a2.548,2.548,0,0,1,2.547,2.547V91.369A2.548,2.548,0,0,1,90.2,93.917" transform="translate(0.003 0.016)" fill="#eaf1ff"/>
+            <path id="패스_268262" data-name="패스 268262" d="M73.079,92.89a5.691,5.691,0,0,0,5.3-7.761L74.049,74.023A11.706,11.706,0,0,0,63.1,66.571l-34.32.115a10.689,10.689,0,0,0-9.706,6.288l-5.367,11.88A5.692,5.692,0,0,0,18.9,92.891Z" transform="translate(0.15 0.754)" fill="#fff"/>
+            <path id="패스_268263" data-name="패스 268263" d="M73.385,93.161a5.756,5.756,0,0,0,5.363-7.85L74.366,74.077a11.84,11.84,0,0,0-11.071-7.536l-34.711.117a10.811,10.811,0,0,0-9.818,6.36L13.338,85.034a5.756,5.756,0,0,0,5.246,8.128Z" transform="translate(0.145 0.754)" fill="#f7f7f7"/>
+            <path id="패스_268264" data-name="패스 268264" d="M60.259,37.963c.393,4.248-1.5,7.9-4.233,8.149s-5.264-2.985-5.658-7.231,1.5-7.9,4.234-8.149,5.264,2.984,5.657,7.231" transform="translate(0.57 0.348)" fill="#282828"/>
+            <path id="패스_268265" data-name="패스 268265" d="M60.259,37.963c.393,4.248-1.5,7.9-4.233,8.149s-5.264-2.985-5.658-7.231,1.5-7.9,4.234-8.149S59.866,33.716,60.259,37.963Z" transform="translate(0.57 0.348)" fill="none" stroke="#282828" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.381"/>
+            <path id="패스_268266" data-name="패스 268266" d="M30.095,39.478c-.379,4.087,1.495,6.863,3.638,7.857,2.489,1.155,5.252-2.855,5.631-6.942s-1.529-7.6-4.261-7.857-4.63,2.855-5.007,6.942" transform="translate(0.34 0.368)" fill="#282828"/>
+            <path id="패스_268267" data-name="패스 268267" d="M30.095,39.478c-.379,4.087,1.495,6.863,3.638,7.857,2.489,1.155,5.252-2.855,5.631-6.942s-1.529-7.6-4.261-7.857S30.473,35.391,30.095,39.478Z" transform="translate(0.34 0.368)" fill="none" stroke="#282828" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.336"/>
+            <path id="패스_268268" data-name="패스 268268" d="M31.58,34.6c.795,4.732,7.932,6.446,14.408,5.36s9.816-5.2,10.238-9.973c.226-2.552-1.23-9.153-2.275-7.375-1.211,2.053-6.979-.445-10.839.2-6.476,1.088-12.325,7.05-11.53,11.785" transform="translate(0.357 0.253)" fill="#282828"/>
+            <path id="패스_268269" data-name="패스 268269" d="M31.58,34.6c.795,4.732,7.932,6.446,14.408,5.36s9.816-5.2,10.238-9.973c.226-2.552-1.23-9.153-2.275-7.375-1.211,2.053-6.979-.445-10.839.2C36.634,23.906,30.785,29.869,31.58,34.6Z" transform="translate(0.357 0.253)" fill="none" stroke="#282828" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.171"/>
+            <path id="패스_268270" data-name="패스 268270" d="M52.935,68.26l-.632.549a9.245,9.245,0,0,1-12.944-.8l-.131-14.442H53.005Z" transform="translate(0.445 0.607)" fill="#e899a0"/>
+            <path id="패스_268271" data-name="패스 268271" d="M52.935,68.26l-.632.549a9.245,9.245,0,0,1-12.944-.8l-.131-14.442H53.005Z" transform="translate(0.445 0.607)" fill="none" stroke="#e899a0" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.716"/>
+            <path id="패스_268272" data-name="패스 268272" d="M38.383,56.98l3.333,3.085a6.7,6.7,0,0,0,6.168,1.5l.171-.047a6.266,6.266,0,0,0,2.605-1.5l3.616-3.469A8.846,8.846,0,0,0,57.1,49.612l-.993-7.3c-.026-2.688-.167-6.582-2.034-8.581a7.951,7.951,0,0,0-3.949-2.144,20.89,20.89,0,0,0-9.7.266c-4.487,1.555-5.311,7.45-4.843,11.7L35.2,49.98a9.666,9.666,0,0,0,3.186,7" transform="translate(0.399 0.353)" fill="#fbafb1"/>
+            <path id="패스_268273" data-name="패스 268273" d="M38.383,56.98l3.333,3.085a6.7,6.7,0,0,0,6.168,1.5l.171-.047a6.266,6.266,0,0,0,2.605-1.5l3.616-3.469A8.846,8.846,0,0,0,57.1,49.612l-.993-7.3c-.026-2.688-.167-6.582-2.034-8.581a7.951,7.951,0,0,0-3.949-2.144,20.89,20.89,0,0,0-9.7.266c-4.487,1.555-5.311,7.45-4.843,11.7L35.2,49.98a9.67,9.67,0,0,0,3.185,7Z" transform="translate(0.399 0.353)" fill="none" stroke="#fbafb1" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.564"/>
+            <path id="패스_268274" data-name="패스 268274" d="M34.232,43.77s-2.021-1.963-2.9.582a4.849,4.849,0,0,0,3.48,6.025Z" transform="translate(0.353 0.488)" fill="#fbafb1"/>
+            <path id="패스_268275" data-name="패스 268275" d="M34.232,43.77s-2.021-1.963-2.9.582a4.849,4.849,0,0,0,3.48,6.025Z" transform="translate(0.353 0.488)" fill="none" stroke="#fbafb1" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.085"/>
+            <path id="패스_268276" data-name="패스 268276" d="M56.344,43.244s1.861-2.119,2.935.348a4.851,4.851,0,0,1-2.984,6.283Z" transform="translate(0.638 0.48)" fill="#fbafb1"/>
+            <path id="패스_268277" data-name="패스 268277" d="M56.344,43.244s1.861-2.119,2.935.348a4.851,4.851,0,0,1-2.984,6.283Z" transform="translate(0.638 0.48)" fill="none" stroke="#fbafb1" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.085"/>
+            <path id="패스_268278" data-name="패스 268278" d="M35,31.266c.266,1.944,4.3,3.021,9.824,3.013,5.689-.007,10.31-1.8,10.045-3.74s-5.532-4.04-11-3.3S34.731,29.321,35,31.266" transform="translate(0.396 0.307)" fill="#282828"/>
+            <path id="패스_268279" data-name="패스 268279" d="M35,31.266c.266,1.944,4.3,3.021,9.824,3.013,5.689-.007,10.31-1.8,10.045-3.74s-5.532-4.04-11-3.3S34.731,29.322,35,31.266Z" transform="translate(0.396 0.307)" fill="none" stroke="#282828" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.651"/>
+            <path id="패스_268280" data-name="패스 268280" d="M34.521,42.421s1.9-4.384,1.339-8.294c0,0-5.575-.387-1.339,8.294" transform="translate(0.373 0.387)" fill="#282828"/>
+            <path id="패스_268281" data-name="패스 268281" d="M34.521,42.422s1.9-4.385,1.339-8.295C35.86,34.13,30.284,33.744,34.521,42.422Z" transform="translate(0.373 0.387)" fill="none" stroke="#282828" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.651"/>
+            <path id="패스_268282" data-name="패스 268282" d="M56.829,41.742a64.035,64.035,0,0,1-3.016-9.729s7.309.292,3.016,9.729" transform="translate(0.61 0.363)" fill="#282828"/>
+            <path id="패스_268283" data-name="패스 268283" d="M56.829,41.742a64.035,64.035,0,0,1-3.016-9.729S61.122,32.3,56.829,41.742Z" transform="translate(0.61 0.363)" fill="none" stroke="#282828" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.749"/>
+            <path id="패스_268284" data-name="패스 268284" d="M46.5,43.173a4.393,4.393,0,0,0,1.04,2.325c.586.632,1.017,1.14,1.015,1.709,0,.9-1.848,1.885-2.184,1.96" transform="translate(0.525 0.489)" fill="#fbafb1"/>
+            <path id="패스_268285" data-name="패스 268285" d="M46.5,43.173a4.393,4.393,0,0,0,1.04,2.325c.586.632,1.017,1.14,1.015,1.709,0,.9-1.848,1.885-2.184,1.96" transform="translate(0.525 0.489)" fill="none" stroke="#b75f6a" stroke-miterlimit="10" stroke-width="0.75"/>
+            <path id="패스_268286" data-name="패스 268286" d="M42.657,38.8a4.519,4.519,0,0,0-3.73.527" transform="translate(0.441 0.438)" fill="none" stroke="#b75f6a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <path id="패스_268287" data-name="패스 268287" d="M53.629,38.988a7.539,7.539,0,0,0-3.585-.283" transform="translate(0.567 0.437)" fill="none" stroke="#b75f6a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <path id="패스_268288" data-name="패스 268288" d="M51.908,53.247s-6.06,5.766-11.293,0" transform="translate(0.46 0.603)" fill="none" stroke="#b75f6a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <path id="패스_268289" data-name="패스 268289" d="M50.9,44.165c.042.826.351,1.482.692,1.465s.578-.7.536-1.528-.351-1.483-.691-1.464-.579.7-.537,1.528" transform="translate(0.577 0.483)" fill="#282828"/>
+            <path id="패스_268290" data-name="패스 268290" d="M50.9,44.165c.042.826.351,1.482.692,1.465s.578-.7.536-1.528-.351-1.483-.691-1.464S50.858,43.339,50.9,44.165Z" transform="translate(0.577 0.483)" fill="none" stroke="#282828" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <path id="패스_268291" data-name="패스 268291" d="M40.661,44.185c.042.826.351,1.482.692,1.464s.578-.7.536-1.527-.351-1.483-.691-1.464-.579.7-.537,1.528" transform="translate(0.461 0.483)" fill="#282828"/>
+            <path id="패스_268292" data-name="패스 268292" d="M40.661,44.185c.042.826.351,1.482.692,1.464s.578-.7.536-1.527-.351-1.483-.691-1.464S40.619,43.359,40.661,44.185Z" transform="translate(0.461 0.483)" fill="none" stroke="#282828" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+            <g id="그룹_245020" data-name="그룹 245020" transform="translate(0.919 1.412)" opacity="0.3">
+              <g id="그룹_245019" data-name="그룹 245019">
+                <g id="그룹_245018" data-name="그룹 245018" clip-path="url(#clip-path-3)">
+                  <line id="선_2847" data-name="선 2847" y2="92.355" transform="translate(16.056)" fill="none" stroke="#ccc" stroke-miterlimit="10" stroke-width="1"/>
+                  <line id="선_2848" data-name="선 2848" y2="92.355" transform="translate(35.197)" fill="none" stroke="#ccc" stroke-miterlimit="10" stroke-width="1"/>
+                  <line id="선_2849" data-name="선 2849" y2="92.355" transform="translate(54.869)" fill="none" stroke="#ccc" stroke-miterlimit="10" stroke-width="1"/>
+                  <line id="선_2850" data-name="선 2850" y2="92.355" transform="translate(74.541)" fill="none" stroke="#ccc" stroke-miterlimit="10" stroke-width="1"/>
+                  <line id="선_2851" data-name="선 2851" x1="92.354" transform="translate(0 17.009)" fill="none" stroke="#ccc" stroke-miterlimit="10" stroke-width="1"/>
+                  <line id="선_2852" data-name="선 2852" x1="92.354" transform="translate(0 36.682)" fill="none" stroke="#ccc" stroke-miterlimit="10" stroke-width="1"/>
+                  <line id="선_2853" data-name="선 2853" x1="92.354" transform="translate(0 55.822)" fill="none" stroke="#ccc" stroke-miterlimit="10" stroke-width="1"/>
+                  <line id="선_2854" data-name="선 2854" x1="92.354" transform="translate(0 75.495)" fill="none" stroke="#ccc" stroke-miterlimit="10" stroke-width="1"/>
+                </g>
+              </g>
+            </g>
+            <path id="패스_268293" data-name="패스 268293" d="M71.869,87.416a13.76,13.76,0,1,0-13.76-13.759,13.759,13.759,0,0,0,13.76,13.759" transform="translate(0.659 0.679)" fill="#3d80c8"/>
+            <path id="패스_268294" data-name="패스 268294" d="M65.416,72.427l4.931,4.928,7.833-7.832" transform="translate(0.741 0.788)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+            <path id="패스_268295" data-name="패스 268295" d="M13.282,92.912h-8.1A3.681,3.681,0,0,1,1.5,89.232v-8.1" transform="translate(0.017 0.919)" fill="none" stroke="#264f7b" stroke-miterlimit="10" stroke-width="3"/>
+            <path id="패스_268296" data-name="패스 268296" d="M92.568,13.282v-8.1A3.681,3.681,0,0,0,88.887,1.5h-8.1" transform="translate(0.915 0.017)" fill="none" stroke="#264f7b" stroke-miterlimit="10" stroke-width="3"/>
+            <path id="패스_268297" data-name="패스 268297" d="M13.282,1.5h-8.1A3.68,3.68,0,0,0,1.5,5.181v8.1" transform="translate(0.017 0.017)" fill="none" stroke="#264f7b" stroke-miterlimit="10" stroke-width="3"/>
+            <path id="패스_268298" data-name="패스 268298" d="M92.568,81.133v8.1a3.681,3.681,0,0,1-3.681,3.679h-8.1" transform="translate(0.915 0.919)" fill="none" stroke="#264f7b" stroke-miterlimit="10" stroke-width="3"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

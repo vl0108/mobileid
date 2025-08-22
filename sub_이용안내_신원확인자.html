@@ -1,0 +1,788 @@
+<!-- 콜센터 전화번호 : 변경 필요-->
+
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=2.0" />
+        <!-- 고객센터 URL 카카오톡 공유시 미리보기 이미지 -->
+
+        <meta name="author" content="모바일 운전면허증 서비스" />
+        <meta name="keywords" content="모바일 운전면허, 모바일 운전면허증, 운전면허 서비스, 운전면허증" />
+        <meta name="description" content="" />
+        <meta name="copyright" content="38709 강원도 원주시 혁신로 2 (반곡동)" />
+        <link rel="shortcut icon" type="image/x-icon" href="resources/images/main/mdl_ico_homepage.ico" />
+        <link rel="icon" type="image/x-icon" href="resources/images/main/mdl_ico_homepage.ico" />
+        <title>모바일 신분증 - 신원확인자</title>
+
+        <!-- 전업무 공통 -->
+
+        <!-- CSS thirdparty -->
+        <link type="text/css" rel="stylesheet" href="resources/css/thirdparty/jqueryui.css" />
+
+        <link type="text/css" rel="stylesheet" href="resources/css/thirdparty/dynatree/ui.dynatree.css" />
+
+        <!-- CSS Calendar -->
+        <link type="text/css" rel="stylesheet" href="resources/css/calendar/calendar.css" />
+        <link type="text/css" rel="stylesheet" href="resources/css/calendar/jquery.monthpicker.css" />
+
+        <!-- CSS MIP -->
+        <link type="text/css" rel="stylesheet" href="resources/css/font.css" />
+        <link type="text/css" rel="stylesheet" href="resources/css/style.css?v=20250722175718" />
+        <link type="text/css" rel="stylesheet" href="resources/css/custom.css?v=20250722175718" />
+
+        <!-- JS thirdparty -->
+        <script src="resources/js/thirdparty/jquery-3.6.0.js"></script>
+        <script src="resources/js/thirdparty/jquery-ui.min.js"></script>
+        <script src="resources/js/thirdparty/jquery.fullPage.min.js"></script>
+
+        <script src="resources/js/thirdparty/jquery.form.js"></script>
+        <script src="resources/js/thirdparty/moment.js"></script>
+        <script src="resources/js/thirdparty/jquery.daterangepicker.js"></script>
+        <script src="resources/js/thirdparty/jquery.monthpicker.js"></script>
+        <script src="resources/js/thirdparty/jquery.mask.js"></script>
+        <script src="resources/js/thirdparty/jquery.blockUI.js"></script>
+        <script src="resources/js/thirdparty/handlebars.runtime-v4.7.7.js"></script>
+        <script src="resources/js/thirdparty/handlebars-v4.7.7.js"></script>
+        <script src="resources/js/thirdparty/jquery.dynatree.min.js"></script>
+
+        <!-- RSA -->
+        <script src="resources/js/thirdparty/rsa/rsa.js"></script>
+        <script src="resources/js/thirdparty/rsa/jsbn.js"></script>
+        <script src="resources/js/thirdparty/rsa/prng4.js"></script>
+        <script src="resources/js/thirdparty/rsa/rng.js"></script>
+
+        <!-- JS mip-com -->
+        <script>
+            var contextPath = "";
+            var environment = "prod";
+            var servername = "mois-midhps-ex-was1";
+            var sysTypecd = "HPS";
+        </script>
+        <script src="resources/js/common_jquery.js?v=20250722175718"></script>
+        <script src="resources/js/common_util.js?v=20250722175718"></script>
+        <script src="resources/js/common.js?v=20250722175718"></script>
+
+        <!-- 각 업무별 공통 -->
+
+        <script src="resources/js/hps_common.js?v=20250722175718"></script>
+        <script src="resources/js/script.js?v=20250722175718"></script>
+
+        <link rel="stylesheet" href="resources/slick/slick.css?v=20250722175718" />
+        <link rel="stylesheet" href="resources/slick/slick-theme.css?v=20250722175718" />
+        <script src="resources/slick/slick.min.js?v=20250722175718"></script>
+    </head>
+
+    <body>
+        <div class="wrap">
+            <!-- 콜센터 전화번호 : 변경 필요-->
+
+            <script>
+                $(document).ready(function () {
+                    $(".btn_top").click(function () {
+                        window.scrollTo(0, 0);
+                    });
+                });
+
+                // 도난/분실신고 페이지 이동
+                function goRoblosStmtCrtfcForm() {
+                    document.topForm.action = "/mip/hps/roblos/selectRoblosStmtCrtfcForm.do";
+                    document.topForm.submit();
+                }
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-main-content").addEventListener("keydown", function (e) {
+                        if (e.key === "Enter") {
+                            e.preventDefault();
+                            const focusableElements = document.querySelectorAll('a[href],button,input,textarea,select, [tabindex]:not([tabindex="-1"])');
+                            //focusableElements[18].focus();
+                            const content = document.getElementById("content");
+
+                            if (content) {
+                                if (!content.hasAttribute("tabindex")) {
+                                    content.setAttribute("tabindex", "-1");
+                                }
+                            }
+
+                            const index = Array.from(focusableElements).indexOf(content);
+                            if (index !== -1) {
+                                focusableElements[index].focus();
+                            } else {
+                                content.focus();
+                            }
+                        }
+                    });
+                });
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-main-content").addEventListener("click", function (e) {
+                        e.preventDefault();
+                        const focusableElements = document.querySelectorAll('a[href],button,input,textarea,select, [tabindex]:not([tabindex="-1"])');
+                        //focusableElements[18].focus();
+                        const content = document.getElementById("content");
+
+                        if (content) {
+                            if (!content.hasAttribute("tabindex")) {
+                                content.setAttribute("tabindex", "-1");
+                            }
+                        }
+
+                        const index = Array.from(focusableElements).indexOf(content);
+                        if (index !== -1) {
+                            focusableElements[index].focus();
+                        } else {
+                            content.focus();
+                        }
+                    });
+                });
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-top-content").addEventListener("keydown", function (e) {
+                        if (e.key === "Enter") {
+                            document.querySelector(".menu-item-top").focus();
+                        }
+                    });
+                });
+
+                document.addEventListener("DOMContentLoaded", (event) => {
+                    document.getElementById("skip-to-top-content").addEventListener("click", function (e) {
+                        document.querySelector(".menu-item-top").focus();
+                    });
+                });
+            </script>
+
+            <ul class="skip">
+                <li><a href="#content" id="skip-to-main-content">본문 바로가기</a></li>
+                <li><a href="#gnb" id="skip-to-top-content">주메뉴 바로가기</a></li>
+            </ul>
+
+            <header>
+                <div class="navWrap">
+                    <nav>
+                        <div class="logo">
+                            <a href="/"> <img src="resources/images/main/img_logo.svg" alt="모바일 신분증 로고" /></a>
+                        </div>
+
+                        <div id="gnb" class="gnb">
+                            <ul>
+                                <li><a class="menu-item-top" data-menu-id="HPS01" data-first-left-menu-id="HPS01" data-first-left-menu-nm="모바일 신분증이란" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnMobileIdn.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 신분증이란</a></li>
+                                <li class="on">
+                                    <a class="disable menu-item-top" data-menu-id="HPS06" data-first-left-menu-id="HPS0601" data-first-left-menu-nm="사용자" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnUser.do" onclick="cf_topMenuClick(this); return false;" href="javascript:void(0);">이용안내</a>
+                                    <div class="gnb_depthWrap">
+                                        <ul>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0601" data-first-left-menu-id="HPS0601" data-first-left-menu-nm="사용자" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnUser.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">사용자</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0602" data-first-left-menu-id="HPS0602" data-first-left-menu-nm="신원확인자" data-first-left-menu-url="/mip/hps/svcIntrcn/svcIntrcnIdnty.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">신원확인자</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a class="disable menu-item-top" data-menu-id="HPS02" data-first-left-menu-id="HPS0207" data-first-left-menu-nm="모바일 주민등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMrc.do" onclick="cf_topMenuClick(this); return false;" href="javascript:void(0);">발급안내</a>
+                                    <div class="gnb_depthWrap">
+                                        <ul>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0207" data-first-left-menu-id="HPS0207" data-first-left-menu-nm="모바일 주민등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMrc.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 주민등록증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0201" data-first-left-menu-id="HPS0201" data-first-left-menu-nm="모바일 운전면허증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMdl.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 운전면허증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0202" data-first-left-menu-id="HPS0202" data-first-left-menu-nm="모바일 국가보훈등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMnh.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 국가보훈등록증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0205" data-first-left-menu-id="HPS0205" data-first-left-menu-nm="모바일 재외국민 신원확인증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMep.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 재외국민 신원확인증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0208" data-first-left-menu-id="HPS0208" data-first-left-menu-nm="모바일 외국인등록증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMfc.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 외국인등록증</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0206" data-first-left-menu-id="HPS0206" data-first-left-menu-nm="모바일 국가기술자격증" data-first-left-menu-url="/mip/hps/issuReqstGuidance/issuReqstGuidanceMnt.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">모바일 국가기술자격증</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a class="disable menu-item-top" data-menu-id="HPS03" data-first-left-menu-id="HPS0301" data-first-left-menu-nm="공지사항" data-first-left-menu-url="/mip/hps/bbsManage/indexNoticeList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:void(0);">새소식</a>
+                                    <div class="gnb_depthWrap">
+                                        <ul>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0301" data-first-left-menu-id="HPS0301" data-first-left-menu-nm="공지사항" data-first-left-menu-url="/mip/hps/bbsManage/indexNoticeList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">공지사항</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0302" data-first-left-menu-id="HPS0302" data-first-left-menu-nm="소식/홍보" data-first-left-menu-url="/mip/hps/bbsManage/indexBbsList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">소식/홍보</a></li>
+                                            <li><a class="menu-item-top" data-menu-id="HPS0303" data-first-left-menu-id="HPS0303" data-first-left-menu-nm="자료실" data-first-left-menu-url="/mip/hps/bbsManage/indexReferList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">자료실</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li><a class="menu-item-top" data-menu-id="HPS04" data-first-left-menu-id="HPS04" data-first-left-menu-nm="문의하기" data-first-left-menu-url="/mip/hps/svcCnter/indexSvcCnterList.do" onclick="cf_topMenuClick(this); return false;" href="javascript:javascript:void(0);">문의하기</a></li>
+                            </ul>
+                            <a href="https://dev.mobileid.go.kr" target="_blank" class="btn_dev" title="개발지원센터이동(새 창 열림)">개발지원센터</a><a href="javascript:goRoblosStmtCrtfcForm();" class="btn_lost" title="도난/분실신고이동">도난/분실신고</a>
+
+                            <div class="btn_gnb"></div>
+                        </div>
+                    </nav>
+                </div>
+
+                <form id="topForm" name="topForm" method="post" onsubmit="return false;"></form>
+            </header>
+
+            <div class="breadCrumb">
+                <ul>
+                    <li><a href="/">홈</a></li>
+                    <li><a href="javascript:void(0);" style="cursor: default">이용안내</a></li>
+                    <li class="on" title="현재 위치"><a href="javascript:void(0);" style="cursor: default">신원확인자</a></li>
+                </ul>
+            </div>
+
+            <!-- 콜센터 전화번호 : 변경 필요-->
+
+            <!-- 프로젝트 : 모바일 운전면허증 서비스 구축 사업
+소스정보 : svcIntrcn.jsp
+변경일자 : 2021.10.15
+변경자   : chusohee -->
+
+            <script>
+                var nextFocus = "";
+
+                $(document).ready(function () {
+                    $(".idnInfo").on("click", function () {
+                        fnClickIdnInfo($(this).index());
+                    });
+
+                    $(".tab_group .tab_wrap a").on("click", function () {
+                        var csTab = $(this).attr("data-tab");
+                        $(".tab_group .tab_wrap a").removeClass("ov");
+                        $(this).addClass("ov");
+                        $(".tabcon_wrap .tabcon").removeClass("active");
+                        $(".tabcon_wrap #" + csTab).addClass("active");
+                    });
+                });
+
+                function fnClickIdnInfo(idx) {
+                    $(".idnInfo").removeClass("on");
+                    $(".idnInfo:eq(" + idx + ")").addClass("on");
+                }
+
+                //팝업 호출
+                function fnOpenPopup(ord) {
+                    var url = "/mip/hps/svcIntrcn/selectIdnGoodPopup.do";
+                    if (ord == "2") url = "/mip/hps/svcIntrcn/selectIdnUpdateInfoPopup.do";
+
+                    var param = {};
+                    var option = {
+                        width: "700",
+                        height: "500",
+                    };
+
+                    nextFocus = "pop" + ord;
+
+                    cf_popupModal_hps(url, param, option); // 모달팝업을 띄운다
+                }
+
+                //팝업 닫기
+                function fnPopupClose() {
+                    $("#modalPopup").hide();
+                    $("." + nextFocus).focus();
+                    nextFocus = "";
+                }
+
+                //상세조회 화면이동
+                function fnDetail(bbscttSn) {
+                    document.myForm.bbscttSn.value = bbscttSn;
+                    document.myForm.action = "/mip/hps/bbsManage/selectBbs.do";
+                    document.myForm.submit();
+                }
+
+                //토글 스크립트
+                document.addEventListener('DOMContentLoaded', function(){
+                    const toggleBtn = document.getElementById('captionToggle');
+                    const transcript = document.getElementById('videoTranscript');
+
+                    toggleBtn.addEventListener('click', function(){
+                        const isOpen = toggleBtn.getAttribute('aria-expanded') === 'true';
+                        toggleBtn.setAttribute('aria-expanded', !isOpen);
+                        toggleBtn.innerText = isOpen ? '▶ 대본 펼치기' : '▼  대본 닫기';
+                        transcript.style.display = isOpen ? 'none' : 'block';
+                    });	
+                });
+            </script>
+            <form id="myForm" name="myForm" method="post" onsubmit="return false;">
+                <input type="hidden" name="bbscttSn" />
+                <input type="hidden" name="bbsTypecd" id="bbsTypecd" value="" />
+
+                <div id="content" tabindex="-1" class="subVisual se_a a02">
+                    <div class="subInner">
+                        <div class="subVisual_tit">
+                            <span>모바일 신분증 신원확인자</span>
+                            <h2>
+                                모바일 신분증은 <br /><b><em>쉽고, 안전한</em></b
+                                ><br />신원증명 환경을 제공합니다.
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contWrap se_a">
+                    <section class="subCont b_01">
+                        <div class="service_tit column">
+                            <h3>모바일 신분증 <br /><b>신원확인 이용방법</b>을 알려드립니다.</h3>
+                            <p>모바일 신분증 신원 확인 서비스를 사용하기 위해서는 <br />연계서비스를 신청하거나 검증용 앱을 설치하여 사용할 수 있습니다.</p>
+                        </div>
+
+                        <div class="space-50"></div>
+
+                        <ul>
+                            <li>
+                                <span>정부기관/기업</span>
+                                <p>연계 서비스 신청</p>
+                                <div>운영중인 시스템에 모바일 신분증 확인 기능을 적용해보세요. 정부기관이나 기업의 창구 및 모바일 앱 등에서 차별화된 서비스를 제공할 수 있습니다.</div>
+                                <div class="btnArea row center">
+                                    <a href="http://dev.mobileid.go.kr" class="btn_forum" target="_blank" title="새창열림">개발지원센터 바로가기</a>
+                                </div>
+                            </li>
+                            <li>
+                                <span>개인/소상공인</span>
+                                <p>검증앱 설치</p>
+                                <div>검증앱을 설치하여 누구나 간편하게 이용 가능합니다.</div>
+                                <!-- [D] 250811 APP => 앱 으로 텍스트 일괄 변경 -->
+                                <!-- [D] 250818 수정 (검증 앱 => 검증앱 / IOS => ios) -->
+                                <em>검증앱 설치 시 서비스 앱 기준으로 <br />iOS 14이상(iPhone 7이상), Android 7.0이상을 권고합니다.</em>
+                                <!-- // [D] 250818 수정 -->
+                                <div class="btnArea row center">
+                                    <button class="btn icon btn_app onestore mr-10 goDownloadStore chkidn" title="새창"><b></b><span>One Store</span></button>
+                                    <button class="btn icon btn_app google mr-10 goDownloadStore chkidn" title="새창"><b></b><span>Google Play</span></button>
+                                    <button class="btn icon btn_app apple mr-10 goDownloadStore chkidn" title="새창"><b></b><span>App Store</span></button>
+                                </div>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="subCont b_02">
+                        <div class="service_tit">
+                            <h3>모바일 신분증으로 <br />신원확인 시 얻을 수 있는 정보</h3>
+                        </div>
+                        <div class="tab_group">
+                            <div class="tab_wrap">
+                                <!-- 주민등록증 오픈시 주석 해제 12/27  운전면허증 ov 삭제-->
+                                <h4>
+                                    <a href="javascript:void(0);" class="ov" data-tab="cs01" title="모바일 주민등록증"><span>모바일 주민등록증</span></a>
+                                </h4>
+                                <!-- 주민등록증 오픈시 주석 해제 12/27  운전면허증 ov 삭제-->
+                                <h4>
+                                    <a href="javascript:void(0);" data-tab="cs02" title="모바일 운전면허증"><span>모바일 운전면허증</span></a>
+                                </h4>
+                                <h4>
+                                    <a href="javascript:void(0);" data-tab="cs03" title="모바일 국가보훈등록증"><span>모바일 국가보훈등록증</span></a>
+                                </h4>
+                                <!-- 외국인등록증 오픈시 주석 해제 1/10-->
+                                <h4>
+                                    <a href="javascript:void(0);" data-tab="cs04" title="모바일 외국인등록증"><span>모바일 외국인등록증</span></a>
+                                </h4>
+                                <!-- [S]  250806 추가 -->
+                                <h4>
+                                    <a href="javascript:void(0);" data-tab="cs05" title="모바일 장애인등록증"><span>모바일 장애인등록증</span></a>
+                                </h4>
+                                <!-- // [E]  250806 추가 -->
+                            </div>
+
+                            <div class="tabcon_wrap">
+                                <div class="tabcon" id="cs02">
+                                    <ul class="">
+                                        <li>적성검사<br />시작･종료기간</li>
+                                        <li>발급일자</li>
+                                        <!-- [D] 250811 상세주소 => 주소 로 텍스트 일괄 변경 -->
+                                        <li>주소</li>
+                                        <li>생년월일</li>
+                                        <li>이름</li>
+                                        <li>주민등록번호</li>
+                                        <li>운전면허증번호</li>
+                                        <li>면허 조건명</li>
+                                        <li>신분증사진</li>
+                                        <li>면허 종별</li>
+                                        <li>장기기증여부</li>
+                                        <li>암호일련번호</li>
+                                        <li>지방경찰청명의</li>
+                                    </ul>
+                                </div>
+                                <div class="tabcon" id="cs03">
+                                    <ul class="">
+                                        <li>발급일자</li>
+                                        <!-- [D] 250811 상세주소 => 주소 로 텍스트 일괄 변경 -->
+                                        <li>주소</li>
+                                        <li>생년월일</li>
+                                        <li>이름</li>
+                                        <li>주민등록번호</li>
+                                        <li>보훈대상명</li>
+                                        <li>국가보훈등록증사진</li>
+                                        <li>유공자 종별</li>
+                                        <li>보훈번호</li>
+                                    </ul>
+                                </div>
+
+                                <!-- 주민등록증 오픈시 주석 해제 12/27 cs02 active 삭제-->
+                                <div class="tabcon active" id="cs01">
+                                    <ul class="">
+                                        <li>발급일자</li>
+                                        <!-- [D] 250811 상세주소 => 주소 로 텍스트 일괄 변경 -->
+                                        <li>주소</li>
+                                        <li>생년월일</li>
+                                        <li>이름</li>
+                                        <li>주민등록번호</li>
+                                        <li>주민등록기관</li>
+                                        <li>재외국민여부</li>
+                                        <li>성별</li>
+                                    </ul>
+                                </div>
+
+                                <!-- 외국인등록증 오픈시 주석 해제 1/10 -->
+                                <div class="tabcon" id="cs04">
+                                    <ul class="">
+                                        <li>신분증명</li>
+                                        <!-- [D]250818 수정 (외국인등록증 일련번호 삭제) -->
+                                        <!-- <li>외국인등록증<br />일련번호</li> -->
+                                        <!-- // [D] 250818 수정 -->
+                                        <li>체류자격코드</li>
+                                        <li>체류자격명</li>
+                                        <li>국적</li>
+                                        <li>발급일자</li>
+                                        <li>발행관서</li>
+                                        <li>발행관서(영문)</li>
+                                        <li>체류허가일자</li>
+                                        <li>체류만료일자</li>
+                                        <li>체류확인기관</li>
+                                        <li>주소지 신고일</li>
+                                        <li>주소</li>
+                                    </ul>
+                                </div>
+                                
+                                <!-- [D] 250811 내용 수정 -->
+                                <div class="tabcon" id="cs05">
+                                    <ul class="">
+                                        <li>이름</li>
+                                        <li>주민등록번호</li>
+                                        <li>생년월일</li>
+                                        <li>주소</li>
+                                        <li>발급일자</li>
+                                        <li>종합장애정도</li>
+                                        <!-- [D] 250818 수정 (장애유형/보행상장애정보 삭제 후 주장애정보, 부장애정보 추가) -->
+                                        <!-- <li>장애유형</li> -->
+                                        <li>주장애정보</li>
+                                        <li>부장애정보</li>
+                                        <li>유효기한</li>
+                                        <li>발급기관</li>
+                                        <li>장애인등록일자</li>
+                                        <!-- <li>보행상장애정보</li> -->
+                                        <!-- // [D] 250818 수정 -->
+                                        <li>성별</li>
+                                    </ul>
+                                </div>
+                                <!-- // [D] 250811 내용 수정 -->
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 20220113 추후오픈예정
+           <section class="subCont b_04">
+                <div class="subTxt">
+                    <h3> 운영중인 시스템과 연계하여 <br>보다 편리한 <b>신원확인 서비스</b>를 제공해보세요.</h3>
+                    <p>연계서비스 도입 문의 : mobileid@komsco.com</p>
+                    <div class="btnArea">
+                        <a class="btn_forum" href="tel:042-123-1234">042-123-1234</a>
+                        <a href="http://dfg.mobileid.go.kr" class="btn_forum" target="_blank">개발자 포럼 바로가기</a>
+                    </div>
+                </div>
+                <div class="subImg">
+                    <ul>
+                        <li>신청서 제출</li>
+                        <li>담당자 검토</li>
+                        <li>결과 통보</li>
+                        <li>이용약관 동의</li>
+                    </ul>
+                </div>
+            </section>
+ -->
+
+                    <section class="subCont b_07">
+                        <h3>모바일 신분증<br />신원확인 방법을 알려드립니다.</h3>
+
+                        <div class="b07a">
+                            <!-- [D] 250811 텍스트 주석처리 -->
+                            <!-- <div class="txt-bx">
+                                <strong>고객이 <br />모바일 신분증을 제시할때 <br /><b>육안</b>으로 확인이 가능해요.</strong>
+                                <p>모바일 신분증은 현행 신분증과 동일한 효력을 가집니다. <br />동적이미지를 확인하여 위변조된 이미지와 구분하세요.<br /><span></span></p>
+                            </div> -->
+                            <!-- // [D] 250811 텍스트 주석처리 -->
+                            <div class="img-bx">
+                                <img src="resources/images/sub/imgSubB07A_new.png" alt="고객이 모바일 신분증을 제시할 때" />
+                            </div>
+                        </div>
+
+                        <div class="b07b">
+                            <strong><b>검증앱</b>으로 확인이 가능해요.</strong>
+                            <p>모바일 신분증의 진위확인이 필요한 경우 ‘모바일 신분증 검증앱’을 사용하세요.<br />기존 실물 신분증은 모든 정보를 보여준 것과 달리, 모바일 신분증은 필요한 정보만 요청하고 제공받는 구조입니다.</p>
+                            <ol class="list01">
+                                <li><span>1</span>검증앱 실행</li>
+                                <li><span>2</span>요청정보 선택</li>
+                                <li><span>3</span>모바일 신분증의 QR촬영</li>
+                                <li><span>4</span>신원정보 확인</li>
+                            </ol>
+
+                            <strong>검증앱으로 어떻게 <b>확인</b>하나요?</strong>
+                            <p>신원확인자가 모바일 신분증 소지자에게 신분증을 요청하고 <br />검증앱으로 모바일 신분증 앱의 QR을 촬영하여 진위확인된 신원정보를 확인 할 수 있어요.</p>
+
+                            <div>
+                                <strong>신원확인자</strong>
+                                <strong>모바일 신분증 소지자</strong>
+                                <ol class="list02">
+                                    <li><span>1</span>신분증 요청</li>
+                                    <li><span>2</span>모바일 신분증 QR 보여주기</li>
+                                    <li><span>3</span>검증앱으로 QR 촬영<em>(설정한 정보가 소지자에게 요청됨)</em></li>
+                                    <li><span>4</span>요청받은 정보 확인 및 제공 승인</li>
+                                    <li><span>5</span>진위확인된 신원정보 확인</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="subCont b_03">
+                        <div class="service_tit">
+                            <h3>검증앱으로 모바일 신분증의 진위를 확인해 보세요.</h3>
+                        </div>
+
+                        <!--
+                <div class="se_tab_hps">
+                    <a href="javascript:void(0);" onclick="fnDetail('315');" class="btn_more">모바일 신분증 신원확인 방법 알아보기</a>
+                </div>
+
+                <div class="space-50"></div>
+                -->
+
+                        <!-- 검증앱 사용영상 추가 - 유튜브 개시 후 링크 연결  -->
+                        <div class="se_tab_hps">
+                            <iframe width="640" height="360" src="https://www.youtube.com/embed/7jN0e51RTOY?autoplay=1&mute=1&loop=1&playlist=7jN0e51RTOY" title="YouTube video player"></iframe>
+                        </div>
+
+                        <!--
+                이전, 다음버튼을 누르면 탭 변경 및 슬라이드가 같이 이동합니다.
+                동영상 2개가 나란히 이어져있는 상태
+                <div class="se_slider">
+                    <button class="btn_prev_black disable"><span class="blind">이전</span></button>
+
+                    <div class="slideInner" style="background-color: #dedede;">
+                        <ul>
+                         <img alt="동영상 영역">
+                            <li>
+                                <video autoplay loop muted controls src="resources/images/mp4/se_1_2_02.mp4" type="video/mp4"></video>
+                            </li>
+                            <li>
+                                <span class="blind">동영상 설명</span>
+                                <video autoplay loop muted controls src="resources/images/mp4/se_1_2_02.mp4" type="video/mp4">
+                                </video>
+                            </li
+                        </ul>
+                    </div>
+
+                     <button class="btn_next_black"><span class="blind">다음</span></button>
+                </div>
+                -->
+                <div style="max-width:640px; margin:20px auto; text-align:left; line-height: 1.6;">
+		          	<button type="button" id="captionToggle" aria-expanded="false" aria-controls="videoTranscript" style="margin-top: 10px; padding: 5px 10px; font-size: 1rem;">
+		          		▶ 대본 펼치기
+		          	</button>
+		        </div>
+                <div id="videoTranscript" class="video-transcript" style="display: none; max-width:640px; margin:20px auto; text-align:left; line-height: 1.6;">
+		          	<h3 class="sr-only">영상 대본</h3>
+		          	<ul style="padding-left: 20px; line-height: 1.6;">
+			          	<li>안전하고 간편한 신원확인 <span style="font-weight:bold;">모바일 신분증 검증앱</span></li>
+	                    <li>렌트카 대여부터 편의점, 공공기관, 웹 사이트까지 모바일 신분증의 진위 확인이 필요할 땐 모바일 신분증 검증앱을 사용하세요!</li>
+	                    <li><span style="font-weight:bold;">[다양한 곳에서 활용 가능]</span></li>
+	                    <li>언제 어디서나 스마트폰만 있으면 신원확인이 가능해 편리하고 신원정보를 요청 받는 사용자는 필요한 정보만을 전달할 수 있어 과도한 개인정보 노출로 인한 피해를 막을 수 있습니다.</li>
+	                    <li>모바일 신분증 검증앱 사용방법을 알려 드립니다.</li>
+						<li><span style="font-weight:bold;">[Step1 요청정보 유형 선택]</span></li>
+						<li>사용자에게 요청할 신원정보의 유형을 선택하세요.</li>
+						<li><span style="font-weight:bold;">[Step 2 필요한 신원정보 선택]</span></li>
+						<li>필요한 신원정보만을 선택해서 사용자에게 요청할 수 있습니다.</li>
+						<li>불필요한 신원정보를 요청하지 않도록 주의해주세요.</li>
+						<li><span style="font-weight:bold;">[Step 3 사용자 QR 스캔]</span></li>
+						<li>사용자가 QR코드를 생성하면</li>
+						<li>신원확인자는 사용자 스마트폰의 QR코드를 스캔하세요.</li>
+						<li><span style="font-weight:bold;">[Step 4 신원정보 확인]</span></li>
+						<li>사용자가 모바일 신분증 앱에서 정보 제공에 동의하면, 요청한 신원정보를 제공받아 확인할 수 있습니다.</li>
+						<li>모바일 신분증으로 여는	새로운 디지털 세상 안전하고 간편한 모바일 신분증을 이용해보세요!</li>
+		          	</ul>
+		          </div>
+
+
+                        <div class="btnArea row center">
+                            <button class="btn icon btn_app onestore mr-10 goDownloadStore chkidn" title="새창"><b></b><span>One Store</span></button>
+                            <button class="btn icon btn_app google mr-10 goDownloadStore chkidn" title="새창"><b></b><span>Google Play</span></button>
+                            <button class="btn icon btn_app apple goDownloadStore chkidn" title="새창"><b></b><span>App Store</span></button>
+                        </div>
+
+                        <div class="space-50"></div>
+                    </section>
+                </div>
+
+                <!-- 여기서 contWrap 한번 끊음  -->
+
+                <!--
+        동영상 구간
+        <div class="visual-large">
+            <video autoplay loop muted src="resources/images/mp4/se_1_2_01.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        contWrap 다시시작
+        <div class="contWrap se_a pt-0">
+
+            <section class="subCont b_05">
+
+                <div class="service_tit">
+                    <h3>모바일 신분증 검증앱, 연계서비스를 도입하여 <br>신원확인 할 경우 이런 점이 좋아요!</h3>
+                </div>
+                <a href="javascript:fnOpenPopup('1');" class="btn_more white pop1">자세히 보기</a>
+
+
+                li에 on 클래스 붙은 것만 우측 이미지가 나타납니다.
+                <ul>
+                    <li class="idnInfo on" title="현재 선택 됨">
+                        <div class="se_txt">
+                            <a href="javascript:void(0);">비용 절감 효과</a>
+                        </div>
+                        <div class="se_img">
+                            <img src="resources/images/sub/img_id_banner_01.png" alt="">
+                            <p>무인 시스템에 신원확인 도입으로 비용 절감 효과</p>
+                            <span>거주지역, 경로우대 등 신원정보에 따른 할인적용 가능합니다.</span>
+                        </div>
+                    </li>
+                    <li class="idnInfo">
+                        <div class="se_txt">
+                            <a href="javascript:void(0);">이용 확대</a>
+                        </div>
+                        <div class="se_img">
+                            <img src="resources/images/sub/img_id_banner_02.png" alt="">
+                            <p>인식률이 우수하여 이용확대</p>
+                            <span>이미지 형태가 아닌 디지털 정보 형태로 인식률이 높아 서비스 만족도가 상승합니다.</span>
+                        </div>
+                    </li>
+                    <li class="idnInfo">
+                        <div class="se_txt">
+                            <a href="javascript:void(0);">경제적 손실 예방</a>
+                        </div>
+                        <div class="se_img">
+                            <img src="resources/images/sub/img_id_banner_03.png" alt="">
+                            <p>신뢰할 수 있는 정보로 경제적 손실 예방</p>
+                            <span>여러 단계의 인증 장치로 도용이 어렵고 운전면허증 정지,취소,개인정보 변경과 같은 상태 정보가 반영되어 신뢰할 수 있습니다.</span>
+                        </div>
+                    </li>
+                    <li class="idnInfo">
+                        <div class="se_txt">
+                            <a href="javascript:void(0);">진위확인 서비스와 차별화</a>
+                        </div>
+                        <div class="se_img">
+                            <img src="resources/images/sub/img_id_banner_04.png" alt="">
+                             <p>진위확인 서비스와 차별화된 법적지위</p>
+                            <span>실물운전면허증과 동일한 법적 효력을 가지고 있어 신원증명에 제한이 없습니다.</span>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="subCont a_02 b_06">
+                <div class="service_tit">
+                    <h3>변경된 개인정보 상태를 <br>정확하게 검증할 수 있습니다.</h3>
+                    <p>면허취소, 주소변경 등 개인정보가 변경되었을 때 <br>실물 운전면허증으로는 분별이 어려워 입게 되었던 피해를 예방할 수 있습니다.</p>
+                </div>
+                <ul>
+                    <li>
+                        <p>현재</p>
+                        <span>면허정지 등 정보변경 식별의 어려움</span>
+                    </li>
+                    <li>
+                        <p>개선</p>
+                        <span>바로 식별 가능하여 도용 피해를 예방</span>
+                    </li>
+                </ul>
+
+                <div class="space-50"></div>
+                <div class="space-50"></div>
+
+                <div class="in_title">
+                    <h4>데이터 현황화에 따른 시스템 업데이트 기준을 알려드립니다.</h4>
+                    <div><a href="javascript:fnOpenPopup('2');" class="btn_more pop2">자세히 보기</a></div>
+                </div>
+
+                <div class="b_item">
+                    <div>
+                        <span>도난 분실 신고 접수</span>
+                        <p>신고 접수 시 즉시 적용</p>
+                    </div>
+                    <div>
+                        <span>면허 취소･정지</span>
+                        <p>효력 발생일 새벽 00시 05분에 시작 <b>(경찰 데이터 수신시 즉시 적용)</b></p>
+                    </div>
+                    <div>
+                        <span>면허 정보 변경</span>
+                        <p>효력 발생일 새벽 01시 00분 시작</p>
+                    </div>
+                    <div>
+                        <span>교체 발급･재발급</span>
+                        <p>카드 교부 버튼 클릭 시 즉시 적용</p>
+                    </div>
+                </div>
+            </section>
+        </div> -->
+            </form>
+
+            <!-- 콜센터 전화번호 : 변경 필요-->
+
+            <!-- 푸터 -->
+            <footer>
+                <div class="footArea">
+                    <div class="footLayout">
+                        <div class="footLeft">
+                            <ul class="link">
+                                <li>
+                                    <a href="/mip/hps/accter/selectAccterDetail.do">이용약관</a>
+                                </li>
+                                <li>
+                                    <a href="/mip/hps/indvdlinfo/selectAccterDetail.do" class="bold" style="color: #4b95e0">개인정보처리방침</a>
+                                </li>
+                                <li>
+                                    <a href="/mip/hps/svcCnter/indexSvcCnterList.do">고객센터</a>
+                                </li>
+                            </ul>
+                            <!-- <ul class="sns">
+                    <li>
+                        <a href="#" class="instagram">인스타그램</a>
+                    </li>
+                    <li>
+                        <a href="#" class="facebook">페이스북</a>
+                    </li>
+                    <li>
+                        <a href="#" class="blog">블로그</a>
+                    </li>
+                    <li>
+                        <a href="#" class="youtube">유투브</a>
+                    </li>
+                </ul> -->
+                        </div>
+                        <div class="footRight">
+                            <div>
+                                <div class="footCi">
+                                    <img src="resources/images/main/img_footer_logo.png" alt="행정안전부 로고" />
+                                </div>
+                                <address>
+                                    <span>(30112) 세종특별자치시 도움6로 42(어진동)<br /></span>
+                                    <span>ⓒ Ministry of the Interior and Safety. All Rights Reserved.</span>
+                                </address>
+
+                                <!-- 셀렉트 옵션창 열기 : familyLinks에 on 클래스 추가 -->
+                            </div>
+                        </div>
+                        <div class="footEnd">
+                            <a href="resources/images/main/wa_certification_2024.pdf" target="_blank" title="새창열림">
+                                <img src="resources/images/main/wa_mark_2024.png" alt="과학기술정보통신부 WA(WEB접근성) 품질인증 마크,웹와치(WebWatch) 2023.5.20 ~ 2024.5.19" title="WA 품질인증 마크, 웹와치(WebWatch) 2023.5.20 ~ 2024.5.19" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+            <button class="btn_top" aria-label="위 버튼" title="위"></button>
+        </div>
+
+        <!-- 파일,다이얼로그등 임시 처리용 Form -->
+        <form id="tempForm" name="tempForm" method="post" onsubmit="return false;"></form>
+        <!-- 모달 dialog용 -->
+        <div id="modalPopup" class="modalPopup" style="display: none"></div>
+        <!-- RSA 암호화용 -->
+        <input type="hidden" id="RSA_MODULUS" value="" />
+        <input type="hidden" id="RSA_EXPONENT" value="" />
+    </body>
+</html>

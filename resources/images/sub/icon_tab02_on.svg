@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="51" height="51" viewBox="0 0 51 51">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="사각형_285888" data-name="사각형 285888" width="51" height="51" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="0.5" y1="-0.501" x2="0.5" y2="1.125" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#5cebfa"/>
+      <stop offset="1" stop-color="#3e3bf7"/>
+    </linearGradient>
+  </defs>
+  <g id="그룹_245415" data-name="그룹 245415" transform="translate(-1136 -688)">
+    <g id="그룹_245154" data-name="그룹 245154" transform="translate(1136 688)">
+      <g id="그룹_245153" data-name="그룹 245153" transform="translate(0 0)" clip-path="url(#clip-path)">
+        <rect id="사각형_285887" data-name="사각형 285887" width="51" height="51" rx="14.901" transform="translate(0 0)" fill="#b9efff"/>
+      </g>
+    </g>
+    <rect id="사각형_285889" data-name="사각형 285889" width="20" height="20" rx="1" transform="translate(1152 704)" fill="#fff"/>
+    <g id="그룹_245179" data-name="그룹 245179" transform="translate(1154 706)">
+      <path id="패스_268438" data-name="패스 268438" d="M13.536,13.687h2.994v2.994H13.536Zm-.971-1.943a.972.972,0,0,0-.971.971v4.937a.971.971,0,0,0,.971.971H17.5a.972.972,0,0,0,.971-.971V12.715a.972.972,0,0,0-.971-.971Z" transform="translate(-11.594 -11.744)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1" fill="url(#linear-gradient)"/>
+      <path id="패스_268439" data-name="패스 268439" d="M13.536,27.245h2.994v2.994H13.536ZM12.565,25.3a.971.971,0,0,0-.971.971v4.937a.972.972,0,0,0,.971.971H17.5a.972.972,0,0,0,.971-.971V26.274A.971.971,0,0,0,17.5,25.3Z" transform="translate(-11.594 -16.182)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1" fill="url(#linear-gradient)"/>
+      <path id="패스_268440" data-name="패스 268440" d="M27.095,13.687h2.994v2.994H27.095Zm-.971-1.943a.972.972,0,0,0-.971.971v4.937a.971.971,0,0,0,.971.971h4.937a.972.972,0,0,0,.971-.971V12.715a.972.972,0,0,0-.971-.971Z" transform="translate(-16.032 -11.744)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1" fill="url(#linear-gradient)"/>
+      <path id="패스_268441" data-name="패스 268441" d="M26.123,25.3a.971.971,0,1,0,0,1.942h.083a.971.971,0,0,0,0-1.942Z" transform="translate(-15.808 -15.954)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1" fill="url(#linear-gradient)"/>
+      <path id="패스_268442" data-name="패스 268442" d="M26.123,32.082a.971.971,0,1,0,0,1.943h.083a.971.971,0,0,0,0-1.943Z" transform="translate(-15.808 -18.096)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1" fill="url(#linear-gradient)"/>
+      <path id="패스_268443" data-name="패스 268443" d="M29.457,28.693a.971.971,0,1,0,0,1.943H31v1.5a.971.971,0,0,0,1.943,0V29.664a.972.972,0,0,0-.971-.971Z" transform="translate(-16.977 -17.142)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1" fill="url(#linear-gradient)"/>
+    </g>
+    <g id="그룹_245181" data-name="그룹 245181" transform="translate(460 83)">
+      <path id="패스_268444" data-name="패스 268444" d="M1.271,0A1.271,1.271,0,0,0,0,1.271V9.092a1.271,1.271,0,0,0,2.542,0V2.542h6.55A1.271,1.271,0,0,0,9.092,0Z" transform="translate(686 615)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1" fill="url(#linear-gradient)"/>
+      <path id="패스_268445" data-name="패스 268445" d="M33.148,0a1.271,1.271,0,1,0,0,2.542H39.7v6.55a1.271,1.271,0,1,0,2.542,0V1.271A1.271,1.271,0,0,0,40.97,0Z" transform="translate(675.76 615)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1" fill="url(#linear-gradient)"/>
+      <path id="패스_268446" data-name="패스 268446" d="M0,33.449V41.27a1.271,1.271,0,0,0,1.271,1.271H9.092a1.271,1.271,0,1,0,0-2.542H2.542v-6.55a1.271,1.271,0,0,0-2.542,0" transform="translate(686 604.667)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1" fill="url(#linear-gradient)"/>
+      <path id="패스_268447" data-name="패스 268447" d="M39.7,33.449V40H33.148a1.271,1.271,0,1,0,0,2.542H40.97a1.271,1.271,0,0,0,1.27-1.271V33.449a1.271,1.271,0,1,0-2.542,0" transform="translate(675.76 604.667)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+</svg>

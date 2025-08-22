@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="81" height="81">
+    <defs>
+        <style>
+            .cls-5{stroke-width:2px;fill:none;stroke:#ff5952}
+        </style>
+    </defs>
+    <g id="그룹_204312" data-name="그룹 204312" transform="translate(-140 -74)">
+        <circle id="타원_764" data-name="타원 764" cx="40.5" cy="40.5" r="40.5" transform="translate(140 74)" style="fill:#ffeded"/>
+        <g id="사각형_280560" data-name="사각형 280560" transform="translate(166 91.943)" style="stroke-width:2px;fill:#fff;stroke:#aaa;stroke-miterlimit:10">
+            <rect width="27" height="43" rx="3" style="stroke:none"/>
+            <rect x="1" y="1" width="25" height="41" rx="2" style="fill:none"/>
+        </g>
+        <rect id="사각형_280558" data-name="사각형 280558" width="20.6" height="5.684" rx="1.079" transform="translate(179.657 131.372)" style="fill:#707070"/>
+        <path id="사각형_280559" data-name="사각형 280559" d="M5 0h4.008a5 5 0 0 1 5 5v7.542H0V5a5 5 0 0 1 5-5z" transform="translate(182.954 118.832)" style="fill:#ff5952"/>
+        <g id="그룹_204311" data-name="그룹 204311">
+            <path id="패스_228490" data-name="패스 228490" class="cls-5" d="M5242.5-9458.653v8.8" transform="translate(-5063 9565)"/>
+            <path id="패스_228491" data-name="패스 228491" class="cls-5" d="M5242.5-9458.653v1.935" transform="translate(-5063 9575.551)"/>
+        </g>
+    </g>
+</svg>

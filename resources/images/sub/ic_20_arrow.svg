@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+    <g data-name="그룹 5">
+        <g data-name="합치기 1" style="fill:#fff">
+            <path d="M7.563 8.4V.841H0V0h8.4v8.4z" style="stroke:none" transform="rotate(45 -.406 14.31)"/>
+            <path d="M8.403 8.403h-.84V.841H0V0h8.403v8.403z" style="fill:#707070;stroke:none" transform="rotate(45 -.406 14.31)"/>
+        </g>
+    </g>
+    <path data-name="사각형 36" style="fill:none" d="M0 0h20v20H0z"/>
+</svg>

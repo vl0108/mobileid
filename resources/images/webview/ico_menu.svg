@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+    <defs>
+        <style>
+            .cls-2{fill:none;stroke:#3a3a3a;stroke-width:1.5px}
+        </style>
+    </defs>
+    <g id="그룹_228280" data-name="그룹 228280" transform="translate(-836.394 -1119.556)">
+        <path id="사각형_280646" data-name="사각형 280646" transform="translate(836.394 1119.556)" style="fill:none" d="M0 0h28v28H0z"/>
+        <path id="선_2720" data-name="선 2720" class="cls-2" transform="translate(839.894 1126.055)" d="M0 0h21.146"/>
+        <path id="선_2721" data-name="선 2721" class="cls-2" transform="translate(839.894 1134.055)" d="M0 0h21.146"/>
+        <path id="선_2722" data-name="선 2722" class="cls-2" transform="translate(839.894 1142.055)" d="M0 0h21.146"/>
+    </g>
+</svg>

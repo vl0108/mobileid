@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="33" height="33" viewBox="0 0 33 33">
+  <g id="그룹_245422" data-name="그룹 245422" transform="translate(-697.5 -580.5)">
+    <rect id="사각형_287378" data-name="사각형 287378" width="20" height="20" rx="1" transform="translate(704 587)" fill="#fff"/>
+    <g id="그룹_245419" data-name="그룹 245419" transform="translate(10.742 -32.645)">
+      <path id="합치기_93" data-name="합치기 93" d="M22.908,32a1.263,1.263,0,1,1,0-2.525h6.55V22.966a1.271,1.271,0,0,1,2.542,0v7.771A1.266,1.266,0,0,1,30.73,32ZM1.271,32A1.267,1.267,0,0,1,0,30.737V22.966a1.271,1.271,0,0,1,2.543,0v6.508h6.55a1.263,1.263,0,1,1,0,2.525ZM29.458,9.033V2.526h-6.55a1.263,1.263,0,1,1,0-2.526H30.73A1.266,1.266,0,0,1,32,1.263V9.033a1.271,1.271,0,0,1-2.542,0ZM0,9.033V1.263A1.267,1.267,0,0,1,1.271,0H9.093a1.263,1.263,0,1,1,0,2.526H2.543V9.033A1.271,1.271,0,0,1,0,9.033Z" transform="translate(687.258 613.645)" fill="#a9b8d2" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1"/>
+    </g>
+    <g id="그룹_245420" data-name="그룹 245420" transform="translate(706 589)">
+      <path id="패스_268438" data-name="패스 268438" d="M13.513,13.664h2.959v2.959H13.513Zm-.959-1.92a.96.96,0,0,0-.96.96v4.88a.96.96,0,0,0,.96.959h4.879a.96.96,0,0,0,.96-.959V12.7a.961.961,0,0,0-.96-.96Z" transform="translate(-11.594 -11.744)" fill="#a9b8d2" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1"/>
+      <path id="패스_268439" data-name="패스 268439" d="M13.513,27.222h2.959v2.959H13.513ZM12.554,25.3a.96.96,0,0,0-.96.959v4.88a.96.96,0,0,0,.96.96h4.879a.961.961,0,0,0,.96-.96v-4.88a.96.96,0,0,0-.96-.959Z" transform="translate(-11.594 -16.102)" fill="#a9b8d2" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1"/>
+      <path id="패스_268440" data-name="패스 268440" d="M27.072,13.664h2.959v2.959H27.072Zm-.96-1.92a.96.96,0,0,0-.96.96v4.88a.96.96,0,0,0,.96.959h4.88a.96.96,0,0,0,.96-.959V12.7a.961.961,0,0,0-.96-.96Z" transform="translate(-15.952 -11.744)" fill="#a9b8d2" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1"/>
+      <path id="패스_268441" data-name="패스 268441" d="M26.112,25.3a.96.96,0,1,0,0,1.919h.082a.96.96,0,0,0,0-1.919Z" transform="translate(-15.792 -15.939)" fill="#a9b8d2" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1"/>
+      <path id="패스_268442" data-name="패스 268442" d="M26.112,32.082a.96.96,0,1,0,0,1.92h.082a.96.96,0,0,0,0-1.92Z" transform="translate(-15.792 -18.072)" fill="#a9b8d2" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1"/>
+      <path id="패스_268443" data-name="패스 268443" d="M29.446,28.693a.96.96,0,1,0,0,1.92h1.52v1.479a.96.96,0,0,0,1.92,0V29.653a.96.96,0,0,0-.96-.96Z" transform="translate(-16.924 -17.09)" fill="#a9b8d2" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

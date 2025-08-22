@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="25.343" height="28.865" viewBox="0 0 25.343 28.865">
+    <defs>
+        <style>
+            .cls-1{fill:#abb1b7}
+        </style>
+    </defs>
+    <g id="그룹_203711" data-name="그룹 203711" transform="translate(-56.181 -85.067)">
+        <g id="그룹_203706" data-name="그룹 203706" transform="translate(-111.965 77.067)">
+            <path id="패스_224379" data-name="패스 224379" class="cls-1" d="M183.439 769.894v-6.25a10.446 10.446 0 0 0-10.445-10.444 10.446 10.446 0 0 0-10.445 10.446v6.3l-2.216 5.22h25.343z" transform="translate(7.813 -743.396)"/>
+            <circle id="타원_727" data-name="타원 727" class="cls-1" cx="2.138" cy="2.138" r="2.138" transform="translate(178.681 8)"/>
+            <path id="빼기_15" data-name="빼기 15" d="M4.276 4.276A4.281 4.281 0 0 1 0 0h8.553a4.281 4.281 0 0 1-4.277 4.276z" transform="translate(176.542 32.589)" style="fill:#cfd5e2"/>
+        </g>
+    </g>
+</svg>

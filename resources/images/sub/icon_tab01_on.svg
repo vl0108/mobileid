@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 27.3.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="레이어_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
+	 y="0px" viewBox="0 0 50 42" style="enable-background:new 0 0 50 42;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#B5EAF7;}
+	.st1{fill:#FFFFFF;}
+	.st2{fill:url(#SVGID_1_);}
+	.st3{fill:url(#SVGID_00000078728264958695144640000005209612244463297950_);}
+</style>
+<path id="사각형_285867_00000168116159882049594610000018258267028428340669_" class="st0" d="M5,6.7h40c2.8,0,5,2.2,5,5V37
+	c0,2.8-2.2,5-5,5H5c-2.8,0-5-2.2-5-5V11.7C0,8.9,2.2,6.7,5,6.7z"/>
+<path id="패스_268414_00000130640939110202445080000006657027850820794525_" class="st1" d="M41.4,20.8c0,0.7-0.5,1.2-1.2,1.2l0,0
+	H28.9c-0.7,0-1.2-0.5-1.2-1.2s0.5-1.2,1.2-1.2h11.4C40.9,19.6,41.4,20.1,41.4,20.8"/>
+<path id="패스_268415_00000089538176471602690660000008927432192976327302_" class="st1" d="M41.4,29c0,0.7-0.5,1.2-1.2,1.2l0,0
+	H28.9c-0.7,0-1.2-0.5-1.2-1.2s0.5-1.2,1.2-1.2h11.4C40.9,27.8,41.4,28.4,41.4,29"/>
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="21.651" y1="6.7005" x2="29.7501" y2="6.7005">
+	<stop  offset="0" style="stop-color:#3E3BF7"/>
+	<stop  offset="1" style="stop-color:#5CF8FA"/>
+</linearGradient>
+<path class="st2" d="M25,13.4c1.8,0,3.3-1.5,3.3-3.3V3.3C28.3,1.5,26.9,0,25,0h0c-1.8,0-3.3,1.5-3.3,3.3V10
+	C21.7,11.9,23.2,13.4,25,13.4z"/>
+<linearGradient id="SVGID_00000112598609894441178460000011699286022163073181_" gradientUnits="userSpaceOnUse" x1="13.4985" y1="9.7967" x2="13.9385" y2="47.8752">
+	<stop  offset="0" style="stop-color:#5CF8FA"/>
+	<stop  offset="0.1506" style="stop-color:#50AEF9"/>
+	<stop  offset="0.687" style="stop-color:#3E3BF7"/>
+</linearGradient>
+<path style="fill:url(#SVGID_00000112598609894441178460000011699286022163073181_);" d="M20.3,30c-0.1-2.8-2.2-5.2-5-5.6
+	c2.6-0.9,4-3.6,3.1-6.2c-0.9-2.6-3.6-4-6.2-3.1c-2.6,0.9-4,3.6-3.1,6.2c0.5,1.5,1.7,2.6,3.1,3.1c-2.8,0.5-4.9,2.8-5,5.7v3.2h13.1V30
+	z"/>
+</svg>
